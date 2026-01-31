@@ -1,0 +1,1115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Light Design System - DM Sans Font imported via index.html */
+
+@layer base {
+  :root {
+    /* ============================================
+       PREMIUM LIGHT DESIGN SYSTEM
+       Clean, airy, professional aesthetic
+       ============================================ */
+    
+    /* Base Background - Off-white for premium feel */
+    --premium-base: 0 0% 98%;      /* #FAFAFA */
+    --premium-surface: 0 0% 100%;  /* Pure white for cards */
+    --premium-text: 220 15% 15%;   /* Near black for text */
+    --premium-muted: 220 10% 45%;  /* Muted text */
+    
+    /* NordiScript Brand Colors */
+    --nordi-deep: 220 15% 15%;
+    --nordi-mid: 220 10% 25%;
+    --nordi-muted: 220 10% 22%;  /* Darker for better readability */
+    --nordi-line: 220 15% 90%;
+    --nordi-section: 220 20% 97%;
+    --nordi-base: 0 0% 98%;
+    
+    /* Dashboard Surface Colors */
+    --dashboard-header: 227 20% 96%;
+    --dashboard-sidebar: 227 20% 96%;
+    --dashboard-main: 227 26% 85%;
+    
+    /* Brand Accent Colors */
+    --brand-burgundy: 329 58% 35%;
+    --brand-burgundy-light: 329 58% 45%;
+    --brand-burgundy-dark: 329 58% 25%;
+    
+    /* Persona CSS Variables - Helse (default) */
+    --persona-primary-h: 329;
+    --persona-primary-s: 78%;
+    --persona-primary-l: 38%;
+    --persona-glow: 329 58% 55%;
+    --persona-accent: 329 50% 92%;
+    
+    /* Premium Light Background */
+    --background: var(--premium-base);
+    --foreground: var(--nordi-deep);
+
+    /* Cards with subtle depth */
+    --card: 0 0% 100%;
+    --card-foreground: var(--nordi-deep);
+
+    --popover: 0 0% 100%;
+    --popover-foreground: var(--nordi-deep);
+
+    /* Primary - persona-driven */
+    --primary: var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l);
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - very light tint */
+    --secondary: 220 15% 96%;
+    --secondary-foreground: var(--nordi-deep);
+
+    --muted: 220 15% 96%;
+    --muted-foreground: var(--nordi-muted);
+
+    /* Accent - soft tint of primary */
+    --accent: var(--persona-primary-h) 30% 96%;
+    --accent-foreground: var(--persona-primary-h) var(--persona-primary-s) 35%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Subtle borders */
+    --border: 220 20% 92%;
+    --input: 220 20% 92%;
+    --ring: var(--persona-primary-h) var(--persona-primary-s) 50%;
+
+    --radius: 5px;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: var(--nordi-deep);
+    --sidebar-primary: var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l);
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: var(--persona-primary-h) 25% 96%;
+    --sidebar-accent-foreground: var(--nordi-deep);
+    --sidebar-border: 220 20% 92%;
+    --sidebar-ring: var(--persona-primary-h) var(--persona-primary-s) 50%;
+
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--persona-primary-h) 60% 55%));
+    --gradient-hero: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(var(--background)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(220 20% 99%));
+    --glass: 0 0% 100% / 0.7;
+    --glass-border: 220 20% 92%;
+
+    /* Soft glow effects */
+    --glow-lavender: var(--persona-glow);
+    --glow-purple: var(--persona-primary-h) 50% 80%;
+
+    /* Premium shadows - very subtle */
+    --shadow-soft: 0 1px 3px hsl(220 15% 15% / 0.04), 0 4px 12px hsl(220 15% 15% / 0.06);
+    --shadow-elevated: 0 4px 6px hsl(220 15% 15% / 0.04), 0 12px 24px hsl(220 15% 15% / 0.08);
+    --shadow-glow: 0 0 40px hsl(var(--primary) / 0.15);
+    --shadow-glow-strong: 0 0 60px hsl(var(--primary) / 0.2);
+    --shadow-float: 0 8px 30px -10px hsl(220 15% 15% / 0.15);
+
+    /* Speaker colors */
+    --speaker-1: var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l);
+    --speaker-2: 210 70% 50%;
+
+    /* States */
+    --success: 145 65% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Charts */
+    --chart-1: var(--persona-primary-h) var(--persona-primary-s) 45%;
+    --chart-2: var(--persona-primary-h) 50% 55%;
+    --chart-3: var(--persona-primary-h) 40% 65%;
+    --chart-4: var(--persona-primary-h) 30% 50%;
+    --chart-5: var(--persona-primary-h) 45% 35%;
+    --sidebar: 0 0% 100%;
+    
+    /* Confetti celebration colors */
+    --confetti-gold: 45 93% 58%;
+    --confetti-green: 142 71% 45%;
+    --confetti-purple: 280 70% 60%;
+    
+    /* Quiz feedback colors (semantic) */
+    --quiz-perfect: 45 93% 58%;
+    --quiz-success: 142 71% 45%;
+    --quiz-warning: 38 92% 50%;
+    
+    /* Content type badge colors (semantic) */
+    --badge-flashcards: 270 60% 55%;
+    --badge-quiz: 38 92% 50%;
+    --badge-glossary: 145 60% 42%;
+    
+    /* Fonts */
+    --font-sans: 'DM Sans', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    
+    /* Shadow system */
+    --shadow-2xs: 0 1px 2px hsl(0 0% 0% / 0.03);
+    --shadow-xs: 0 1px 3px hsl(0 0% 0% / 0.04);
+    --shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.04), 0 2px 4px hsl(0 0% 0% / 0.04);
+    --shadow: 0 1px 3px hsl(0 0% 0% / 0.06), 0 4px 8px hsl(0 0% 0% / 0.04);
+    --shadow-md: 0 2px 4px hsl(0 0% 0% / 0.04), 0 6px 12px hsl(0 0% 0% / 0.06);
+    --shadow-lg: 0 4px 8px hsl(0 0% 0% / 0.04), 0 12px 24px hsl(0 0% 0% / 0.08);
+    --shadow-xl: 0 8px 16px hsl(0 0% 0% / 0.06), 0 20px 40px hsl(0 0% 0% / 0.1);
+    --shadow-2xl: 0 16px 32px hsl(0 0% 0% / 0.12);
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+    
+    /* ============================================
+       Z-INDEX OVERLAY SYSTEM
+       Consistent layering for overlays/modals
+       ============================================ */
+    --z-dropdown: 350;      /* Dropdowns, selects, popovers - above modals */
+    --z-sticky: 100;       /* Sticky headers, navbars */
+    --z-drawer: 200;       /* Side drawers, sheets */
+    --z-modal: 300;        /* Modals, dialogs, alert dialogs */
+    --z-toast: 400;        /* Toast notifications */
+    --z-tooltip: 9999;      /* Tooltips (always on top) */
+  }
+  
+  /* ============================================
+     PERSONA THEMES - Premium Light Variants
+     Each persona has soft pastel orbs and accents
+     ============================================ */
+  
+  /* HELSE - Rich Magenta/Pink #a21371 */
+  .persona-helse {
+    --persona-primary-h: 329;
+    --persona-primary-s: 78%;
+    --persona-primary-l: 38%;
+    --persona-glow: 329 58% 55%;
+    --persona-accent: 329 50% 92%;
+    
+    --primary: 329 78% 38%;
+    --accent: 329 50% 92%;
+    --border: 329 30% 88%;
+    --ring: 329 78% 45%;
+    
+    /* Darker text for better readability on gray background */
+    --foreground: 329 20% 12%;
+    --muted-foreground: 329 12% 32%;
+    
+    /* Charcoal gray background for dashboard UI */
+    --background: 329 8% 95%;
+    --card: 329 5% 99%;
+    --card-foreground: 329 20% 12%;
+  }
+  
+  /* STUDENT - Modern SaaS Aesthetic
+     Flat design with subtle dividers, no floating cards
+     Cool teal-green sidebar for professional look 
+     Using html.persona-student for highest specificity */
+  html.persona-student,
+  html.persona-student body,
+  :root.persona-student,
+  .persona-student {
+    /* Cool Teal-Green - enhanced saturation for better visibility */
+    --persona-primary-h: 168;
+    --persona-primary-s: 42%;
+    --persona-primary-l: 36%;
+    --persona-glow: 168 35% 70%;
+    --persona-accent: 168 25% 96%;
+    
+    /* Primary button color - #3D7A6B teal-green */
+    --primary: 168 42% 36%;
+    --accent: 168 25% 96%;
+    --ring: 168 42% 45%;
+    
+    /* Typography colors - dark charcoal headers, soft grey body */
+    --foreground: 220 13% 10%;           /* #111827 - dark charcoal */
+    --muted-foreground: 220 9% 36%;      /* #4B5563 - soft grey */
+    
+    /* Very soft off-white background */
+    --background: 220 14% 98%;           /* Almost white with subtle warmth */
+    --card: 0 0% 100%;                   /* Pure white for card surfaces */
+    --card-foreground: 220 13% 10%;
+    
+    /* Subtle borders for section dividers */
+    --border: 220 13% 91%;               /* #E5E7EB - subtle grey */
+    
+    /* Cool dark teal-green sidebar (#1A2A29) - high priority */
+    --sidebar-background: 175 25% 13%;
+    --sidebar-foreground: 170 15% 92%;
+    --sidebar-primary: 168 42% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 175 22% 18%;
+    --sidebar-accent-foreground: 170 15% 92%;
+    --sidebar-border: 175 20% 16%;
+    --sidebar: 175 25% 13%;
+    --sidebar-active-glow: 0 0 12px hsl(170 30% 85% / 0.3);
+    
+    /* Dashboard surfaces - dark header/sidebar - OVERRIDE :root */
+    --dashboard-header: 175 25% 13%;
+    --dashboard-sidebar: 175 25% 13%;
+    --dashboard-main: 220 14% 98%;
+  
+    /* No shadows - flat design */
+    --shadow-soft: none;
+    --shadow-elevated: none;
+    
+    /* Muted tones */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 13% 10%;
+    --muted: 220 14% 96%;
+  }
+  
+  /* FIELD - Soft Orange */
+  .persona-field {
+    --persona-primary-h: 28;
+    --persona-primary-s: 85%;
+    --persona-primary-l: 52%;
+    --persona-glow: 28 70% 82%;
+    --persona-accent: 28 50% 96%;
+    
+    --primary: 28 85% 52%;
+    --accent: 28 50% 96%;
+    --border: 28 25% 90%;
+    --ring: 28 85% 55%;
+    
+    /* Darker text for better readability on gray background */
+    --foreground: 28 20% 12%;
+    --muted-foreground: 28 12% 32%;
+    
+    /* Charcoal gray background for dashboard UI */
+    --background: 28 6% 95%;
+    --card: 28 4% 99%;
+    --card-foreground: 28 20% 12%;
+  }
+  
+  /* BUSINESS - Professional Blue */
+  .persona-business {
+    --persona-primary-h: 225;
+    --persona-primary-s: 85%;
+    --persona-primary-l: 55%;
+    --persona-glow: 225 70% 85%;
+    --persona-accent: 225 50% 97%;
+    
+    --primary: 225 85% 55%;
+    --accent: 225 50% 97%;
+    --border: 225 25% 92%;
+    --ring: 225 85% 58%;
+    
+    /* Darker text for better readability on gray background */
+    --foreground: 225 25% 12%;
+    --muted-foreground: 225 12% 32%;
+    
+    /* Charcoal gray background for dashboard UI */
+    --background: 225 6% 95%;
+    --card: 225 4% 99%;
+    --card-foreground: 225 25% 12%;
+  }
+
+  /* ============================================
+     DARK MODE - Premium Dark Aesthetic
+     Optimized for readability in all personas
+     ============================================ */
+  .dark {
+    /* Base Dark Theme */
+    --premium-base: 220 20% 10%;
+    --premium-surface: 220 18% 14%;
+    --premium-text: 220 15% 95%;
+    --premium-muted: 220 10% 65%;
+    
+    --background: 220 20% 10%;
+    --foreground: 220 15% 95%;
+    
+    --card: 220 18% 14%;
+    --card-foreground: 220 15% 95%;
+    
+    --popover: 220 18% 14%;
+    --popover-foreground: 220 15% 95%;
+    
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 220 15% 90%;
+    
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 65%;
+    
+    --accent: 220 15% 20%;
+    --accent-foreground: 220 15% 90%;
+    
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 15% 22%;
+    --input: 220 15% 22%;
+    --ring: 220 15% 50%;
+    
+    /* Sidebar Dark */
+    --sidebar-background: 220 18% 12%;
+    --sidebar-foreground: 220 15% 90%;
+    --sidebar-primary: var(--persona-primary-h) var(--persona-primary-s) 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 220 15% 90%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar: 220 18% 12%;
+    
+    /* Dashboard Surface Colors - Dark Mode */
+    --dashboard-header: 227 20% 14%;
+    --dashboard-sidebar: 227 20% 14%;
+    --dashboard-main: 220 20% 10%;
+    
+    /* Dark shadows */
+    --shadow-soft: 0 1px 3px hsl(0 0% 0% / 0.2), 0 4px 12px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 4px 6px hsl(0 0% 0% / 0.2), 0 12px 24px hsl(0 0% 0% / 0.35);
+    
+    /* States */
+    --success: 145 60% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 80% 55%;
+    --warning-foreground: 0 0% 100%;
+  }
+  
+  /* DARK MODE PERSONA OVERRIDES */
+  
+  /* Helse Dark */
+  .dark.persona-helse,
+  .dark .persona-helse {
+    --persona-primary-h: 329;
+    --persona-primary-s: 72%;
+    --persona-primary-l: 52%;
+    --persona-glow: 329 55% 30%;
+    --persona-accent: 329 45% 18%;
+    
+    --primary: 329 72% 52%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 329 45% 18%;
+    --accent-foreground: 329 65% 85%;
+    --border: 329 25% 22%;
+    --ring: 329 72% 52%;
+  }
+  
+  /* Student Dark - maintains cool teal-green palette in dark mode */
+  .dark.persona-student,
+  .dark .persona-student {
+    --persona-primary-h: 165;
+    --persona-primary-s: 35%;
+    --persona-primary-l: 52%;
+    --persona-glow: 165 30% 25%;
+    --persona-accent: 165 28% 18%;
+    
+    --primary: 165 35% 52%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 165 28% 18%;
+    --accent-foreground: 165 32% 80%;
+    --border: 215 18% 22%;
+    --ring: 165 35% 52%;
+    
+    --foreground: 210 12% 92%;
+    --muted-foreground: 210 10% 58%;
+    --card: 215 22% 14%;
+    --card-foreground: 210 12% 92%;
+    
+    /* Dark mode sidebar */
+    --sidebar-background: 175 25% 10%;
+    --sidebar-foreground: 170 15% 90%;
+    --sidebar-accent: 175 22% 16%;
+    --sidebar-border: 175 20% 18%;
+    
+    /* Dashboard surfaces */
+    --dashboard-header: 175 22% 12%;
+    --dashboard-sidebar: 175 25% 10%;
+    --dashboard-main: 215 20% 10%;
+  }
+  
+  /* Field Dark */
+  .dark.persona-field,
+  .dark .persona-field {
+    --persona-primary-h: 28;
+    --persona-primary-s: 80%;
+    --persona-primary-l: 55%;
+    --persona-glow: 28 60% 25%;
+    --persona-accent: 28 50% 18%;
+    
+    --primary: 28 80% 55%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 28 50% 18%;
+    --accent-foreground: 28 70% 80%;
+    --border: 28 25% 22%;
+    --ring: 28 80% 55%;
+    
+    --background: 220 20% 10%;
+    --foreground: 220 15% 92%;
+    --muted-foreground: 220 10% 60%;
+    --card: 220 18% 14%;
+    --card-foreground: 220 15% 92%;
+  }
+  
+  /* Business Dark */
+  .dark.persona-business,
+  .dark .persona-business {
+    --persona-primary-h: 225;
+    --persona-primary-s: 80%;
+    --persona-primary-l: 60%;
+    --persona-glow: 225 60% 25%;
+    --persona-accent: 225 50% 18%;
+    
+    --primary: 225 80% 60%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 225 50% 18%;
+    --accent-foreground: 225 70% 85%;
+    --border: 225 25% 22%;
+    --ring: 225 80% 60%;
+    
+    --foreground: 225 15% 92%;
+    --muted-foreground: 225 15% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  }
+  
+  /* Premium Light Typography */
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  /* Landing: force fully transparent wrappers so the global mesh shows through */
+  .landing-surface {
+    background: hsl(var(--background));
+  }
+  
+  .landing-surface main,
+  .landing-surface section,
+  .landing-surface .container {
+    background: transparent !important;
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+
+  /* ============================================
+     PREMIUM COMPONENT STYLES
+     Light + Dark mode support
+     ============================================ */
+
+  /* Soft card - white with subtle border and floating shadow */
+  .soft-card {
+    @apply rounded-2xl transition-all duration-300;
+    background: hsl(0 0% 100%);
+    border: 1px solid hsl(220 20% 92% / 0.6);
+    box-shadow: 0 1px 3px hsl(220 15% 15% / 0.04), 0 8px 24px hsl(220 15% 15% / 0.06);
+  }
+
+  .dark .soft-card {
+    background: hsl(220 18% 14%);
+    border-color: hsl(220 15% 22% / 0.8);
+    box-shadow: 0 1px 3px hsl(0 0% 0% / 0.15), 0 8px 24px hsl(0 0% 0% / 0.25);
+  }
+
+  .soft-card:hover {
+    box-shadow: 0 4px 8px hsl(220 15% 15% / 0.06), 0 16px 40px hsl(220 15% 15% / 0.1);
+  }
+
+  .dark .soft-card:hover {
+    box-shadow: 0 4px 8px hsl(0 0% 0% / 0.2), 0 16px 40px hsl(0 0% 0% / 0.35);
+  }
+
+  /* Glass panel - light glassmorphism */
+  .glass-panel {
+    @apply rounded-3xl backdrop-blur-md transition-all duration-300;
+    background: hsl(0 0% 100% / 0.7);
+    border: 1px solid hsl(220 20% 92% / 0.8);
+    box-shadow: 0 4px 24px hsl(220 15% 15% / 0.06);
+  }
+
+  .dark .glass-panel {
+    background: hsl(220 18% 14% / 0.8);
+    border-color: hsl(220 15% 25% / 0.6);
+    box-shadow: 0 4px 24px hsl(0 0% 0% / 0.3);
+  }
+
+  /* Glass card */
+  .glass-card {
+    @apply backdrop-blur-sm border border-border/50 transition-all duration-300;
+    background: hsl(0 0% 100% / 0.8);
+    box-shadow: 0 1px 3px hsl(220 15% 15% / 0.04);
+  }
+
+  .dark .glass-card {
+    background: hsl(220 18% 14% / 0.85);
+    box-shadow: 0 1px 3px hsl(0 0% 0% / 0.2);
+  }
+
+
+  /* Premium glow button with gradient and lift effect */
+  .glow-button {
+    @apply text-white rounded-full transition-all duration-300 font-semibold;
+    background: linear-gradient(
+      135deg, 
+      hsl(var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l)), 
+      hsl(var(--persona-primary-h) calc(var(--persona-primary-s) * 0.9) calc(var(--persona-primary-l) + 12%))
+    );
+    box-shadow: 0 4px 15px hsl(var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l) / 0.3);
+  }
+
+  .glow-button:hover {
+    box-shadow: 0 8px 25px hsl(var(--persona-primary-h) var(--persona-primary-s) var(--persona-primary-l) / 0.4);
+    transform: translateY(-2px);
+    background: linear-gradient(
+      135deg, 
+      hsl(var(--persona-primary-h) var(--persona-primary-s) calc(var(--persona-primary-l) + 5%)), 
+      hsl(var(--persona-primary-h) calc(var(--persona-primary-s) * 0.85) calc(var(--persona-primary-l) + 15%))
+    );
+  }
+
+  .glow-button:active {
+    transform: translateY(0);
+  }
+
+  /* Student Glassy Button - transparent with teal-green tint
+     Default state: semi-transparent with subtle border
+     Hover: slightly more opaque */
+  .student-glassy-btn {
+    @apply rounded-lg transition-all duration-200 font-medium;
+    background: hsl(168 42% 36% / 0.12);
+    border: 1px solid hsl(168 42% 36% / 0.25);
+    color: hsl(168 42% 32%);
+  }
+
+  .student-glassy-btn:hover {
+    background: hsl(168 42% 36% / 0.18);
+    border-color: hsl(168 42% 36% / 0.35);
+    color: hsl(168 42% 28%);
+  }
+
+  .student-glassy-btn:active {
+    background: hsl(168 42% 36% / 0.22);
+  }
+
+  /* Student Glassy Primary - for main CTAs like "Lagre notat", "Generer notater" */
+  .student-glassy-primary {
+    @apply rounded-lg transition-all duration-200 font-medium;
+    background: hsl(168 42% 36% / 0.85);
+    border: none;
+    box-shadow: none;
+    color: hsl(0 0% 100%);
+  }
+
+  .student-glassy-primary:hover {
+    background: hsl(168 42% 30% / 0.92);
+  }
+
+  .student-glassy-primary:active {
+    background: hsl(168 42% 26% / 0.95);
+  }
+
+  /* Student Icon Badge - for icon containers like mic icon, pen icon */
+  .student-icon-badge {
+    background: hsl(168 42% 36% / 0.12);
+    color: hsl(168 42% 32%);
+  }
+
+  .group:hover .student-icon-badge,
+  .student-icon-badge:hover {
+    background: hsl(168 42% 36% / 0.18);
+  }
+
+  /* Dark mode variants */
+  .dark .student-glassy-btn {
+    background: hsl(165 35% 52% / 0.15);
+    border-color: hsl(165 35% 52% / 0.3);
+    color: hsl(165 35% 70%);
+  }
+
+  .dark .student-glassy-btn:hover {
+    background: hsl(165 35% 52% / 0.22);
+    border-color: hsl(165 35% 52% / 0.4);
+    color: hsl(165 35% 78%);
+  }
+
+  .dark .student-glassy-primary {
+    background: hsl(0 0% 100%);
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    color: hsl(168 42% 28%);
+  }
+
+  .dark .student-glassy-primary:hover {
+    background: hsl(168 42% 36% / 0.08);
+  }
+
+  .dark .student-icon-badge {
+    background: hsl(165 35% 52% / 0.15);
+    color: hsl(165 35% 65%);
+  }
+
+  .speaker-bubble-doctor {
+    @apply bg-primary/10 border-l-4 border-primary text-foreground;
+  }
+
+  .speaker-bubble-patient {
+    @apply border-l-4 border-blue-500 text-foreground;
+    background-color: hsl(210 100% 97%);
+  }
+
+  .dark .speaker-bubble-patient {
+    background-color: hsl(210 40% 20%);
+  }
+
+  /* Animated mesh background */
+  .mesh-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    background: hsl(0 0% 98%);
+  }
+
+  .dark .mesh-background {
+    background: hsl(220 20% 10%);
+  }
+
+
+  /* Bento card style */
+  .bento-card {
+    @apply rounded-2xl transition-all duration-300;
+    background: hsl(0 0% 100%);
+    border: 1px solid hsl(220 20% 92% / 0.6);
+    box-shadow: 0 1px 3px hsl(220 15% 15% / 0.04);
+  }
+
+  .dark .bento-card {
+    background: hsl(220 18% 14%);
+    border-color: hsl(220 15% 22% / 0.8);
+    box-shadow: 0 1px 3px hsl(0 0% 0% / 0.2);
+  }
+
+  .bento-card:hover {
+    box-shadow: 0 4px 12px hsl(220 15% 15% / 0.08);
+    transform: translateY(-2px);
+  }
+
+  .dark .bento-card:hover {
+    box-shadow: 0 4px 12px hsl(0 0% 0% / 0.3);
+  }
+
+  /* Section glow - subtle top highlight */
+  .section-glow {
+    position: relative;
+  }
+
+  .section-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 60px;
+    background: linear-gradient(180deg, hsl(var(--persona-glow) / 0.1) 0%, transparent 100%);
+    filter: blur(40px);
+    pointer-events: none;
+  }
+
+  .dark .section-glow::before {
+    background: linear-gradient(180deg, hsl(var(--persona-glow) / 0.15) 0%, transparent 100%);
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-glow-strong {
+    box-shadow: var(--shadow-glow-strong);
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft 0.6s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.6s ease-out forwards;
+  }
+
+  .animate-pulse-soft {
+    animation: pulseSoft 2s ease-in-out infinite;
+  }
+
+  .animate-float {
+    animation: float 20s ease-in-out infinite;
+  }
+
+  .animate-float-slow {
+    animation: floatSlow 30s ease-in-out infinite;
+  }
+
+  .animate-float-reverse {
+    animation: floatReverse 25s ease-in-out infinite;
+  }
+
+  /* Scroll animation utilities */
+  .scroll-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .scroll-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .scroll-animate-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .scroll-animate-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .scroll-animate-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .scroll-animate-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(30px, -20px);
+  }
+  50% {
+    transform: translate(-20px, 30px);
+  }
+  75% {
+    transform: translate(20px, 20px);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(-40px, 20px);
+  }
+  66% {
+    transform: translate(30px, -30px);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-20px, 30px);
+  }
+  50% {
+    transform: translate(30px, -20px);
+  }
+  75% {
+    transform: translate(-30px, -10px);
+  }
+}
+
+
+
+/* =================================
+   PRINT STYLES - Secure Print Solution
+   ================================= */
+@media print {
+  /* 1. Hide all UI elements */
+  nav,
+  aside,
+  .sidebar,
+  .action-buttons,
+  button,
+  footer,
+  header,
+  .no-print,
+  .dashboard-sidebar,
+  .dashboard-header,
+  .mesh-background,
+  [data-no-print="true"],
+  [data-sidebar],
+  [class*="sidebar"],
+  .fixed,
+  .sticky {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* 2. Reset body and page */
+  body {
+    background: white !important;
+    color: black !important;
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 12pt !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* 3. Format the print document area */
+  .print-document {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20mm !important;
+    color: black !important;
+    background: white !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  /* 4. Typography for print */
+  .print-document h1 {
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    margin-bottom: 20px !important;
+    padding-bottom: 10px !important;
+    border-bottom: 2px solid #000 !important;
+    color: black !important;
+  }
+
+  .print-document h2 {
+    font-size: 16pt !important;
+    font-weight: bold !important;
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+    border-bottom: 1px solid #ccc !important;
+    padding-bottom: 5px !important;
+    color: black !important;
+  }
+
+  .print-document h3 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin-top: 15px !important;
+    margin-bottom: 8px !important;
+    color: black !important;
+  }
+
+  .print-document p,
+  .print-document li {
+    font-size: 12pt !important;
+    line-height: 1.6 !important;
+    margin-bottom: 8px !important;
+    color: black !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* 5. Lists - preserve bullets */
+  .print-document ul,
+  .print-document ol {
+    margin-left: 30px !important;
+    margin-bottom: 12px !important;
+    display: block !important;
+  }
+
+  .print-document ul {
+    list-style-type: disc !important;
+  }
+
+  .print-document ol {
+    list-style-type: decimal !important;
+  }
+
+  .print-document li {
+    display: list-item !important;
+    margin-bottom: 4px !important;
+  }
+
+  /* 6. Horizontal rules */
+  .print-document hr {
+    border: 0 !important;
+    border-top: 1px solid #000 !important;
+    margin: 20px 0 !important;
+  }
+
+  /* 7. Print header with date */
+  .print-header {
+    display: block !important;
+    margin-bottom: 20px !important;
+    padding-bottom: 15px !important;
+    border-bottom: 2px solid #000 !important;
+  }
+
+  .print-header .print-title {
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    margin-bottom: 5px !important;
+  }
+
+  .print-header .print-date {
+    font-size: 10pt !important;
+    color: #666 !important;
+  }
+
+  /* 8. Page breaks */
+  .print-document section {
+    page-break-inside: avoid !important;
+  }
+
+  .page-break-before {
+    page-break-before: always !important;
+  }
+
+  /* 9. Hide screen-only elements */
+  .screen-only {
+    display: none !important;
+  }
+
+  /* 10. Ensure links are readable */
+  .print-document a {
+    color: black !important;
+    text-decoration: underline !important;
+  }
+
+  .print-document a::after {
+    content: " (" attr(href) ")" !important;
+    font-size: 10pt !important;
+  }
+}
+
+/* ============================================
+   FLASHCARD 3D ANIMATION STYLES
+   ============================================ */
+
+/* Confetti celebration colors */
+:root {
+  --confetti-gold: 45 93% 58%;
+  --confetti-green: 142 71% 45%;
+  --confetti-purple: 280 87% 65%;
+}
+
+.dark {
+  --confetti-gold: 45 85% 50%;
+  --confetti-green: 142 65% 40%;
+  --confetti-purple: 280 80% 60%;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Fly banner animation - smooth continuous loop */
+@keyframes fly-across {
+  0% {
+    transform: translateX(-200px) translateY(-50%);
+  }
+  100% {
+    transform: translateX(100vw) translateY(-50%);
+  }
+}
+
+.animate-fly-across {
+  animation: fly-across 16s linear infinite;
+}

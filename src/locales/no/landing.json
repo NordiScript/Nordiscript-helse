@@ -1,0 +1,596 @@
+{
+  "hero": {
+    "badge": "AI-drevet transkripsjon for profesjonelle",
+    "title": "Fra samtale til",
+    "titleHighlight": "profesjonell innsikt",
+    "description": "NordiScript transkriberer møter og samtaler automatisk, og gir deg strukturerte oppsummeringer tilpasset ditt yrke.",
+    "noCreditCard": "Ingen kredittkort påkrevd",
+    "gdprCompliant": "GDPR-kompatibel",
+    "norwegianSupport": "Norsk språkstøtte"
+  },
+  "howItWorks": {
+    "badge": "Slik fungerer det",
+    "title": "Fra samtale til handling",
+    "subtitle": "Fire enkle steg som transformerer møtene dine"
+  },
+  "securitySection": {
+    "badge": "Sikkerhet",
+    "title": "Dine data er trygge hos oss",
+    "description": "Vi tar sikkerhet og personvern på alvor. NordiScript er bygget med de høyeste standarder for databeskyttelse.",
+    "features": {
+      "gdpr": { "title": "GDPR-kompatibel", "description": "Full etterlevelse av europeiske personvernregler." },
+      "encryption": { "title": "Ende-til-ende kryptering", "description": "All data er kryptert både under overføring og lagring." },
+      "norwegianServers": { "title": "Norske servere", "description": "Data lagres sikkert på servere i Norge og EU." },
+      "autoDelete": { "title": "Automatisk sletting", "description": "Konfigurerbar automatisk sletting av sensitive data." }
+    }
+  },
+  "contact": {
+    "title": "Kontakt oss",
+    "subtitle": "Har du spørsmål eller ønsker en demo? Vi hører gjerne fra deg!",
+    "nameLabel": "Navn",
+    "namePlaceholder": "Ditt navn",
+    "emailLabel": "E-post",
+    "emailPlaceholder": "din@epost.no",
+    "messageLabel": "Melding",
+    "messagePlaceholder": "Skriv din melding her...",
+    "submit": "Send melding",
+    "sending": "Sender...",
+    "success": "Takk for din henvendelse! Vi tar kontakt snart.",
+    "errorName": "Vennligst oppgi et gyldig navn",
+    "errorEmail": "Vennligst oppgi en gyldig e-postadresse",
+    "errorMessage": "Meldingen må være minst 10 tegn",
+    "errorSubmit": "Kunne ikke sende melding. Prøv igjen senere."
+  },
+  "navbar": {
+    "home": "Hjem",
+    "useCases": "Bruksområder",
+    "security": "Sikkerhet",
+    "subscriptions": "Abonnementer",
+    "aboutUs": "Om oss",
+    "faq": "FAQ",
+    "features": "Funksjoner",
+    "howItWorks": "Hvordan det fungerer",
+    "pricing": "Priser",
+    "contact": "Kontakt",
+    "about": "Om oss"
+  },
+  "languageSplash": {
+    "title": "Velg språk",
+    "subtitle": "Choose your language",
+    "description": "Du kan endre dette senere i menyen",
+    "descriptionEn": "You can change this later in the menu",
+    "continueButton": "Fortsett"
+  },
+  "notFound": {
+    "title": "Siden ble ikke funnet",
+    "description": "Beklager, vi kunne ikke finne siden du leter etter.",
+    "backHome": "Tilbake til forsiden"
+  },
+  "transcriptionDemo": {
+    "person1": "Person 1",
+    "person2": "Person 2",
+    "conversation": {
+      "line1": "Hei! Takk for at du tok deg tid til dette møtet i dag.",
+      "line2": "Bare hyggelig! Jeg er spent på å høre mer om prosjektet.",
+      "line3": "Vi planlegger å lansere den nye plattformen innen Q2. Det krever at vi ferdigstiller designet innen mars.",
+      "line4": "Det høres realistisk ut. Hva med budsjettet?",
+      "line5": "Vi har satt av 500 000 til utviklingsfasen."
+    },
+    "summaryPoints": [
+      "Møte om ny plattformlansering",
+      "Planlagt lansering: Q2",
+      "Design må ferdigstilles innen mars",
+      "Budsjett: 500 000 NOK til utvikling",
+      "Neste steg: Avklar designmilepæler"
+    ],
+    "liveTranscription": "Live Transkripsjon",
+    "autoRecording": "Automatisk taleopptakelse",
+    "active": "Aktiv",
+    "summary": "Oppsummering",
+    "aiOverview": "AI-generert oversikt",
+    "generated": "Generert",
+    "mainPoints": "Hovedpunkter",
+    "actionItems": "Handlingspunkter",
+    "actionItem1": "Sett opp oppfølgingsmøte for designgjennomgang"
+  },
+  "personaSelector": {
+    "title": "AI-drevet dokumentasjon for alle bransjer",
+    "subtitle": "NordiScript transformerer tale til strukturert dokumentasjon. Spar tid, øk kvalitet, og fokuser på det som virkelig betyr noe.",
+    "step1": "Ta opp",
+    "step1Desc": "Start opptak med ett klikk - fungerer på alle enheter",
+    "step2": "Transkriberer",
+    "step2Desc": "Tale konverteres til tekst i sanntid med høy nøyaktighet",
+    "step3": "AI-oppsummering",
+    "step3Desc": "AI strukturerer og oppsummerer innholdet automatisk",
+    "step4": "Ferdig notat",
+    "step4Desc": "Kopier eller eksporter ditt ferdige, profesjonelle notat",
+    "badge1": "GDPR-samsvar",
+    "badge2": "30+ språk",
+    "badge3": "Spar 2+ timer daglig",
+    "chooseIndustry": "Velg din bransje",
+    "explore": "Utforsk",
+    "seeInAction": "Se NordiScript i aksjon",
+    "screenshotDescription": "Hver yrkesgruppe får tilpassede maler og AI-oppsummeringer. Vi utvikler kontinuerlig spesialiserte versjoner for ulike yrker.",
+    "occupationsInDevelopment": "Spesialiseringer under utvikling:",
+    "faqSubtitle": "Finn svar på de vanligste spørsmålene om NordiScript",
+    "copy": "Kopier",
+    "personas": {
+      "helse": {
+        "displayName": "Helse",
+        "description": "For helsepersonell og klinikker"
+      },
+      "student": {
+        "displayName": "Student",
+        "description": "For studenter og akademikere"
+      },
+      "field": {
+        "displayName": "Felt & Bygg",
+        "description": "For feltarbeidere og byggebransjen"
+      },
+      "business": {
+        "displayName": "Business",
+        "description": "For bedrifter og møter"
+      }
+    },
+    "summaries": {
+      "helse": {
+        "title": "Journalnotat",
+        "subjective": "Subjektivt",
+        "objective": "Objektivt",
+        "assessment": "Vurdering",
+        "plan": "Plan"
+      },
+      "student": {
+        "title": "Forelesningsnotat",
+        "mainTopic": "Hovedtema",
+        "keyPoints": "Nøkkelpunkter",
+        "example": "Eksempel",
+        "followUp": "Oppfølging"
+      },
+      "field": {
+        "title": "Inspeksjonsrapport",
+        "object": "Objekt",
+        "observations": "Observasjoner",
+        "risk": "Risiko",
+        "actions": "Tiltak"
+      },
+      "business": {
+        "title": "Møtereferat",
+        "info": "Info",
+        "discussed": "Diskutert",
+        "feedback": "Tilbakemelding",
+        "nextSteps": "Neste steg"
+      }
+    },
+    "occupations": {
+      "helse": ["Leger", "Psykologer", "Kiropraktorer", "Fysioterapeuter", "Veterinærer", "Tannleger"],
+      "student": ["Medisin", "Juss", "Økonomi", "Psykologi", "Ingeniørfag", "Samfunnsfag"],
+      "field": ["Byggeledere", "Inspektører", "Teknikere", "Rørleggere", "Elektrikere", "HMS-ansvarlige"],
+      "business": ["Eiendomsmeglere", "Konsulenter", "Rådgivere", "Selgere", "Prosjektledere", "Advokater"]
+    },
+    "faq": {
+      "title": "Ofte stilte spørsmål",
+      "q1": "Hvordan fungerer NordiScript?",
+      "a1": "NordiScript bruker avansert AI til å transkribere tale i sanntid og automatisk formatere innholdet til strukturerte dokumenter tilpasset din bransje. Du trykker på opptaksknappen, snakker naturlig, og får et ferdig formatert notat.",
+      "q2": "Er dataene mine sikre?",
+      "a2": "Absolutt. Vi er GDPR-compliant og bruker ende-til-ende kryptering. Alle data lagres på sikre servere i EU, og vi deler aldri informasjon med tredjeparter. For helsepersonell oppfyller vi alle krav til pasientjournalbehandling.",
+      "q3": "Hvilke språk støttes?",
+      "a3": "NordiScript støtter over 30 språk, inkludert norsk (bokmål og nynorsk), svensk, dansk, engelsk, tysk, fransk, spansk og mange flere. AI-en er spesielt optimalisert for skandinaviske språk og dialekter.",
+      "q4": "Kan jeg redigere notatene etterpå?",
+      "a4": "Ja, alle notater kan redigeres fritt etter transkripsjonen. Du kan justere tekst, legge til seksjoner, og tilpasse formateringen. Endringene lagres automatisk.",
+      "q5": "Hva koster NordiScript?",
+      "a5": "Vi tilbyr flere abonnementsplaner tilpasset ulike behov. Du kan starte med en gratis prøveperiode for å teste tjenesten. Se vår prisside for detaljer om de ulike planene.",
+      "q6": "Fungerer det offline?",
+      "a6": "NordiScript krever internettforbindelse for transkripsjonen siden AI-prosesseringen skjer i skyen. Dette sikrer best mulig kvalitet og kontinuerlig forbedring av tjenesten.",
+      "q7": "Hvordan kommer jeg i gang?",
+      "a7": "Det er enkelt! Opprett en konto, velg din bransje, og du er klar til å ta ditt første opptak. Vi har også en kort onboarding som viser deg de viktigste funksjonene.",
+      "q8": "Kan jeg integrere med andre systemer?",
+      "a8": "Ja, NordiScript støtter eksport til vanlige formater som PDF og Word. For helseorganisasjoner jobber vi med integrasjoner mot journalsystemer. Kontakt oss for enterprise-løsninger."
+    }
+  },
+  "personas": {
+    "title": "Velg bransje",
+    "health": "Helse",
+    "healthDesc": "For helsepersonell og klinikker",
+    "student": "Student",
+    "studentDesc": "For studenter og akademikere",
+    "field": "Felt & Bygg",
+    "fieldDesc": "For feltarbeidere og byggebransjen",
+    "business": "Business",
+    "businessDesc": "For bedrifter og møter"
+  },
+  "personaOccupations": {
+    "helse": ["Leger", "Psykologer", "Kiropraktorer", "Fysioterapeuter", "Veterinærer", "Tannleger"],
+    "student": ["Medisin", "Juss", "Økonomi", "Psykologi", "Ingeniørfag", "Samfunnsfag"],
+    "field": ["Byggeledere", "Inspektører", "Teknikere", "Rørleggere", "Elektrikere", "HMS-ansvarlige"],
+    "business": ["Eiendomsmeglere", "Konsulenter", "Rådgivere", "Selgere", "Prosjektledere", "Advokater"]
+  },
+  "personaSummaries": {
+    "helse": {
+      "title": "Journalnotat",
+      "subjective": "Subjektivt",
+      "subjectiveContent": "Pasient kommer med hodepine som har vedvart i 3 dager. Beskriver smerten som dump og konstant, lokalisert til pannen.",
+      "objective": "Objektivt",
+      "objectiveContent": "AT: Våken, orientert. BT: 125/80. Puls: 72. Ingen nakkestivhet. Pupiller like og lysreagerende.",
+      "assessment": "Vurdering",
+      "assessmentContent": "Sannsynlig tensjonshodepine. Ingen tegn til alvorlig underliggende tilstand.",
+      "plan": "Plan",
+      "planContent": "Paracetamol 1g x 3 ved behov. Ergonomisk vurdering av arbeidsplass. Kontroll om 1 uke ved vedvarende plager."
+    },
+    "student": {
+      "title": "Forelesningsnotat",
+      "mainTopic": "Hovedtema",
+      "mainTopicContent": "Introduksjon til mikroøkonomi: Tilbud og etterspørsel",
+      "keyPoints": "Nøkkelpunkter",
+      "keyPointsContent": "• Markedslikevekt oppstår der tilbud møter etterspørsel\n• Prisendringer påvirker både tilbud og etterspørsel\n• Elastisitet måler følsomhet for prisendringer",
+      "example": "Eksempel",
+      "exampleContent": "Hvis prisen på kaffe øker, vil etterspørselen gå ned og tilbudet øke.",
+      "followUp": "Oppfølging",
+      "followUpContent": "Les kapittel 3-4. Forbered case-studie til neste forelesning."
+    },
+    "field": {
+      "title": "Inspeksjonsrapport",
+      "object": "Objekt",
+      "objectContent": "Bygård, Storgata 15. Inspeksjon av elektrisk anlegg i kjeller.",
+      "observations": "Observasjoner",
+      "observationsContent": "Hovedtavle: Sikringer intakte. Jordfeilbryter testet OK. Noe slitasje på kabler ved varmtvannsbereder.",
+      "risk": "Risiko",
+      "riskContent": "Middels risiko: Kabler bør skiftes innen 6 måneder for å unngå brannfare.",
+      "actions": "Tiltak",
+      "actionsContent": "1. Bestill elektriker for kabelbytte\n2. Planlegg ny inspeksjon om 6 mnd\n3. Informer byggeier skriftlig"
+    },
+    "business": {
+      "title": "Møtereferat",
+      "info": "Info",
+      "infoContent": "Strategimøte Q2 2024. Deltakere: Anne (CEO), Per (CFO), Lisa (CMO)",
+      "discussed": "Diskutert",
+      "discussedContent": "• Lansering av nytt produkt i september\n• Markedsføringsbudsjett for høstkampanje\n• Rekruttering av 2 nye utviklere",
+      "feedback": "Tilbakemelding",
+      "feedbackContent": "Alle positive til produktlansering. CFO ber om revidert budsjettforslag innen fredag.",
+      "nextSteps": "Neste steg",
+      "nextStepsContent": "1. Lisa sender kampanjeplan mandag\n2. Per følger opp med rekrutteringsbyrå\n3. Neste møte: Onsdag kl. 10:00"
+    }
+  },
+  "callout": {
+    "title": "Klar til å spare tid?",
+    "description": "Start din gratis prøveperiode og oppdag hvordan NordiScript kan transformere arbeidsdagen din.",
+    "button": "Kom i gang gratis"
+  },
+  "useCasesPage": {
+    "badge": "Bruksområder",
+    "title": "Se NordiScript",
+    "titleHighlight": "i aksjon",
+    "description": "Fra legekontor til byggeplass – opplev hvordan samtaler blir til profesjonelle dokumenter tilpasset din bransje.",
+    "liveTranscription": "Live transkripsjon",
+    "recording": "Tar opp",
+    "aiGenerated": "AI-generert dokument",
+    "clinical": "Klinisk",
+    "patientFriendly": "Pasientvennlig",
+    "safeCopy": "Safe Copy",
+    "copied": "Kopiert!",
+    "resume": "Gjenoppta",
+    "print": "Print",
+    "sendAsPdf": "Send som PDF",
+    "ctaTitle": "Klar til å transformere arbeidsdagen din?",
+    "ctaDescription": "Bli med tusenvis av fagfolk som allerede bruker NordiScript til å spare tid og øke kvaliteten på dokumentasjonen sin.",
+    "seePricing": "Se priser"
+  },
+  "studentLanding": {
+    "hero": {
+      "badge": "AI-drevet dokumentasjon for studenter",
+      "title": "Slipp å notere –",
+      "titleHighlight": "få forelesningen ferdig scripta.",
+      "description": "Nordiscript tar skrivejobben mens du fokuserer på å lære. Enten det er forelesninger, kollokvier eller gruppearbeid."
+    },
+    "collaboration": {
+      "badge": "Hvorfor NordiScript?",
+      "title": "Fokuser på å lære, ikke på å skrive",
+      "description": "La AI-en ta seg av notatene mens du bruker hjernekapasiteten på å faktisk forstå stoffet.",
+      "card1": {
+        "title": "Følg med i forelesningen",
+        "description": "Slipp å stresse med å notere alt. Vær til stede og engasjer deg i stoffet."
+      },
+      "card2": {
+        "title": "Del notater automatisk",
+        "description": "Samarbeid enkelt med medstudenter ved å dele AI-genererte notater fra samme forelesning."
+      },
+      "card3": {
+        "title": "Aldri gå glipp av viktige poeng",
+        "description": "AI-en fanger opp alt som blir sagt, også det du ikke rakk å skrive ned."
+      }
+    },
+    "howItWorks": {
+      "badge": "Slik fungerer det",
+      "title": "Tre enkle steg",
+      "steps": {
+        "record": { "title": "Ta opp", "description": "Start opptak av forelesningen eller diskusjonen." },
+        "summarize": { "title": "AI oppsummerer", "description": "AI strukturerer innholdet til oversiktlige notater." },
+        "share": { "title": "Del og studer", "description": "Del notatene med medstudenter og bruk dem til repetisjon." }
+      }
+    },
+    "valueProp": {
+      "focus": { "title": "Fullt fokus", "description": "Slipp å notere – lytt og forstå." },
+      "structured": { "title": "Strukturerte notater", "description": "AI-en organiserer innholdet automatisk." },
+      "grades": { "title": "Bedre karakterer", "description": "Fokuser på forståelse, ikke på å skrive fortest." },
+      "structuredNotes": {
+        "title": "Strukturerte notater",
+        "description": "Få automatisk organiserte notater med nøkkelbegreper, definisjoner og sammendrag."
+      }
+    },
+    "callout": {
+      "text": "Fordi de beste karakterene kommer av forståelse, ikke av å skrive fortest.",
+      "description": "La Nordiscript ta seg av notatene, så kan du fokusere på det som virkelig betyr noe – å forstå stoffet og bidra i diskusjonen."
+    },
+    "useCases": {
+      "badge": "Bruksområder",
+      "title": "Perfekt for alle studiesituasjoner",
+      "lectures": { "title": "Forelesninger", "description": "Ta opp forelesningen og få strukturerte notater med nøkkelbegreper automatisk." },
+      "groupWork": { "title": "Gruppearbeid", "description": "Script diskusjonene til handlingspunkter og førsteutkast." },
+      "studyGroups": { "title": "Kollokvier", "description": "Diskuter fritt – vi fanger opp alt og organiserer det for deg." },
+      "examPrep": { "title": "Eksamensforberedelser", "description": "Gå gjennom pensum muntlig og få oppsummeringer du kan repetere fra." }
+    }
+  },
+  "healthcareLanding": {
+    "hero": {
+      "badge": "AI-drevet dokumentasjon for helsevesenet",
+      "title": "Vi scripter journalen og pasientplanen, slik at du kan se",
+      "titleHighlight": "mennesket foran deg",
+      "description": "Nordiscript dokumenterer samtalen mens du lytter. Vi forvandler pasientmøter til strukturerte journalnotater og forståelige pasientoppsummeringer på sekunder."
+    },
+    "howItWorks": {
+      "badge": "Slik fungerer det",
+      "title": "Fra samtale til dokumentasjon på sekunder",
+      "description": "Nordiscript skiller automatisk mellom fagspråk og pasientvennlig informasjon.",
+      "steps": {
+        "present": { "title": "Vær til stede", "description": "Fokuser på pasienten. Vi fanger detaljene." },
+        "structure": { "title": "Dobbel strukturering", "description": "AI-en skaper både journal og pasientoppsummering automatisk." },
+        "ready": { "title": "Klar til bruk", "description": "Journalen importeres til EPJ. Oppsummeringen deles med pasienten." }
+      }
+    },
+    "security": {
+      "badge": "Sikkerhet & Samsvar",
+      "title": "Sikkerhet i hvert ord.",
+      "titleHighlight": "Tillit i hvert notat.",
+      "description": "I helsesektoren er personvern ikke valgfritt. Nordiscript er bygget fra grunnen av for å møte de strengeste kravene.",
+      "dataFlow": {
+        "title": "Dataflyt – Fra tale til journal",
+        "description": "Ingen permanent lagring på våre servere. Lydfiler og notater prosesseres i sanntid og slettes automatisk.",
+        "steps": {
+          "microphone": "Mikrofon",
+          "audioIn": "Lyd inn",
+          "encryption": "Kryptering",
+          "aes256": "AES-256",
+          "azureIreland": "Azure Ireland",
+          "secureProcessing": "Sikker prosessering",
+          "yourJournal": "Din journal",
+          "fullControl": "Full kontroll",
+          "autoDelete": "Automatisk sletting",
+          "afterProcessing": "Etter prosessering"
+        }
+      },
+      "certifications": {
+        "title": "Sertifiseringer & Samsvar",
+        "gdprCompliant": "GDPR Compliant",
+        "normenApproved": "Normen-klarert",
+        "azureSecure": "Azure Secure Cloud",
+        "e2eEncryption": "Ende-til-ende kryptering"
+      },
+      "learnMore": "Les mer om sikkerhet"
+    },
+    "faq": {
+      "badge": "Vanlige spørsmål",
+      "title": "Spørsmål fra",
+      "titleHighlight": "helsepersonell",
+      "description": "Vi har samlet svar på de vanligste spørsmålene om sikkerhet, samsvar og bruk av Nordiscript i klinisk praksis.",
+      "items": {
+        "ceMarking": { "question": "Krever Nordiscript CE-merking som medisinsk utstyr?", "answer": "Nordiscript er klassifisert som et administrativt effektiviseringsverktøy og ikke som medisinsk utstyr. Behandleren har alltid det fulle ansvaret for å se over og godkjenne notatene." },
+        "gdprHandling": { "question": "Hvordan håndterer Nordiscript pasientdata i henhold til GDPR?", "answer": "All databehandling skjer i henhold til GDPR og Normen. Vi praktiserer dataminimering – lydfiler og transkribert tekst prosesseres i sanntid og slettes automatisk." },
+        "epjIntegration": { "question": "Kan Nordiscript integreres med vårt journalsystem (EPJ)?", "answer": "Du kopierer enkelt det ferdigstrukturerte notatet til ditt eksisterende EPJ-system med ett klikk. Vi lagrer aldri pasientdata permanent." },
+        "normenCompliance": { "question": "Er Nordiscript i samsvar med Normen?", "answer": "Ja, Nordiscript er utviklet for å møte kravene i Normen med Row Level Security, ende-til-ende-kryptering og prosessering innenfor EU/EØS." },
+        "contentResponsibility": { "question": "Hvem har ansvar for innholdet i journalnotatene?", "answer": "Du som behandler har alltid det fulle faglige ansvaret. Nordiscript genererer utkast som du må gjennomgå og godkjenne." },
+        "patientSummary": { "question": "Hvordan fungerer pasientoppsummeringen?", "answer": "Nordiscript genererer automatisk to dokumenter: et profesjonelt journalnotat og en pasientoppsummering i klart, forståelig språk." },
+        "transcriptionAccuracy": { "question": "Hvor nøyaktig er transkripsjonen?", "answer": "Vi bruker avansert AI-teknologi fra Microsoft Azure med høy nøyaktighet for norsk medisinsk terminologi. Gjennomlesning anbefales alltid." },
+        "audioRecording": { "question": "Hva skjer med lydopptaket etter konsultasjonen?", "answer": "Lydopptaket prosesseres i sanntid og slettes automatisk umiddelbart etter at transkripsjonen er fullført." }
+      }
+    },
+    "useCases": {
+      "badge": "Hvem passer det for?",
+      "title": "Utviklet for helsepersonell – og deres pasienter",
+      "description": "NordiScript er skreddersydd for profesjonelle som trenger effektiv dokumentasjon i klinisk hverdag, og personlige pasientoppsummeringer som styrker dialogen.",
+      "items": {
+        "generalPractitioners": { "title": "Fastleger", "description": "Journalfør konsultasjoner raskt og nøyaktig med strukturerte SOAP-notater." },
+        "psychologists": { "title": "Psykologer", "description": "Dokumenter terapitimer uten å miste fokus på pasienten." },
+        "chiropractors": { "title": "Kiropraktorer", "description": "Fra undersøkelse til behandlingsnotat på sekunder." },
+        "physiotherapists": { "title": "Fysioterapeuter", "description": "Registrer observasjoner og treningsplaner effektivt." },
+        "pediatricians": { "title": "Barneleger", "description": "Dokumenter konsultasjoner med foreldre og barn presist." },
+        "veterinarians": { "title": "Veterinærer", "description": "Journalfør dyrekonsultasjoner med detaljert informasjon." },
+        "dentists": { "title": "Tannleger", "description": "Effektiv dokumentasjon av undersøkelser og behandlinger." },
+        "specialists": { "title": "Spesialister", "description": "Tilpassede notater for alle typer spesialistpraksis." }
+      }
+    }
+  },
+  "fieldLanding": {
+    "hero": {
+      "title": "Gjør jobben ferdig mens du går –",
+      "titleHighlight": "få det scripta.",
+      "description": "Nordiscript tar skrivejobben – du tar fagjobben. En enkel AI for deg som trives best ute i felt, ikke foran PC-en. Bare fortell oss hva du gjør mens du går, så scripter vi rapporten for deg."
+    },
+    "howItWorks": {
+      "badge": "Slik fungerer det",
+      "title": "Tre enkle steg",
+      "steps": {
+        "script": { "title": "Bare script det", "description": "La oss ta tastaturet. Vi forstår faguttrykkene dine." },
+        "check": { "title": "Sjekk over", "description": "Saken ferdig scripta. Sjekk på telefonen og godkjenn." },
+        "enjoy": { "title": "Nyt fritiden", "description": "Ferdig scripta rapport er bare et tastetrykk unna." }
+      }
+    },
+    "valueProp": {
+      "title": "Hvorfor skrive når du kan",
+      "titleHighlight": "scripte?"
+    },
+    "useCases": {
+      "badge": "Hvem kan bruke dette",
+      "title": "Laget for feltarbeidere",
+      "description": "Uansett bransje – hvis du jobber ute i felt, er Nordiscript for deg",
+      "items": {
+        "plumbers": "Rørleggere", "plumbersDesc": "Dokumenter reparasjoner og installasjoner raskt og effektivt",
+        "construction": "Bygningsarbeidere", "constructionDesc": "Opprett byggerapporter rett fra byggeplassen",
+        "realEstate": "Eiendomsmeglere", "realEstateDesc": "Ta notater under visninger og lag profesjonelle rapporter",
+        "electricians": "Elektrikere", "electriciansDesc": "Logg installasjonsarbeid og feilsøking enkelt",
+        "serviceWorkers": "Servicefolk", "serviceWorkersDesc": "Dokumenter serviceoppdrag mens du er på jobb",
+        "craftsmen": "Håndverkere", "craftsmenDesc": "Lag kunde-rapporter og sluttdokumentasjon raskt"
+      }
+    },
+    "callout": {
+      "text": "Fordi den beste dokumentasjonen skjer når",
+      "highlight": "ingen sitter og taster.",
+      "description": "La Nordiscript håndtere dokumentasjonen, så kan du fokusere på det som virkelig betyr noe – å gjøre jobben ferdig."
+    }
+  },
+  "businessLanding": {
+    "hero": {
+      "badge": "AI-drevet møtedokumentasjon",
+      "title": "Vær til stede i møtet og slipp etterarbeidet –",
+      "titleHighlight": "få møtet ferdig scripta.",
+      "description": "Nordiscript tar skrivejobben mens du leder samtalen. Enten det er interne statusmøter eller viktige diskusjoner, sørger vi for at ingenting går tapt.",
+      "cta": "Start din første økt"
+    },
+    "valueProp": {
+      "badge": "Effektivitet i alle ledd",
+      "title": "Business på farten –",
+      "titleHighlight": "alltid ferdig scripta.",
+      "description": "Slipp å bruke tid på å rekonstruere hva som ble sagt. Vi trekker ut beslutninger og gjøremål automatisk.",
+      "benefits": {
+        "saveTime": "Spar tid", "saveTimeDesc": "Ingen ettermøter for å rekonstruere hva som ble sagt",
+        "clearAction": "Klar handling", "clearActionDesc": "Automatisk uttrekte beslutninger og gjøremål",
+        "productivity": "Økt produktivitet", "productivityDesc": "Teamet går rett fra ord til handling",
+        "instant": "Umiddelbar levering", "instantDesc": "Ferdig referat på sekunder, ikke timer"
+      }
+    },
+    "howItWorks": {
+      "badge": "Slik fungerer det",
+      "title": "Tre steg til effektive møter",
+      "steps": {
+        "focus": { "title": "Fullt fokus", "description": "Bruk tiden på menneskene i rommet. La oss ta notatene." },
+        "precision": { "title": "Presisjon på sekunder", "description": "Fra prat til prosjektplan – ferdig scripta på sekunder." },
+        "quality": { "title": "Kvalitet hver gang", "description": "Sjekk og del referatet før møterommet er tømt." }
+      }
+    },
+    "callout": {
+      "text": "Fordi de beste beslutningene skjer når",
+      "highlight": "ingen sitter og taster.",
+      "description": "La Nordiscript håndtere dokumentasjonen, så kan du fokusere på det som virkelig betyr noe – samtalen og beslutningene."
+    },
+    "useCases": {
+      "badge": "Bruksområder",
+      "title": "Passer til alle typer møter",
+      "description": "Fra uformelle stand-ups til formelle styremøter",
+      "items": {
+        "statusMeetings": { "title": "Statusmøter", "description": "Hold teamet oppdatert uten at noen må notere. Få automatiske action items." },
+        "boardMeetings": { "title": "Styremøter", "description": "Profesjonelle referater med beslutninger og vedtak klare på sekunder." },
+        "videoMeetings": { "title": "Videomøter", "description": "Perfekt for Teams, Zoom og Meet. Fanger alt selv med flere deltakere." },
+        "clientMeetings": { "title": "Kundemøter", "description": "Fokuser på kunden, la oss notere. Del oppsummeringen umiddelbart." },
+        "projectMeetings": { "title": "Prosjektmøter", "description": "Spor fremdrift og milepæler automatisk fra møte til møte." },
+        "workshops": { "title": "Workshops", "description": "Fang kreative ideer og brainstorming-sesjoner uten å miste flyten." },
+        "propertyViewings": { "title": "Eiendomsvisninger", "description": "Dokumenter kundebesøk, preferanser og oppfølgingspunkter automatisk." },
+        "brokerMeetings": { "title": "Meglermøter", "description": "Fra verdivurdering til kontraktsmøte – alt transkribert og oppsummert." }
+      }
+    }
+  },
+  "getStarted": {
+    "studentOffer": "Studenttilbud",
+    "studentTitle": "24-timers tilgang for studenter",
+    "studentDescription": "Perfekt for eksamenslese, kollokviegrupper eller oppgaveskriving.",
+    "student24h": "Student 24h",
+    "unlimitedUse": "Ubegrenset bruk i 24 timer",
+    "unlimitedTranscription": "Ubegrenset transkripsjon",
+    "aiSummary": "AI-oppsummering av forelesninger",
+    "exportNotes": "Eksporter studienotater",
+    "oneTimePurchase": "Ingen abonnement – engangskjøp",
+    "oneTimePayment": "engangsbetaling",
+    "buy24hAccess": "Kjøp 24-timers tilgang",
+    "professionalPlans": "Abonnementer for profesjonelle",
+    "choosePlan": "Velg planen som passer best for din arbeidshverdag.",
+    "seePricesAndPlans": "Se priser og abonnementer",
+    "allPricesExVat": "Alle priser er eks. mva. Se",
+    "fullPriceList": "fullstendig prisliste",
+    "forDetails": "for detaljer.",
+    "studentAccess": "Studenttilgang",
+    "paymentComingSoon": "Betalingsløsning kommer snart!",
+    "studentPrice": "49 kr",
+    "currencyPrefix": "kr ",
+    "plans": {
+      "free": {
+        "name": "Gratis prøveperiode",
+        "period": "7 dager",
+        "description": "Prøv alle funksjoner gratis",
+        "features": ["Transkribering av samtaler", "Notater og oppsummeringer", "Full tilgang i 7 dager"],
+        "cta": "Start gratis"
+      },
+      "pro": {
+        "name": "Pro",
+        "period": "/måned",
+        "description": "For studenter og profesjonelle",
+        "features": ["Ubegrenset transkribering", "Alle notattyper", "Flashcards og quiz", "Prioritert support"],
+        "cta": "Velg Pro"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "period": "",
+        "description": "For bedrifter og organisasjoner",
+        "features": ["Alt i Pro", "Administratormodul", "Tilpassede maler", "Dedikert support"],
+        "cta": "Kontakt oss"
+      }
+    }
+  },
+  "contactPage": {
+    "badge": "Kontakt",
+    "title": "Ta kontakt med oss",
+    "subtitle": "Har du spørsmål eller ønsker en demo? Vi hører gjerne fra deg!",
+    "form": {
+      "nameLabel": "Navn",
+      "namePlaceholder": "Ditt navn",
+      "emailLabel": "E-post",
+      "emailPlaceholder": "din@epost.no",
+      "phoneLabel": "Telefonnummer",
+      "phonePlaceholder": "+47 000 00 000",
+      "messageLabel": "Melding",
+      "messagePlaceholder": "Skriv din melding her...",
+      "submit": "Send melding",
+      "sending": "Sender...",
+      "success": "Takk for din henvendelse! Vi tar kontakt snart.",
+      "successTitle": "Melding sendt",
+      "sendAnother": "Send en ny melding",
+      "errorName": "Vennligst oppgi et gyldig navn (minst 2 tegn)",
+      "errorEmail": "Vennligst oppgi en gyldig e-postadresse",
+      "errorMessage": "Meldingen må være minst 10 tegn",
+      "errorSubmit": "Kunne ikke sende melding. Prøv igjen senere."
+    },
+    "info": {
+      "emailTitle": "E-post",
+      "emailAddress": "admin@nordiscript.no",
+      "phoneTitle": "Telefon",
+      "phoneNumber": "+47 000 00 000",
+      "addressTitle": "Adresse",
+      "addressText": "Oslo, Norge"
+    }
+  },
+  "cookiesPage": {
+    "badge": "Informasjonskapsler",
+    "title": "Vi bruker ikke cookies",
+    "subtitle": "Vi respekterer ditt personvern og har valgt en løsning helt uten sporingsmekanismer.",
+    "noCookiesTitle": "Ingen sporing, ingen bekymringer",
+    "noCookiesDescription": "NordiScript er bygget med personvern i fokus. Vi bruker verken cookies, sporingspiksler eller andre mekanismer som følger deg på nett. Du kan bruke tjenesten vår uten å bli sporet.",
+    "benefits": {
+      "privacy": {
+        "title": "Fullstendig personvern",
+        "description": "Ingen tredjeparts sporere får tilgang til dine data eller din aktivitet hos oss."
+      },
+      "respect": {
+        "title": "Respekt for brukeren",
+        "description": "Vi tror på å levere verdi uten å kompromittere ditt personvern."
+      }
+    },
+    "technicalNote": "Vi lagrer kun nødvendig informasjon lokalt i nettleseren din for å sikre at applikasjonen fungerer optimalt, som språkpreferanser og innloggingsstatus."
+  }
+}

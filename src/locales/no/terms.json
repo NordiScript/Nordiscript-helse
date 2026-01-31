@@ -1,0 +1,315 @@
+{
+  "termsPage": {
+    "badge": "Avtalevilkår",
+    "title": "Avtalevilkår for Nordiscript",
+    "lastUpdated": "Gyldig fra: 30. januar 2026",
+    "intro": "Nordiscript AS (org.nr. 937000162), Oberst Rodes vei 117 B, 1165 Oslo, e-post: kundeservice@nordiscript.no («Nordiscript», «vi») leverer en digital transkripsjonstjeneste til forbrukere («du»/«kunden»).",
+    "acceptance": "Ved å opprette konto, bestille eller ta i bruk tjenesten, aksepterer du disse vilkårene.",
+    "sections": {
+      "scope": {
+        "title": "1. Hva tjenesten er (omfang og krav)",
+        "subsections": {
+          "service": {
+            "title": "1.1 Tjenesten",
+            "content": "Automatisk transkripsjon av lyd/video til tekst, med mulighet for tilleggspakker (ekstra funksjoner)."
+          },
+          "purpose": {
+            "title": "1.2 Formål og målgruppe",
+            "content": "Tjenesten er for privat bruk (for eksempel studenter og privatpersoner)."
+          },
+          "requirements": {
+            "title": "1.3 Systemkrav",
+            "content": "Tilstrekkelig nett, moderne nettleser og kompatible filtyper."
+          },
+          "quality": {
+            "title": "1.4 Kvalitet",
+            "content": "Vi bruker KI-basert transkripsjon. Resultatet kan inneholde feil, og du bør verifisere viktige transkripsjoner."
+          }
+        }
+      },
+      "account": {
+        "title": "2. Konto, alder og sikkerhet",
+        "subsections": {
+          "age": {
+            "title": "2.1 Alderskrav",
+            "content": "Du må være 18 år, eller ha verifisert samtykke fra foresatt."
+          },
+          "personal": {
+            "title": "2.2 Personlig bruk",
+            "content": "Kontoen er personlig. Deling av innloggingsopplysninger er ikke tillatt."
+          },
+          "security": {
+            "title": "2.3 Sikkerhet",
+            "content": "Du plikter å sikre kontoopplysninger. Kontakt oss straks ved mistanke om misbruk."
+          }
+        }
+      },
+      "subscriptions": {
+        "title": "3. Abonnementstyper, inkluderte timer og tillegg",
+        "table": {
+          "headers": ["Abonnement", "Varighet", "Inkluderte timer", "Fornyelse", "Tilleggspakker"],
+          "rows": [
+            ["Ukespakke", "7 dager", "10 timer totalt", "Engang (ikke fornybar)", "Tilgjengelig"],
+            ["Månedsabonnement", "30 dager", "32 timer per måned", "Valgfri automatisk fornyelse", "Tilgjengelig"],
+            ["Semester", "6 måneder", "32 timer per måned (192 totalt)", "Valgfri automatisk fornyelse", "Tilgjengelig"]
+          ]
+        },
+        "subsections": {
+          "included": {
+            "title": "3.2 Inkludert bruk",
+            "content": "Ubrukte timer overføres normalt ikke."
+          },
+          "extra": {
+            "title": "3.3 Ekstra timer",
+            "content": "Kan kjøpes etter gjeldende prisliste."
+          },
+          "addons": {
+            "title": "3.4 Tilleggspakker",
+            "items": [
+              "Kjøpt i første halvdel av måneden → full månedspris",
+              "Kjøpt i siste halvdel → halv månedspris",
+              "Tilleggspakker følger abonnementets fornyelse og kan deaktiveres før ny periode."
+            ]
+          },
+          "fairUse": {
+            "title": "3.5 Rimelig bruk",
+            "content": "Ved åpenbart misbruk (f.eks. automatisert masseopplasting) kan vi begrense eller stanse bruk etter skriftlig varsel."
+          }
+        }
+      },
+      "payment": {
+        "title": "4. Bestilling, betaling og priser",
+        "subsections": {
+          "order": {
+            "title": "4.1 Bestilling",
+            "content": "Skjer på nordiscript.no."
+          },
+          "payment": {
+            "title": "4.2 Betaling",
+            "content": "Forhåndsbetaling med kort (Visa/Mastercard) eller Vipps. For løpende abonnement trekkes betaling ved periodestart."
+          },
+          "missing": {
+            "title": "4.3 Manglende betaling",
+            "content": "Tilgang stoppes. Faktisk bruk kan faktureres. Tilgang gjenopptas når gyldig betaling er registrert."
+          },
+          "prices": {
+            "title": "4.4 Priser",
+            "content": "Oppgis i NOK inkl. mva. Priser vises alltid på nettsiden."
+          },
+          "changes": {
+            "title": "4.5 Prisendringer",
+            "content": "Varsles minst 30 dager før endring som er til ugunst for deg. Du kan si opp før ikrafttredelse."
+          }
+        }
+      },
+      "usage": {
+        "title": "5. Bruk av tjenesten og lovlighet",
+        "subsections": {
+          "lawful": {
+            "title": "5.1 Lovlig bruk",
+            "content": "Du er ansvarlig for at du har lov til å transkribere innhold (f.eks. samtykke)."
+          },
+          "technical": {
+            "title": "5.2 Tekniske begrensninger",
+            "content": "Ikke lov å omgå sikkerhet, overbelaste systemet eller forstyrre driften."
+          },
+          "breach": {
+            "title": "5.3 Mislighold",
+            "content": "Vesentlig brudd kan føre til suspensjon eller avslutning."
+          }
+        }
+      },
+      "duration": {
+        "title": "6. Varighet, automatisk fornyelse og oppsigelse",
+        "subsections": {
+          "oneTime": {
+            "title": "6.1 Engangsabonnement",
+            "content": "Ukespakke avsluttes automatisk. Semester uten fornyelse avsluttes etter 6 måneder."
+          },
+          "recurring": {
+            "title": "6.2 Løpende abonnement",
+            "content": "Måneds- og semesterabonnement kan settes opp med automatisk fornyelse."
+          },
+          "customerCancel": {
+            "title": "6.3 Oppsigelse fra kunden",
+            "content": "Du kan si opp når som helst. For å unngå fornyelse: si opp senest 24 timer før ny periode. Du får bekreftelse på e-post."
+          },
+          "refund": {
+            "title": "6.4 Refusjon",
+            "content": "Ingen refusjon for påbegynt periode med mindre loven krever det."
+          },
+          "addons": {
+            "title": "6.5 Tilleggspakker",
+            "content": "Følger abonnementets fornyelse og kan deaktiveres før ny periode."
+          },
+          "nordiscriptCancel": {
+            "title": "6.6 Oppsigelse fra Nordiscript",
+            "items": [
+              "Ved vesentlig mislighold: umiddelbar heving etter varsel",
+              "Ved saklig grunn: 30 dagers varsel. Ubrukt forhåndsbetalt tid refunderes."
+            ]
+          }
+        }
+      },
+      "withdrawal": {
+        "title": "7. Angrerett (fjernsalg)",
+        "subsections": {
+          "deadline": {
+            "title": "7.1 Frist",
+            "content": "14 dagers angrerett. Ingen grunn kreves."
+          },
+          "digital": {
+            "title": "7.2 Digital tjeneste igangsatt før frist",
+            "content": "Samtykker du til oppstart før utløp av angrerett, og erkjenner at angreretten bortfaller, gjelder angrerettloven § 22."
+          },
+          "notStarted": {
+            "title": "7.3 Hvis du ikke har startet bruk",
+            "content": "Du kan angre innen fristen. Refusjon skjer innen 14 dager."
+          },
+          "form": {
+            "title": "7.4 Angreskjema",
+            "content": "Sendes i ordrebekreftelsen."
+          }
+        }
+      },
+      "defects": {
+        "title": "8. Mangel, oppdateringer og rettigheter etter digitalytelsesloven",
+        "subsections": {
+          "assessment": {
+            "title": "8.1 Mangelsvurdering",
+            "content": "Tjenesten må samsvare med avtalen og lovens krav."
+          },
+          "remedy": {
+            "title": "8.2 Rett til retting",
+            "content": "Feil rettes uten kostnad og innen rimelig tid."
+          },
+          "reduction": {
+            "title": "8.3 Prisavslag/heving",
+            "content": "Hvis retting ikke er mulig, kan du kreve prisavslag eller heving."
+          },
+          "updates": {
+            "title": "8.4 Oppdateringer",
+            "content": "Du må installere/aktivere nødvendige oppdateringer."
+          },
+          "contact": {
+            "title": "8.5 Kontakt",
+            "content": "Meld feil via kundeservice. Vi bekrefter mottak."
+          }
+        }
+      },
+      "liability": {
+        "title": "9. Ansvar og force majeure",
+        "subsections": {
+          "availability": {
+            "title": "9.1 Tilgjengelighet",
+            "content": "Høy oppetid tilstrebes. Ved vesentlig nedetid kan refusjon gis."
+          },
+          "indirect": {
+            "title": "9.2 Indirekte tap",
+            "content": "Vi er ikke ansvarlige for indirekte tap så langt loven tillater."
+          },
+          "limitation": {
+            "title": "9.3 Ansvarsbegrensning",
+            "content": "Maksimalt ansvar er begrenset til betalt beløp for perioden. Gjelder ikke ved grov uaktsomhet, forsett eller personskade."
+          },
+          "forceMajeure": {
+            "title": "9.4 Force majeure",
+            "content": "Vi er ikke ansvarlige ved hendelser utenfor vår kontroll."
+          }
+        }
+      },
+      "privacy": {
+        "title": "10. Personvern",
+        "subsections": {
+          "controller": {
+            "title": "10.1 Behandlingsansvarlig",
+            "content": "Nordiscript AS. Se personvernerklæringen på nettsiden."
+          },
+          "minimization": {
+            "title": "10.2 Dataminimering og lagring",
+            "items": [
+              "Lydfiler slettes innen 48 timer",
+              "Transkripsjoner lagres kryptert",
+              "Brukerinnhold slettes etter 12 måneder hvis ikke du ber om noe annet"
+            ]
+          },
+          "obligations": {
+            "title": "10.3 Dine plikter",
+            "content": "Du er ansvarlig for grunnlag (samtykke mv.) ved opplasting av opptak med andre personer."
+          },
+          "rights": {
+            "title": "10.4 Dine rettigheter",
+            "content": "Innsyn, retting, sletting, begrensning, dataportabilitet og protest."
+          }
+        }
+      },
+      "ip": {
+        "title": "11. Immaterielle rettigheter og brukerinnhold",
+        "subsections": {
+          "yourContent": {
+            "title": "11.1 Ditt innhold",
+            "content": "Du beholder alle rettigheter."
+          },
+          "ourContent": {
+            "title": "11.2 Vårt innhold",
+            "content": "Programvare og merkeelementer eies av Nordiscript eller lisensgivere."
+          }
+        }
+      },
+      "changes": {
+        "title": "12. Endringer i tjenesten og vilkårene",
+        "subsections": {
+          "serviceChanges": {
+            "title": "12.1 Tjenesteendringer",
+            "content": "Ved vesentlige endringer varsles du og kan si opp før ikrafttredelse."
+          },
+          "termsUpdates": {
+            "title": "12.2 Vilkårsoppdateringer",
+            "content": "Varsles normalt minst 14 dager før. Videre bruk innebærer aksept."
+          }
+        }
+      },
+      "customerService": {
+        "title": "13. Kundeservice og kontakt",
+        "contact": [
+          "Nettside: nordiscript.no",
+          "E-post: kundeservice@nordiscript.no",
+          "Svarfrist: normalt 1–2 virkedager",
+          "Selskap: Nordiscript AS, Oberst Rodes vei 117 B, 1165 Oslo",
+          "Org.nr: 937000162",
+          "Språk: Norsk og engelsk (skriftlig)"
+        ]
+      },
+      "marketing": {
+        "title": "14. Markedsføring og elektronisk kommunikasjon",
+        "subsections": {
+          "consent": {
+            "title": "14.1 Samtykke",
+            "content": "Direktemarkedsføring krever samtykke."
+          },
+          "withdrawal": {
+            "title": "14.2 Reservasjon",
+            "content": "Du kan når som helst trekke samtykket tilbake."
+          }
+        }
+      },
+      "disputes": {
+        "title": "15. Lovvalg og tvisteløsning",
+        "subsections": {
+          "law": {
+            "title": "15.1 Lovvalg",
+            "content": "Norsk rett gjelder."
+          },
+          "resolution": {
+            "title": "15.2 Tvister",
+            "content": "Ta kontakt for minnelig løsning. Du kan bruke Forbrukerrådet eller Forbrukerklageutvalget."
+          },
+          "odr": {
+            "title": "15.3 ODR-plattform",
+            "content": "EU-forbrukere kan bruke EUs ODR-plattform."
+          }
+        }
+      }
+    }
+  }
+}

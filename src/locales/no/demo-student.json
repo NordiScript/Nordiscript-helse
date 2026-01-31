@@ -1,0 +1,300 @@
+{
+  "studentDemo": {
+    "lectureNotes": "Forelesningsnotater",
+    "copy": "Kopier",
+    "occupationsInDevelopment": "Studieretninger under utvikling:",
+    "occupations": ["Medisin", "Jus", "Økonomi", "Psykologi", "Ingeniør", "Samfunnsfag"],
+    "tabs": {
+      "group": "Gruppediskusjon",
+      "lecture": "Forelesningsnotater"
+    },
+    "group": {
+      "speaker1": "Emma",
+      "speaker2": "Jonas",
+      "speaker3": "Sara",
+      "line1": "OK, la oss brainstorme tema for prosjektet. Jeg tenker bærekraft?",
+      "line2": "Bra idé! Kanskje fokus på mikroplast i havet?",
+      "line3": "Jeg liker det. Jeg kan ta research-delen.",
+      "line4": "Perfekt! Jonas, kan du lage presentasjonen?",
+      "line5": "Absolutt. Deadline fredag?",
+      "summary": {
+        "point1": "Tema valgt: Mikroplast i havet",
+        "point2": "Fokus på bærekraft og miljøkonsekvenser",
+        "point3": "Presentasjon med visuelt fokus"
+      },
+      "actionItems": {
+        "item1": "Research og kilder",
+        "item2": "Lage presentasjon",
+        "item3": "Skrive introduksjon"
+      }
+    },
+    "lecture": {
+      "speaker": "Foreleser",
+      "line1": "I dag skal vi se på celleånding, altså hvordan celler produserer energi.",
+      "line2": "Glukose brytes ned i tre trinn: glykolyse, sitronsyresyklus og elektrontransportkjeden.",
+      "line3": "Glykolyse skjer i cytoplasma og gir 2 ATP. De neste trinnene skjer i mitokondriene.",
+      "line4": "Totalt gir prosessen 36-38 ATP per glukosemolekyl. Viktig å huske til eksamen!",
+      "summary": {
+        "point1": "Celleånding = energiproduksjon i celler",
+        "point2": "Tre trinn: glykolyse → sitronsyresyklus → elektrontransport",
+        "point3": "Glykolyse i cytoplasma (2 ATP)",
+        "point4": "Resten i mitokondriene (34-36 ATP)",
+        "point5": "Totalt: 36-38 ATP per glukose"
+      },
+      "examTipText": "Husk totalt ATP-utbytte: 36-38 per glukosemolekyl"
+    },
+    "transcription": {
+      "groupTitle": "Gruppemøte",
+      "groupSubtitle": "Idémyldring og planlegging",
+      "lectureTitle": "Forelesning",
+      "lectureSubtitle": "Live transkripsjon"
+    },
+    "summary": {
+      "groupTitle": "Ferdig scripta",
+      "groupSubtitle": "Plan og oppgavefordeling",
+      "lectureTitle": "Studienotater",
+      "lectureSubtitle": "AI-strukturert sammendrag",
+      "decisions": "Beslutninger",
+      "mainPoints": "Hovedpunkter",
+      "whoDoesWhat": "Hvem gjør hva",
+      "examTip": "Eksamenstips"
+    },
+    "status": {
+      "active": "Aktiv",
+      "generated": "Generert"
+    },
+    "preview": {
+      "mainTopic": "Hovedtema",
+      "mainTopicContent": "Makroøkonomi: Inflasjon, renter og Phillips-kurven.",
+      "keyPoints": "Nøkkelpunkter",
+      "keyPointsItems": ["Phillips-kurven: invers inflasjon/arbeidsledighet", "Styringsrenten som hovedverktøy", "Inflasjonsmål: 2%"],
+      "example": "Eksempel",
+      "exampleContent": "Finanskrisen 2008: Ekspansiv pengepolitikk, Fed vs ECB.",
+      "followUp": "Oppfølging",
+      "followUpContent": "Les kapittel 12-14. Innlevering fredag. Kollokvie tirsdag kl 14."
+    }
+  },
+  "studentDemoPage": {
+    "back": "Tilbake",
+    "studentDemo": "Student Demo",
+    "interactiveDemo": "Interaktiv Demo",
+    "demoDescription": "Se hvordan NordiScript automatisk genererer studienotater fra forelesninger og gruppemøter.",
+    "recording": "Opptak",
+    "recording...": "Tar opp...",
+    "liveTranscription": "Live transkripsjon",
+    "notesReady": "Notater klare!",
+    "summary": "Sammendrag",
+    "keyPoints": "Hovedpunkter",
+    "actionItems": "Oppgaver",
+    "examTip": "Eksamenstips",
+    "share": "Del",
+    "pdf": "PDF",
+    "pressToRecord": "Trykk for å starte opptak",
+    "pressStartToBeginDemo": "Trykk Start demo for å begynne",
+    "listening": "Lytter...",
+    "myNotes": "Mine notater",
+    "last30days": "Siste 30 dager",
+    "notes": "Notater",
+    "shareTab": "Del",
+    "shareNotes": "Del notater",
+    "sendByEmail": "Send på e-post",
+    "shareWithGroup": "Del med kollokviegruppe",
+    "downloadPdf": "Last ned som PDF",
+    "mobileView": "Mobilvisning",
+    "studyNotes": "Studienotater",
+    "type": "Type",
+    "participants": "Deltakere",
+    "date": "Dato",
+    "startDemo": "Start demo",
+    "reset": "Nullstill",
+    "restart": "Start på nytt",
+    "aiGenerating": "AI genererer notater...",
+    "outputTitle": "Genererte notater",
+    "outputDescription": "AI-strukturerte studienotater",
+    "generatedNotes": "Genererte notater",
+    "aiGeneratedDocumentation": "AI-strukturerte studienotater",
+    "notesGeneratedAutomatically": "Notatene genereres automatisk når du stopper opptaket",
+    "worksOnMobile": "Fungerer også på mobil",
+    "mobileDescription": "Ta opp forelesninger og generer notater direkte fra mobilen din. Alt synkroniseres automatisk til skyen.",
+    "offlineSupport": "Offline-støtte",
+    "cloudSync": "Skysynkronisering",
+    "iosAndroid": "iOS og Android",
+    "copy": "Kopier",
+    "notesCopied": "Notater kopiert!",
+    "download": "Last ned PDF",
+    "sendEmail": "Send på e-post",
+    "sendNotesByEmail": "Send notater på e-post",
+    "emailDescription": "Skriv inn e-postadressen du vil sende notatene til.",
+    "emailAddress": "E-postadresse",
+    "emailDialogTitle": "Send notater på e-post",
+    "emailDialogDescription": "Skriv inn e-postadressen du vil sende notatene til.",
+    "emailPlaceholder": "epost@eksempel.no",
+    "cancel": "Avbryt",
+    "send": "Send",
+    "emailSent": "E-post sendt til",
+    "pdfDownloaded": "PDF lastet ned!",
+    "readyToTry": "Klar til å prøve selv?",
+    "startFree": "Start gratis",
+    "scenarios": {
+      "groupProject": {
+        "name": "Gruppeprosjekt",
+        "sessionType": "Gruppemøte",
+        "participants": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "speakers": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "conversation": {
+          "1": "OK, la oss starte. Vi må bestemme tema for prosjektet.",
+          "2": "Hva med klimaendringer? Det er aktuelt og relevant.",
+          "3": "Bra idé! Vi kan fokusere på fornybar energi.",
+          "4": "Jeg kan ta research-delen om solenergi.",
+          "5": "Jonas, kan du se på vindkraft?",
+          "6": "Absolutt! Og jeg kan skrive om vannkraft.",
+          "7": "Perfekt. Mathias tar presentasjonen?",
+          "8": "Ja, jeg lager PowerPoint. Frist fredag?",
+          "9": "Fredag passer. Møtes igjen onsdag for gjennomgang."
+        },
+        "summary": "Gruppemøte for å planlegge prosjekt om fornybar energi. Valgte klimaendringer som overordnet tema med fokus på sol-, vind- og vannkraft. Oppgaver fordelt mellom teammedlemmene.",
+        "keyPoints": {
+          "1": "Tema: Klimaendringer og fornybar energi",
+          "2": "Fokusområder: Solenergi, vindkraft, vannkraft",
+          "3": "Presentasjon skal leveres fredag"
+        },
+        "decisions": {
+          "1": "Valgt fornybar energi som hovedtema",
+          "2": "Frist for prosjektlevering: fredag"
+        },
+        "actions": {
+          "1": { "text": "Research om solenergi", "assignee": "Mathias", "deadline": "Onsdag" },
+          "2": { "text": "Research om vindkraft", "assignee": "Jonas", "deadline": "Onsdag" },
+          "3": { "text": "Research om vannkraft", "assignee": "Sara", "deadline": "Onsdag" },
+          "4": { "text": "Lage presentasjon", "assignee": "Emma", "deadline": "Fredag" }
+        }
+      },
+      "lecture": {
+        "name": "Biologi-forelesning",
+        "sessionType": "Forelesning",
+        "participants": {
+          "professor": "Professor Hansen"
+        },
+        "speakers": {
+          "professor": "Professor"
+        },
+        "conversation": {
+          "1": "I dag skal vi se på celleånding – hvordan celler produserer energi.",
+          "2": "Celleånding er en katabolsk prosess som bryter ned glukose.",
+          "3": "Prosessen har tre hovedtrinn: glykolyse, sitronsyresyklus og elektrontransport.",
+          "4": "Glykolyse skjer i cytoplasma og gir 2 ATP.",
+          "5": "Sitronsyresyklusen foregår i mitokondriene.",
+          "6": "Her dannes NADH og FADH2 som brukes i elektrontransportkjeden.",
+          "7": "Elektrontransportkjeden produserer mesteparten av ATP – opptil 34 molekyler.",
+          "8": "Totalt gir celleånding 36-38 ATP per glukosemolekyl. Viktig for eksamen!"
+        },
+        "summary": "Forelesning om celleånding og energiproduksjon i celler. Dekket alle tre trinn: glykolyse (2 ATP), sitronsyresyklus og elektrontransportkjeden (34 ATP). Total ATP-produksjon: 36-38 per glukose.",
+        "keyPoints": {
+          "1": "Celleånding = nedbrytning av glukose for energi",
+          "2": "Tre trinn: glykolyse → sitronsyresyklus → elektrontransport",
+          "3": "Glykolyse: skjer i cytoplasma, gir 2 ATP",
+          "4": "Sitronsyresyklus: i mitokondriene, produserer NADH/FADH2",
+          "5": "Elektrontransport: 34 ATP, mesteparten av energiproduksjonen"
+        },
+        "actions": {
+          "1": { "text": "Les kapittel 7 i læreboka", "deadline": "Før neste forelesning" },
+          "2": { "text": "Gjør oppgave 7.1-7.5", "deadline": "Torsdag" }
+        },
+        "examTip": "Husk total ATP-produksjon: 36-38 per glukosemolekyl. Vanlig eksamensSpørsmål!"
+      },
+      "studyGroup": {
+        "name": "Kollokviegruppe",
+        "sessionType": "Kollokvie",
+        "participants": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "speakers": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "conversation": {
+          "1": "OK, la oss gå gjennom pensum til eksamen. Starter med kapittel 3.",
+          "2": "Jeg sliter med markedslikevekt. Kan noen forklare?",
+          "3": "Det er der tilbud møter etterspørsel. Se på grafene.",
+          "4": "Når prisen er over likevekt, får du overskudd av varer.",
+          "5": "Og under likevekt får du mangel. Logisk egentlig!",
+          "6": "Hva med elastisitet? Det er forvirrende.",
+          "7": "Tenk på det som prisfølsomhet. Høy elastisitet = stor endring i etterspørsel.",
+          "8": "Takk! Mye klarere nå. Skal vi ta en pause?"
+        },
+        "summary": "Kollokviemøte for eksamenforberedelse i økonomi. Gjennomgikk markedslikevekt, tilbud/etterspørsel og elastisitet. Gruppa hjalp hverandre med vanskelige konsepter.",
+        "keyPoints": {
+          "1": "Markedslikevekt: der tilbud = etterspørsel",
+          "2": "Over likevektspris → overskudd, under → mangel",
+          "3": "Elastisitet = prisfølsomhet",
+          "4": "Høy elastisitet betyr stor endring i etterspørsel ved prisendring"
+        },
+        "actions": {
+          "1": { "text": "Øve mer på elastisitetsberegninger", "deadline": "Før eksamen" },
+          "2": { "text": "Lage sammendrag av kapittel 3", "assignee": "Mia" },
+          "3": { "text": "Finne eksamensoppgaver", "assignee": "Tobias" }
+        },
+        "examTip": "Elastisitet: Hvis E > 1 er varen elastisk, E < 1 er uelastisk. Beregn med prosent!"
+      },
+      "presentation": {
+        "name": "Presentasjonsøvelse",
+        "sessionType": "Øvelse",
+        "participants": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "speakers": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "conversation": {
+          "1": "Skal vi øve på presentasjonen? Jeg tar innledningen først.",
+          "2": "Bra! Start med å fange oppmerksomheten med et spørsmål.",
+          "3": "OK: 'Visste du at 70% av plast i havet kommer fra ti elver?'",
+          "4": "Perfekt hook! Deretter kan du introdusere temaet.",
+          "5": "Temaet er plastforurensning og tiltak vi kan gjøre.",
+          "6": "Husk å snakke sakte og bruke øyekontakt.",
+          "7": "Jeg øver på det. Kan du time meg?",
+          "8": "Du brukte 4 minutter. Målet er 5, så du har litt å fylle på."
+        },
+        "summary": "Øvelse på muntlig presentasjon om plastforurensning. Lisa øvde på innledning med hook-spørsmål. Henrik ga tilbakemelding på tempo og øyekontakt. Presentasjonen er 4 minutter, målet er 5.",
+        "keyPoints": {
+          "1": "Hook-spørsmål fanger oppmerksomhet",
+          "2": "Tema: Plastforurensning og tiltak",
+          "3": "Snakk sakte og bruk øyekontakt",
+          "4": "Nåværende lengde: 4 min, mål: 5 min"
+        },
+        "decisions": {
+          "1": "Beholde hook-spørsmålet om plastelver",
+          "2": "Legge til mer innhold for å nå 5 minutter"
+        },
+        "actions": {
+          "1": { "text": "Utvide hoveddelen med flere eksempler", "assignee": "Lisa", "deadline": "I morgen" },
+          "2": { "text": "Lage støttekort med nøkkelpunkter", "assignee": "Henrik", "deadline": "I morgen" },
+          "3": { "text": "Generalprøve med hele gruppa", "deadline": "Torsdag" }
+        }
+      }
+    },
+    "previousNotes": {
+      "1": { "title": "Cellebiologi kap. 7", "course": "BIO101", "date": "I dag 10:15", "type": "Forelesning" },
+      "2": { "title": "Prosjektmøte klima", "course": "MIL200", "date": "I går 14:00", "type": "Gruppe" },
+      "3": { "title": "Økonomi kollokvie", "course": "ØKO100", "date": "12. jan", "type": "Kollokvie" },
+      "4": { "title": "Statistikk formler", "course": "STA110", "date": "10. jan", "type": "Notater" }
+    }
+  }
+}

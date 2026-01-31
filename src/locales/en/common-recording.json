@@ -1,0 +1,166 @@
+{
+  "recording": {
+    "sessionError": "Session error",
+    "couldNotCreateSession": "Could not create session",
+    "couldNotCreateMeetingSession": "Could not create meeting session",
+    "transcriptionFailed": "Transcription failed",
+    "transcriptionFailedDesc": "Could not transcribe audio. Please try again.",
+    "noTranscription": "No transcription",
+    "noTranscriptionDesc": "No transcription available for this session.",
+    "recordingFailed": "Recording failed",
+    "couldNotSendAudio": "Could not send audio",
+    "startError": "Start error",
+    "couldNotStart": "Could not start recording",
+    "serverError": "Server error",
+    "serverErrorDesc": "A server error occurred. Please try again later.",
+    "started": "Recording started",
+    "listeningToConversation": "Listening to the conversation...",
+    "listeningToMeeting": "Listening to the meeting...",
+    "paused": "Paused",
+    "pressPlayToContinue": "Press play to continue",
+    "resumed": "Resumed",
+    "listeningAgain": "Listening again...",
+    "stopped": "Recording stopped",
+    "meetingRecordingStopped": "Meeting recording stopped",
+    "canGenerateSummary": "You can now generate a summary",
+    "noActiveSession": "No active session",
+    "noActiveSessionFound": "No active session found",
+    "startRecordingFirst": "Start recording first",
+    "generatingSummary": "Generating summary",
+    "aiAnalyzing": "AI is analyzing the conversation...",
+    "summaryGenerated": "Summary generated",
+    "summaryGeneratedDesc": "The summary is ready",
+    "generationInProgress": "Generation in progress",
+    "summaryWillAppear": "The summary will appear automatically",
+    "progressCompleting": "Completing...",
+    "generateSummaries": "Generate summaries",
+    "generateJournalFirst": "Generate journal note first",
+    "generatingReferral": "Generating referral",
+    "aiGeneratingReferral": "AI is generating referral...",
+    "referralGenerated": "Referral generated",
+    "referralReady": "The referral is ready",
+    "referralWillAppear": "The referral will appear automatically",
+    "testDataAdded": "Test data added",
+    "testDataAddedDesc": "Test data has been added to the session",
+    "processing": "Processing",
+    "summaryBeingGenerated": "Summary is being generated. Please wait...",
+    "summaryReady": "The meeting summary is ready.",
+    "couldNotFetchSummary": "Could not fetch summary",
+    "summaryNotWritten": "Make.com responded, but the summary was not written to the database. Check logs and try again.",
+    "couldNotGenerateSummary": "Could not generate summary",
+    "couldNotReadAudio": "Could not read audio data",
+    "speedModeLabel": "Fast preview",
+    "speedModeTooltip": "When ON, the browser API is used for 10 seconds for text preview. When OFF, only secure transfer to Deepgram is used – best for sensitive data."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again later.",
+    "auth": {
+      "generic": "An authentication error occurred",
+      "sessionExpired": "Your session has expired. Please log in again.",
+      "noPermission": "You do not have access to this action",
+      "wrongCredentials": "Wrong email or password",
+      "userExists": "This email address is already registered"
+    },
+    "connection": {
+      "failed": "Could not connect to the server. Check your internet connection."
+    },
+    "database": {
+      "operationFailed": "Database operation failed. Please try again."
+    },
+    "validation": {
+      "invalidEmail": "Invalid email address",
+      "requiredField": "Required field is missing",
+      "duplicateEntry": "This entry already exists"
+    },
+    "rateLimit": "Too many attempts. Please wait before trying again.",
+    "file": {
+      "tooLarge": "File is too large",
+      "uploadFailed": "Could not upload file"
+    },
+    "external": {
+      "fikenFailed": "Could not communicate with Fiken",
+      "emailServiceFailed": "Could not send email"
+    },
+    "subscription": {
+      "updateFailed": "Could not update subscription"
+    },
+    "invoice": {
+      "operationFailed": "Invoice operation failed"
+    },
+    "organization": {
+      "updateFailed": "Could not update organization"
+    },
+    "member": {
+      "operationFailed": "Member operation failed"
+    },
+    "email": {
+      "sendFailed": "Could not send email"
+    },
+    "document": {
+      "operationFailed": "Document operation failed"
+    },
+    "pricing": {
+      "updateFailed": "Could not update price"
+    },
+    "addon": {
+      "operationFailed": "Add-on operation failed"
+    },
+    "ticket": {
+      "operationFailed": "Support ticket could not be processed"
+    },
+    "rating": {
+      "operationFailed": "Rating operation failed"
+    },
+    "settings": {
+      "saveFailed": "Could not save settings"
+    },
+    "language": {
+      "operationFailed": "Language operation failed"
+    },
+    "audio": {
+      "processingFailed": "Could not process audio file"
+    },
+    "unknown_error": "An unexpected error occurred. Please try again later.",
+    "noSessionId": "No session ID provided"
+  },
+  "transcription": {
+    "paused": "Recording is paused",
+    "processingInBackground": "Transcription is happening in the background. You can see the result when the recording is finished.",
+    "startupDisclaimer": "The first 10 seconds are shown here so you can see the microphone is working. After that, transcription happens in the background.",
+    "previewLabel": "preview",
+    "liveLabel": "live"
+  },
+  "dateFormats": {
+    "short": "MMM d",
+    "dateTime": "MMM d, yyyy, HH:mm",
+    "dateTimeLong": "MMMM d, yyyy, HH:mm"
+  },
+  "occupations": {
+    "doctor": "Doctor",
+    "nurse": "Nurse",
+    "physiotherapist": "Physiotherapist",
+    "psychologist": "Psychologist",
+    "dentist": "Dentist",
+    "veterinarian": "Veterinarian",
+    "other_health": "Other healthcare professional",
+    "university_student": "University student",
+    "college_student": "College student",
+    "phd_researcher": "PhD researcher",
+    "high_school": "High school student",
+    "other_student": "Other student",
+    "site_inspector": "Site inspector",
+    "plumber": "Plumber",
+    "electrician": "Electrician",
+    "carpenter": "Carpenter",
+    "engineer": "Engineer",
+    "project_manager": "Project manager",
+    "other_field": "Other field work",
+    "consultant": "Consultant",
+    "sales": "Sales",
+    "manager": "Manager",
+    "lawyer": "Lawyer",
+    "accountant": "Accountant",
+    "hr": "HR",
+    "other_business": "Other business"
+  }
+}

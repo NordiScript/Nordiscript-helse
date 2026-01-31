@@ -1,0 +1,37 @@
+{
+  "aboutPage": {
+    "badge": "Om oss",
+    "title": "Nordiscript: En familiebedrift med et ønske om å forenkle hverdagen.",
+    "heroOverlay": "Teknologi som forsterker menneskelig interaksjon",
+    "story": {
+      "p1": "Historien om Nordiscript begynte som en idé rundt middagsbordet. Med et felles ønske om at teknologi og innovasjon skal forenkle menneskers hverdag, bestemte vi oss for å bygge noe sammen.",
+      "p2": "Vårt mål er enkelt: å frigjøre verdifull tid for folk i alle bransjer og få fokuset over på innholdet i samtalene.",
+      "p3": "Nordiscript er mer enn bare programvare; det er resultatet av et felles engasjement for å gjøre en forskjell.",
+      "p4": "Vi tror på teknologi som forsterker, ikke erstatter, menneskelig interaksjon og innsikt."
+    },
+    "timeline": {
+      "title": "Vår reise",
+      "events": [
+        { "year": "2023", "title": "Ideen ble født", "description": "En samtale rundt middagsbordet startet det hele." },
+        { "year": "2024", "title": "Nordiscript lanseres", "description": "Den første versjonen ble tilgjengelig for helsepersonell i Norge." },
+        { "year": "2024", "title": "Utvidelse til nye bransjer", "description": "Student-, business- og feltløsninger ble lansert." },
+        { "year": "2025", "title": "Videre vekst", "description": "Kontinuerlig forbedring og utvidelse for å nå enda flere." }
+      ]
+    },
+    "values": {
+      "title": "Våre verdier",
+      "innovation": { "title": "Innovasjon", "description": "Moderne AI-teknologi og brukersentrert design for å skape løsninger som faktisk fungerer." },
+      "simplicity": { "title": "Enkelhet", "description": "Kompleks teknologi skal være enkel å bruke. Vi fokuserer på intuitive løsninger." },
+      "trust": { "title": "Tillit", "description": "Dine data er trygge hos oss. Sikkerhet og personvern er grunnleggende verdier." }
+    },
+    "contact": {
+      "title": "Ta kontakt",
+      "email": "E-post",
+      "emailAddress": "kontakt@nordiscript.no",
+      "phone": "Telefon",
+      "phoneNumber": "+47 XX XX XX XX",
+      "address": "Adresse",
+      "addressText": "Oslo, Norge"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "support": {
+    "title": "Kundsupport",
+    "newTicket": "Nytt ärende",
+    "newTicketDescription": "Beskriv problemet eller frågan, så svarar vi så snart som möjligt.",
+    "subject": "Ämne",
+    "subjectPlaceholder": "Kort beskrivning av ärendet...",
+    "category": "Kategori",
+    "message": "Meddelande",
+    "messagePlaceholder": "Beskriv ditt ärende i detalj...",
+    "replyPlaceholder": "Skriv ditt svar här...",
+    "sendTicket": "Skicka ärende",
+    "sendReply": "Skicka svar",
+    "pressCtrlEnter": "Tryck Ctrl+Enter för att skicka",
+    "noMessages": "Inga meddelanden i detta ärende",
+    "you": "Du",
+    "customerSupport": "Kundsupport",
+    "customer": "Kund",
+    "created": "Skapad",
+    "resolved": "Löst",
+    "ticketCreated": "Ärende skapat",
+    "ticketCreatedDesc": "Vi svarar så snart som möjligt",
+    "replySent": "Svar skickat",
+    "couldNotSendReply": "Kunde inte skicka svar",
+    "couldNotCreateTicket": "Kunde inte skapa ärende",
+    "tryAgainLater": "Försök igen senare",
+    "statusUpdated": "Ärendestatus uppdaterad",
+    "couldNotUpdateStatus": "Kunde inte uppdatera status",
+    "ticketClosed": "Detta ärende är",
+    "closedStatus": "stängt",
+    "resolvedStatus": "löst",
+    "categories": {
+      "general": "Allmän fråga",
+      "technical": "Tekniskt problem",
+      "billing": "Faktura/betalning",
+      "feature": "Funktionsönskemål",
+      "other": "Annat"
+    },
+    "statuses": {
+      "open": "Öppen",
+      "in_progress": "Under behandling",
+      "waiting_for_customer": "Väntar på svar",
+      "resolved": "Löst",
+      "closed": "Stängd"
+    },
+    "priorities": {
+      "low": "Låg",
+      "normal": "Normal",
+      "high": "Hög",
+      "urgent": "Brådskande"
+    },
+    "rating": {
+      "title": "Hur var din upplevelse?",
+      "description": "Hjälp oss att bli bättre genom att betygsätta din supportupplevelse",
+      "submitRating": "Skicka betyg",
+      "thankYou": "Tack för ditt betyg!",
+      "thankYouFeedback": "Tack för återkopplingen!",
+      "feedbackHelps": "Ditt betyg hjälper oss att bli bättre",
+      "couldNotSubmit": "Kunde inte skicka betyg",
+      "selectRating": "Välj ett betyg först",
+      "commentPlaceholder": "Lämna en valfri kommentar om din upplevelse...",
+      "characters": "tecken",
+      "labels": {
+        "1": "Mycket missnöjd",
+        "2": "Missnöjd",
+        "3": "Neutral",
+        "4": "Nöjd",
+        "5": "Mycket nöjd",
+        "default": "Välj ett betyg"
+      }
+    }
+  },
+  "supportChat": {
+    "title": "Hej! Hur kan vi hjälpa dig?",
+    "subtitle": "Fråga oss om vad som helst. Våra AI-assistenter hjälper dig gärna med enkla frågor, eller så kan vi skapa ett ärende åt dig.",
+    "inputPlaceholder": "Skriv ditt meddelande...",
+    "disclaimer": "AI kan göra fel. Kontrollera viktig information.",
+    "send": "Skicka",
+    "minimizeChat": "Minimera chatt",
+    "typingIndicator": "Skriver...",
+    "errorSendingMessage": "Kunde inte skicka meddelande. Försök igen.",
+    "welcomeMessage": "Hej! Jag är här för att hjälpa dig. Hur kan jag bistå dig idag?",
+    "createTicket": "Skapa ärende",
+    "ticketSuggestion": "Vill du att jag skapar ett ärende åt dig så att en av våra rådgivare kan hjälpa dig vidare?",
+    "createYes": "Ja, skapa ärende",
+    "createNo": "Nej, tack",
+    "ticketCreated": "Ärende skapat!",
+    "ticketCreatedDesc": "Ärende #{{number}} har skapats. Vi svarar så snart som möjligt.",
+    "viewTicket": "Visa ärendet",
+    "reopen": "Återöppna",
+    "seeAllTickets": "Se alla ärenden i inställningar",
+    "status": {
+      "open": "Öppen",
+      "inProgress": "Under behandling",
+      "waitingForCustomer": "Väntar på dig",
+      "resolved": "Löst",
+      "closed": "Stängd"
+    },
+    "createdFromChatbot": "Skapad från chatbot",
+    "systemPrompt": "Du är NordiScripts AI-kundassistent. Du hjälper användare med frågor om NordiScript, en transkriptionsapp för vårdpersonal och andra yrken.\n\nVIKTIG PRODUKTINFORMATION:\n- NordiScript är en tal-till-text-lösning som transkriberar konsultationer\n- Appen genererar journalanteckningar och patientsammanfattningar automatiskt\n- Stöder 12 språk för patientsammanfattningar\n- Data lagras endast i 24 timmar för integritet\n- All data är krypterad\n\nRIKTLINJER:\n- Svara alltid på svenska\n- Var vänlig och professionell\n- Ge korta, koncisa svar"
+  },
+  "aiDisclaimer": {
+    "title": "AI-genererat innehåll",
+    "description": "Detta innehåll är genererat av AI och kan innehålla fel. Verifiera alltid viktig information.",
+    "summary": "Sammanfattningen är genererad av AI med förbehåll för fel. Du ansvarar för att redigera och godkänna den färdiga anteckningen.",
+    "meeting": "Mötesprotokollet är genererat av AI med förbehåll för fel. Du ansvarar för att redigera och godkänna den färdiga anteckningen.",
+    "journal": "Journalanteckningen är genererad av AI med förbehåll för fel. Du ansvarar för att redigera och godkänna den färdiga anteckningen.",
+    "referral": "Remissen är genererad av AI med förbehåll för fel. Du ansvarar för att redigera och godkänna det färdiga dokumentet."
+  },
+  "status": {
+    "open": "Öppen",
+    "inProgress": "Under behandling",
+    "waitingForCustomer": "Väntar på svar",
+    "resolved": "Löst",
+    "closed": "Stängd"
+  }
+}

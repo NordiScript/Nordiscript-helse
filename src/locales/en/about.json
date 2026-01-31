@@ -1,0 +1,37 @@
+{
+  "aboutPage": {
+    "badge": "About Us",
+    "title": "Nordiscript: A family business with a desire to simplify everyday life.",
+    "heroOverlay": "Technology that enhances human interaction",
+    "story": {
+      "p1": "The story of Nordiscript began as an idea around the dinner table. With a shared desire for technology and innovation to simplify people's everyday lives, we decided to build something together.",
+      "p2": "Our goal is simple: to free up valuable time for people in all industries and shift the focus to the content of conversations.",
+      "p3": "Nordiscript is more than just software; it's the result of a shared commitment to making a difference.",
+      "p4": "We believe in technology that enhances, not replaces, human interaction and insight."
+    },
+    "timeline": {
+      "title": "Our Journey",
+      "events": [
+        { "year": "2023", "title": "The idea was born", "description": "A conversation around the dinner table started it all." },
+        { "year": "2024", "title": "Nordiscript launches", "description": "The first version became available to healthcare professionals in Norway." },
+        { "year": "2024", "title": "Expansion to new industries", "description": "Student, business, and field solutions were launched." },
+        { "year": "2025", "title": "Continued growth", "description": "Continuous improvement and expansion to reach even more people." }
+      ]
+    },
+    "values": {
+      "title": "Our Values",
+      "innovation": { "title": "Innovation", "description": "Modern AI technology and user-centered design to create solutions that actually work." },
+      "simplicity": { "title": "Simplicity", "description": "Complex technology should be easy to use. We focus on intuitive solutions." },
+      "trust": { "title": "Trust", "description": "Your data is safe with us. Security and privacy are fundamental values." }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "email": "Email",
+      "emailAddress": "kontakt@nordiscript.no",
+      "phone": "Phone",
+      "phoneNumber": "+47 XX XX XX XX",
+      "address": "Address",
+      "addressText": "Oslo, Norway"
+    }
+  }
+}

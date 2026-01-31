@@ -1,0 +1,131 @@
+{
+  "supportCenter": {
+    "title": "Support Center",
+    "subtitle": "Handle tickets and emails from one place",
+    "openTickets": "{{count}} open tickets",
+    "inProgress": "{{count}} in progress",
+    "unhandledEmails": "{{count}} unhandled emails",
+    "searchPlaceholder": "Search cases, emails, subject...",
+    "filterAll": "All",
+    "filterTickets": "Tickets",
+    "filterEmails": "Emails",
+    "allStatuses": "All statuses",
+    "viewList": "List",
+    "viewSplit": "Split",
+    "loading": "Loading...",
+    "noItemsFound": "No items found",
+    "selectItemToView": "Select an item to view details",
+    "noMessagesYet": "No messages yet",
+    "from": "From",
+    "to": "To",
+    "createdVia": "Created via {{channel}}",
+    "unknown": "Unknown",
+    "email": "Email",
+    "notAssigned": "Not assigned",
+    "internalNote": "Internal note",
+    "writeInternalNote": "Write an internal note...",
+    "writeReply": "Write a reply ({{channel}})...",
+    "writeEmailReply": "Write a reply...",
+    "sending": "Sending...",
+    "addNote": "Add note",
+    "sendReply": "Send reply",
+    "support": "Support",
+    "keyboardNav": "navigate",
+    "keyboardOpen": "open",
+    "keyboardClose": "close",
+    "status": {
+      "open": "Open",
+      "in_progress": "In progress",
+      "waiting_for_customer": "Waiting for customer",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "priority": {
+      "low": "Low",
+      "normal": "Normal",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "channel": {
+      "email": "Email",
+      "chat": "Chat",
+      "phone": "Phone",
+      "internal": "Internal"
+    },
+    "statusUpdated": "Status updated",
+    "priorityUpdated": "Priority updated",
+    "assignmentUpdated": "Assignment updated",
+    "internalNoteAdded": "Internal note added",
+    "replySent": "Reply sent",
+    "couldNotSendReply": "Could not send reply",
+    "couldNotSendEmail": "Could not send email"
+  },
+  "tickets": {
+    "title": "Support Tickets",
+    "subtitle": "Handle customer inquiries and support cases",
+    "open": "open",
+    "inProgress": "in progress",
+    "searchPlaceholder": "Search for ticket number, subject, email...",
+    "filterByStatus": "Filter by status",
+    "allStatuses": "All statuses",
+    "table": {
+      "ticketNo": "Ticket #",
+      "subject": "Subject",
+      "from": "From",
+      "organization": "Organization",
+      "status": "Status",
+      "priority": "Priority",
+      "rating": "Rating",
+      "created": "Created",
+      "loading": "Loading tickets...",
+      "noTickets": "No tickets found",
+      "unknown": "Unknown"
+    },
+    "status": {
+      "open": "Open",
+      "in_progress": "In progress",
+      "waiting_for_customer": "Waiting for customer",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "priority": {
+      "low": "Low",
+      "normal": "Normal",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "channel": {
+      "email": "Email",
+      "chat": "Chat",
+      "phone": "Phone",
+      "internal": "Internal"
+    },
+    "dialog": {
+      "statusLabel": "Status",
+      "priorityLabel": "Priority",
+      "assignedTo": "Assigned to",
+      "unassigned": "Unassigned",
+      "customerRating": "Customer rating",
+      "notRatedYet": "Not rated yet",
+      "noMessages": "No messages yet",
+      "internalNote": "Internal note",
+      "writeInternalNote": "Write an internal note...",
+      "writeReply": "Write a reply ({{channel}})...",
+      "addNote": "Add note",
+      "sendEmail": "Send email",
+      "sendReply": "Send reply",
+      "sending": "Sending..."
+    },
+    "toast": {
+      "statusUpdated": "Status updated",
+      "statusUpdateError": "Could not update status",
+      "priorityUpdated": "Priority updated",
+      "priorityUpdateError": "Could not update priority",
+      "assignmentUpdated": "Assignment updated",
+      "assignmentUpdateError": "Could not update assignment",
+      "internalNoteAdded": "Internal note added",
+      "replySent": "Reply sent via {{channel}}",
+      "replyError": "Could not send reply"
+    }
+  }
+}

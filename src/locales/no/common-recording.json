@@ -1,0 +1,166 @@
+{
+  "recording": {
+    "sessionError": "Sesjonsfeil",
+    "couldNotCreateSession": "Kunne ikke opprette sesjon",
+    "couldNotCreateMeetingSession": "Kunne ikke opprette møtesesjon",
+    "transcriptionFailed": "Transkripsjon feilet",
+    "transcriptionFailedDesc": "Kunne ikke transkribere lyd. Prøv igjen.",
+    "noTranscription": "Ingen transkripsjon",
+    "noTranscriptionDesc": "Ingen transkripsjon tilgjengelig for denne sesjonen.",
+    "recordingFailed": "Opptak feilet",
+    "couldNotSendAudio": "Kunne ikke sende lyd",
+    "startError": "Oppstartsfeil",
+    "couldNotStart": "Kunne ikke starte opptak",
+    "serverError": "Serverfeil",
+    "serverErrorDesc": "En serverfeil oppstod. Prøv igjen senere.",
+    "started": "Opptak startet",
+    "listeningToConversation": "Lytter til samtalen...",
+    "listeningToMeeting": "Lytter til møtet...",
+    "paused": "Satt på pause",
+    "pressPlayToContinue": "Trykk play for å fortsette",
+    "resumed": "Gjenopptatt",
+    "listeningAgain": "Lytter igjen...",
+    "stopped": "Opptak stoppet",
+    "meetingRecordingStopped": "Møteopptak stoppet",
+    "canGenerateSummary": "Du kan nå generere et sammendrag",
+    "noActiveSession": "Ingen aktiv sesjon",
+    "noActiveSessionFound": "Ingen aktiv sesjon funnet",
+    "startRecordingFirst": "Start opptak først",
+    "generatingSummary": "Genererer sammendrag",
+    "aiAnalyzing": "AI analyserer samtalen...",
+    "summaryGenerated": "Sammendrag generert",
+    "summaryGeneratedDesc": "Sammendraget er klart",
+    "generationInProgress": "Generering pågår",
+    "summaryWillAppear": "Sammendraget vil vises automatisk",
+    "progressCompleting": "Fullfører...",
+    "generateSummaries": "Generer sammendrag",
+    "generateJournalFirst": "Generer journalnotat først",
+    "generatingReferral": "Genererer henvisning",
+    "aiGeneratingReferral": "AI genererer henvisning...",
+    "referralGenerated": "Henvisning generert",
+    "referralReady": "Henvisningen er klar",
+    "referralWillAppear": "Henvisningen vil vises automatisk",
+    "testDataAdded": "Testdata lagt til",
+    "testDataAddedDesc": "Testdata er lagt til i sesjonen",
+    "processing": "Behandler",
+    "summaryBeingGenerated": "Sammendrag genereres. Vennligst vent...",
+    "summaryReady": "Møtesammendraget er klart.",
+    "couldNotFetchSummary": "Kunne ikke hente sammendrag",
+    "summaryNotWritten": "Make.com svarte, men sammendraget ble ikke skrevet til databasen. Sjekk logg og prøv igjen.",
+    "couldNotGenerateSummary": "Kunne ikke generere sammendrag",
+    "couldNotReadAudio": "Kunne ikke lese lyd-data",
+    "speedModeLabel": "Lynrask forhåndsvisning",
+    "speedModeTooltip": "Ved PÅ brukes nettleserens API i 10 sek for forhåndsvisning av tekst. Ved AV brukes kun sikker overføring til Deepgram – best egnet for sensitive data."
+  },
+  "errors": {
+    "generic": "Noe gikk galt. Prøv igjen senere.",
+    "auth": {
+      "generic": "Det oppstod en autentiseringsfeil",
+      "sessionExpired": "Økten din har utløpt. Vennligst logg inn på nytt.",
+      "noPermission": "Du har ikke tilgang til denne handlingen",
+      "wrongCredentials": "Feil e-post eller passord",
+      "userExists": "Denne e-postadressen er allerede registrert"
+    },
+    "connection": {
+      "failed": "Kunne ikke koble til serveren. Sjekk internettforbindelsen din."
+    },
+    "database": {
+      "operationFailed": "Databaseoperasjonen feilet. Prøv igjen."
+    },
+    "validation": {
+      "invalidEmail": "Ugyldig e-postadresse",
+      "requiredField": "Påkrevd felt mangler",
+      "duplicateEntry": "Denne oppføringen finnes allerede"
+    },
+    "rateLimit": "For mange forsøk. Vent litt før du prøver igjen.",
+    "file": {
+      "tooLarge": "Filen er for stor",
+      "uploadFailed": "Kunne ikke laste opp filen"
+    },
+    "external": {
+      "fikenFailed": "Kunne ikke kommunisere med Fiken",
+      "emailServiceFailed": "Kunne ikke sende e-post"
+    },
+    "subscription": {
+      "updateFailed": "Kunne ikke oppdatere abonnementet"
+    },
+    "invoice": {
+      "operationFailed": "Fakturaoperasjonen feilet"
+    },
+    "organization": {
+      "updateFailed": "Kunne ikke oppdatere organisasjonen"
+    },
+    "member": {
+      "operationFailed": "Medlemsoperasjonen feilet"
+    },
+    "email": {
+      "sendFailed": "Kunne ikke sende e-post"
+    },
+    "document": {
+      "operationFailed": "Dokumentoperasjonen feilet"
+    },
+    "pricing": {
+      "updateFailed": "Kunne ikke oppdatere prisen"
+    },
+    "addon": {
+      "operationFailed": "Tilleggsoperasjonen feilet"
+    },
+    "ticket": {
+      "operationFailed": "Supporthenvendelsen kunne ikke behandles"
+    },
+    "rating": {
+      "operationFailed": "Vurderingsoperasjonen feilet"
+    },
+    "settings": {
+      "saveFailed": "Kunne ikke lagre innstillingene"
+    },
+    "language": {
+      "operationFailed": "Språkoperasjonen feilet"
+    },
+    "audio": {
+      "processingFailed": "Kunne ikke behandle lydfilen"
+    },
+    "unknown_error": "En uventet feil oppstod. Prøv igjen senere.",
+    "noSessionId": "Ingen sesjons-ID oppgitt"
+  },
+  "transcription": {
+    "paused": "Opptak er satt på pause",
+    "processingInBackground": "Transkribering pågår i bakgrunnen. Du kan se resultatet når opptaket er ferdig.",
+    "startupDisclaimer": "De første 10 sekundene vises her så du ser at mikrofonen fungerer. Deretter skjer transkriberingen i bakgrunnen.",
+    "previewLabel": "forhåndsvisning",
+    "liveLabel": "live"
+  },
+  "dateFormats": {
+    "short": "dd. MMM",
+    "dateTime": "dd. MMM yyyy, HH:mm",
+    "dateTimeLong": "dd. MMMM yyyy, HH:mm"
+  },
+  "occupations": {
+    "doctor": "Lege",
+    "nurse": "Sykepleier",
+    "physiotherapist": "Fysioterapeut",
+    "psychologist": "Psykolog",
+    "dentist": "Tannlege",
+    "veterinarian": "Veterinær",
+    "other_health": "Annet helsepersonell",
+    "university_student": "Universitetsstudent",
+    "college_student": "Høyskolestudent",
+    "phd_researcher": "PhD-forsker",
+    "high_school": "Videregående elev",
+    "other_student": "Annen student",
+    "site_inspector": "Bygningsinspektør",
+    "plumber": "Rørlegger",
+    "electrician": "Elektriker",
+    "carpenter": "Snekker",
+    "engineer": "Ingeniør",
+    "project_manager": "Prosjektleder",
+    "other_field": "Annet feltarbeid",
+    "consultant": "Konsulent",
+    "sales": "Salg",
+    "manager": "Leder",
+    "lawyer": "Advokat",
+    "accountant": "Regnskapsfører",
+    "hr": "HR",
+    "other_business": "Annen virksomhet"
+  }
+}

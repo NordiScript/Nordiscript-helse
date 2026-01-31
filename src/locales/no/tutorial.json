@@ -1,0 +1,27 @@
+{
+  "tutorial": {
+    "stepOf": "Steg {{current}} av {{total}}",
+    "skip": "Hopp over",
+    "next": "Neste",
+    "finish": "Fullfør",
+    "dashboard": {
+      "helse": "Velkommen! Dette er din oversikt over dagens pasienter.",
+      "student": "Velkommen! Her får du oversikt over alle dine fag og forelesninger.",
+      "field": "Velkommen! Her ser du dine aktive prosjekter og befaringer.",
+      "business": "Velkommen! Her ser du dine siste kundemøter og avtaler."
+    },
+    "newSession": {
+      "helse": "Her starter du samtalen. Når du trykker opptak, fokuserer du på pasienten mens vi skriver.",
+      "student": "Når forelesningen starter, trykker du her. Du kan pause opptaket i pausen.",
+      "field": "Trykk her når du starter befaringen. Beskriv det du ser underveis.",
+      "business": "Her starter du møtet. Alt som avtales blir dokumentert i sanntid."
+    },
+    "sessionView": {
+      "helse": "Her dukker Journalnotatet opp (SOAP-format), og her ser du Pasientoppsummeringen som kunden får med seg.",
+      "student": "Her genereres Forelesningsnotatene, og her kommer en liste over Nøkkelbegreper fra timen.",
+      "field": "Her kommer din Befaringsrapport, og her ser du HMS-avvik som er identifisert.",
+      "business": "Her ser du Møtereferatet, og her kommer en liste over Action Items (oppgaver) for deltakerne."
+    },
+    "archive": "Til slutt: Her i arkivet ligger alt lagret trygt og søkbart. Du kan når som helst gå tilbake og oversette notatene til andre språk."
+  }
+}

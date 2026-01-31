@@ -1,0 +1,66 @@
+{
+  "privacyPage": {
+    "badge": "Integritet",
+    "title": "Integritetspolicy",
+    "lastUpdated": "Senast uppdaterad: 31 januari 2026",
+    "intro": "Denna integritetspolicy förklarar hur Nordiscript AS behandlar personuppgifter när du använder vår tjänst för föreläsningsanteckningar, grupparbete och liknande.",
+    "sections": {
+      "whoAreWe": {
+        "title": "1. Vilka är vi?",
+        "content": "Nordiscript AS är ansvarig för behandlingen av personuppgifter i tjänsten.",
+        "contact": "Kontaktperson för integritetsfrågor",
+        "contactPerson": "Henriette Solvang, VD"
+      },
+      "whatWeCollect": {
+        "title": "2. Vad samlar vi in?",
+        "intro": "Vi samlar endast in det som är nödvändigt för att tillhandahålla tjänsten:",
+        "items": [
+          "Inloggning: E-post + 2-faktorsautentisering (Google eller Vipps)",
+          "Kontaktinfo: E-postadress",
+          "Betalning: Hanteras säkert via Stripe",
+          "Ljud och text: Ljudfiler du laddar upp och transkriberingarna som genereras"
+        ]
+      },
+      "howDataUsed": {
+        "title": "3. Hur används och lagras dina data?",
+        "items": [
+          "Inloggning: 2-faktorsautentisering för att säkerställa att endast du har åtkomst",
+          "Transkription: Ljudfiler behandlas på EU-baserade servrar hos Deepgram",
+          "AI-analys: Utförs av Microsoft Azure OpenAI (Sverige/Nordeuropa)",
+          "Lagring: Transkriptioner lagras krypterat i Supabase (Frankfurt)"
+        ],
+        "important": "Viktigt: Inga leverantörer får använda dina data för att träna AI-modeller."
+      },
+      "retention": {
+        "title": "4. Hur länge lagras dina data?",
+        "items": [
+          "Ljudfiler: Raderas automatiskt inom 48 timmar",
+          "Transkriptioner: Lagras så länge du har ett aktivt konto",
+          "Kontoinformation: Lagras så länge du är kund"
+        ]
+      },
+      "howWeProtect": {
+        "title": "5. Hur skyddar vi dina data?",
+        "items": [
+          "2-faktorsautentisering (Google eller Vipps)",
+          "Kryptering av data under överföring och lagring",
+          "Strikt åtkomstkontroll — inga andra användare kan se dina data"
+        ]
+      },
+      "yourRights": {
+        "title": "6. Dina rättigheter",
+        "intro": "Du kan när som helst begära:",
+        "items": [
+          "Insyn i vilka data som lagras",
+          "Rättelse av fel",
+          "Radering av dina data"
+        ],
+        "complaint": "Du kan klaga till Datainspektionen om du anser att något inte har hanterats korrekt."
+      },
+      "changes": {
+        "title": "7. Ändringar i denna policy",
+        "content": "Vid större ändringar meddelar vi användarna direkt."
+      }
+    }
+  }
+}

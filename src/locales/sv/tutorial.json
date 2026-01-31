@@ -1,0 +1,27 @@
+{
+  "tutorial": {
+    "stepOf": "Steg {{current}} av {{total}}",
+    "skip": "Hoppa över",
+    "next": "Nästa",
+    "finish": "Slutför",
+    "dashboard": {
+      "helse": "Välkommen! Detta är din översikt över dagens patienter.",
+      "student": "Välkommen! Här får du översikt över alla dina ämnen och föreläsningar.",
+      "field": "Välkommen! Här ser du dina aktiva projekt och besiktningar.",
+      "business": "Välkommen! Här ser du dina senaste kundmöten och avtal."
+    },
+    "newSession": {
+      "helse": "Här startar du samtalet. När du trycker inspelning, fokuserar du på patienten medan vi skriver.",
+      "student": "När föreläsningen startar, trycker du här. Du kan pausa inspelningen i pausen.",
+      "field": "Tryck här när du startar besiktningen. Beskriv det du ser under tiden.",
+      "business": "Här startar du mötet. Allt som avtalas blir dokumenterat i realtid."
+    },
+    "sessionView": {
+      "helse": "Här dyker Journalanteckningen upp (SOAP-format), och här ser du Patientsammanfattningen som kunden får med sig.",
+      "student": "Här genereras Föreläsningsanteckningarna, och här kommer en lista över Nyckelbegrepp från lektionen.",
+      "field": "Här kommer din Besiktningsrapport, och här ser du HMS-avvikelser som identifierats.",
+      "business": "Här ser du Mötesprotokollet, och här kommer en lista över Action Items (uppgifter) för deltagarna."
+    },
+    "archive": "Till sist: Här i arkivet ligger allt lagrat tryggt och sökbart. Du kan när som helst gå tillbaka och översätta anteckningarna till andra språk."
+  }
+}

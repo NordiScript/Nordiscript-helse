@@ -1,0 +1,178 @@
+{
+  "PRICING": {
+    "BADGE": "Priser"
+  },
+  "pricing": {
+    "badge": "Priser",
+    "title": "Enkle og transparente priser",
+    "subtitle": "Velg planen som passer best for deg. Ingen skjulte kostnader, ingen overraskelser.",
+    "mostPopular": "Mest populær",
+    "noPlans": "Ingen prisplaner tilgjengelig for øyeblikket.",
+    "faq": "Ofte stilte spørsmål",
+    "questions": {
+      "changePlan": { "q": "Kan jeg bytte plan når som helst?", "a": "Ja, du kan oppgradere eller nedgradere planen din når som helst. Endringer trer i kraft ved neste faktureringsperiode." },
+      "binding": { "q": "Er det noen bindingstid?", "a": "Nei, alle våre planer er uten bindingstid. Du kan avslutte abonnementet når som helst." },
+      "dataOnCancel": { "q": "Hva skjer med dataene mine hvis jeg avslutter?", "a": "Du får 30 dager til å eksportere dataene dine. Etter det slettes alt permanent i henhold til GDPR." },
+      "yearlyDiscount": { "q": "Tilbyr dere rabatt for årlig betaling?", "a": "Ja, du sparer 20% ved å velge årlig fakturering på Pro-planen." }
+    },
+    "perMonth": "kr/mnd",
+    "perYear": "kr/år",
+    "oneTime": "kr",
+    "format": {
+      "perMonth": "kr/mnd",
+      "perYear": "kr/år",
+      "currency": "kr",
+      "inclVat": "inkl. mva",
+      "exclVat": "eks. mva"
+    },
+    "plans": {
+      "1f032492-b0e1-4477-b864-5d1a95974740": {
+        "name": "Gratis 7 dager",
+        "description": "Prøv tjenesten gratis i 7 dager",
+        "features": ["Transkribering av samtaler", "Møtenotater", "Oppsummeringer"],
+        "cta": "Kom i gang"
+      },
+      "de40dc85-ddf0-405a-a1a1-76323338319d": {
+        "name": "Pro Helse",
+        "description": "Få tilgang til alle tjenester og ubegrenset bruk",
+        "features": ["Transkribering av konsultasjon", "Oppsummering til journal", "Egen utskrift til pasient", "Ferdig tekst for henvisning"],
+        "cta": "Kom i gang"
+      },
+      "9b40a0e3-9add-4ee1-a067-a604906f5ffb": {
+        "name": "Bedrift Pro",
+        "description": "Bedriftspakke for struktur i kundeoppfølgingen",
+        "features": ["Fri bruk", "Strukturerte møtenotater", "Ferdig møtereferat"],
+        "cta": "Kom i gang"
+      },
+      "13dd8c84-e12e-4a3d-a815-6e173c1856f4": {
+        "name": "Felt Pro",
+        "description": "Grunnabonnement for befaring- og konsultasjonssamtaler",
+        "features": ["Fri bruk", "Standard maler for din virksomhet", "Tilgjengelig på telefon"],
+        "cta": "Kom i gang"
+      },
+      "60cb8184-a803-4ea6-b990-0710bdac220c": {
+        "name": "Student Dag",
+        "description": "Dagspakke med forelesningsnotater og oppsummering",
+        "features": ["5 timers bruk", "Oppsummering tilsendt på epost", "Betal med Vipps"],
+        "cta": "Kom i gang"
+      },
+      "c00ea590-56fd-4fb5-b9aa-cb772e903a07": {
+        "name": "Administrator",
+        "description": "Administratortilgang for organisasjoner",
+        "features": ["Administratormodul", "Alle tjenester tilgjengelig", "Full kontroll på kostnadene"],
+        "cta": "Kom i gang"
+      },
+      "630ed416-0017-4b46-9a31-d07f77a91d04": {
+        "name": "Student Uke",
+        "description": "Ubegrenset bruk i 7 dager",
+        "features": ["Ubegrenset bruk 7 dager", "Notatarkiv i 7 dager", "Betal med Vipps"],
+        "cta": "Kom i gang"
+      },
+      "e2aaf89d-f36b-4803-a1d3-a82566f0a300": {
+        "name": "Student Semester",
+        "description": "Hold kontroll på semesterets notater og forelesninger",
+        "features": ["Ubegrenset bruk", "Notatarkiv hele semesteret", "Alle studentmaler tilgjengelig"],
+        "cta": "Kom i gang"
+      },
+      "093b6899-5929-454b-8aa4-8a8edd21f9cd": {
+        "name": "Student Måned",
+        "description": "Løpende månedsabonnement med standard notatmaler",
+        "features": ["Fri bruk scripting", "Standard notatmaler", "Mulighet for spesialiserte notater", "Velg tilpasset utdanningsnivå"],
+        "cta": "Kom i gang"
+      }
+    },
+    "customPrice": "Spesialpris",
+    "personaPrice": "Personapris",
+    "universal": "Universell",
+    "customerSpecificPrices": "Kundespesifikke priser",
+    "manageCustomPrices": "Administrer tilpassede priser for denne kunden",
+    "inheritsFromParent": "Arver priser fra moder-organisasjon",
+    "languagePackage": "Språkpakke",
+    "inherited": "Arvet",
+    "own": "Egen",
+    "ownCustom": "egen",
+    "ownPlural": "egne",
+    "standard": "Standard",
+    "priceUpdated": "Prisinnstillinger oppdatert",
+    "couldNotUpdate": "Kunne ikke oppdatere",
+    "activateLanguagePackage": "Aktiver språkpakke",
+    "useCustomPrice": "Bruk egen pris (overstyrer {{source}})",
+    "inheritedFromParent": "Arvet fra moder-org",
+    "standardPrice": "Standardpris",
+    "ownPrice": "Egen pris",
+    "inheritedPriceFromParent": "Arvet pris fra moder-org",
+    "subscriptionPlans": "Abonnementsplaner",
+    "parentOrg": "Moder-org",
+    "showingPlansFor": "Viser kun planer for {{persona}}",
+    "showingAllPlans": "Viser alle planer",
+    "notActive": "Ikke aktiv",
+    "customerPrice": "Kundespesifikk pris",
+    "personaPriceSuffix": "-pris",
+    "unknownPlan": "Ukjent plan",
+    "unknownAddon": "Ukjent tillegg"
+  },
+  "enterprisePricing": {
+    "title": "Konsern-prisavtaler",
+    "description": "Spesialavtaler med etablering og månedspris for denne organisasjonen.",
+    "newAgreement": "Ny avtale",
+    "noAgreements": "Ingen konsern-prisavtaler",
+    "noAgreementsDesc": "Denne organisasjonen har ingen spesielle prisavtaler ennå.",
+    "createFirst": "Opprett første avtale",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "setup": "etablering (eks. mva)",
+    "perMonthExVat": "(eks. mva)",
+    "monthly": "Månedlig",
+    "quarterly": "Kvartalsvis",
+    "yearly": "Årlig",
+    "agreementName": "Avtalenavn",
+    "agreementNamePlaceholder": "F.eks. Konsernabonnement, Enterprise-avtale...",
+    "descriptionLabel": "Beskrivelse",
+    "descriptionPlaceholder": "Kort beskrivelse av avtalen...",
+    "setupFee": "Etablering (kr)",
+    "monthlyPrice": "Månedspris (kr)",
+    "billingInterval": "Faktureringsintervall",
+    "startDate": "Startdato",
+    "endDate": "Sluttdato (valgfri)",
+    "internalNotes": "Interne notater",
+    "internalNotesPlaceholder": "Interne kommentarer om avtalen...",
+    "activeAgreement": "Aktiv avtale",
+    "activeDesc": "Kunden faktureres for denne avtalen",
+    "editAgreement": "Rediger konsern-prisavtale",
+    "newAgreementTitle": "Ny konsern-prisavtale",
+    "created": "Opprettet",
+    "createdDesc": "Konsern-prisavtale er opprettet.",
+    "updated": "Oppdatert",
+    "updatedDesc": "Konsern-prisavtale er oppdatert.",
+    "deleted": "Slettet",
+    "deletedDesc": "Konsern-prisavtale er slettet.",
+    "error": "Feil",
+    "couldNotCreate": "Kunne ikke opprette avtalen.",
+    "couldNotUpdate": "Kunne ikke oppdatere avtalen.",
+    "couldNotDelete": "Kunne ikke slette avtalen.",
+    "missingName": "Mangler navn",
+    "nameRequired": "Avtalenavn er påkrevd.",
+    "confirmDelete": "Er du sikker på at du vil slette denne avtalen?"
+  },
+  "languagePackage": {
+    "title": "Aktiver språkpakke",
+    "subtitle": "Flerspråklig støtte for pasientoppsummeringer",
+    "priceLabel": "Språkpakke",
+    "perMonth": "kr/mnd",
+    "monthlyAddition": "Månedlig tillegg",
+    "includedTitle": "Dette er inkludert:",
+    "feature1": "Pasientoppsummeringer på 12 språk",
+    "feature2": "Automatisk oversettelse ved konsultasjon",
+    "feature3": "Tilgang for hele organisasjonen",
+    "billingTitle": "Fakturainformasjon",
+    "billingDescription": "Beløpet vil bli lagt til på neste faktura for «{{organization}}». Språkpakken aktiveres umiddelbart og gjelder fra dagens dato.",
+    "confirmationText": "Jeg bekrefter at jeg ønsker å aktivere språkpakken og at {{price}} kr/mnd vil bli lagt til på organisasjonens abonnement fra og med neste faktureringsperiode.",
+    "cancel": "Avbryt",
+    "confirmAndActivate": "Bekreft og aktiver",
+    "activated": "Språkpakke aktivert!",
+    "activatedDescription": "Du har nå tilgang til alle språk for pasientoppsummeringer. En bekreftelse er sendt på e-post.",
+    "activationFailed": "Kunne ikke aktivere språkpakke",
+    "acceptTermsError": "Du må godkjenne vilkårene for å fortsette",
+    "activatedNote": "Aktivert via selvbetjening"
+  }
+}

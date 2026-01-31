@@ -1,0 +1,300 @@
+{
+  "studentDemo": {
+    "lectureNotes": "Föreläsningsanteckningar",
+    "copy": "Kopiera",
+    "occupationsInDevelopment": "Studieriktningar under utveckling:",
+    "occupations": ["Medicin", "Juridik", "Ekonomi", "Psykologi", "Ingenjör", "Samhällsvetenskap"],
+    "tabs": {
+      "group": "Gruppdiskussion",
+      "lecture": "Föreläsningsanteckningar"
+    },
+    "group": {
+      "speaker1": "Emma",
+      "speaker2": "Jonas",
+      "speaker3": "Sara",
+      "line1": "OK, låt oss brainstorma tema för projektet. Jag tänker hållbarhet?",
+      "line2": "Bra idé! Kanske fokus på mikroplast i havet?",
+      "line3": "Jag gillar det. Jag kan ta research-delen.",
+      "line4": "Perfekt! Jonas, kan du göra presentationen?",
+      "line5": "Absolut. Deadline fredag?",
+      "summary": {
+        "point1": "Tema valt: Mikroplast i havet",
+        "point2": "Fokus på hållbarhet och miljökonsekvenser",
+        "point3": "Presentation med visuellt fokus"
+      },
+      "actionItems": {
+        "item1": "Research och källor",
+        "item2": "Göra presentation",
+        "item3": "Skriva introduktion"
+      }
+    },
+    "lecture": {
+      "speaker": "Föreläsare",
+      "line1": "Idag ska vi titta på cellandning, alltså hur celler producerar energi.",
+      "line2": "Glukos bryts ner i tre steg: glykolys, citronsyracykeln och elektrontransportkedjan.",
+      "line3": "Glykolys sker i cytoplasman och ger 2 ATP. Nästa steg sker i mitokondrierna.",
+      "line4": "Totalt ger processen 36-38 ATP per glukosmolekyl. Viktigt att komma ihåg till tentamen!",
+      "summary": {
+        "point1": "Cellandning = energiproduktion i celler",
+        "point2": "Tre steg: glykolys → citronsyracykel → elektrontransport",
+        "point3": "Glykolys i cytoplasma (2 ATP)",
+        "point4": "Resten i mitokondrier (34-36 ATP)",
+        "point5": "Totalt: 36-38 ATP per glukos"
+      },
+      "examTipText": "Kom ihåg totalt ATP-utbyte: 36-38 per glukosmolekyl"
+    },
+    "transcription": {
+      "groupTitle": "Gruppmöte",
+      "groupSubtitle": "Idésprutning och planering",
+      "lectureTitle": "Föreläsning",
+      "lectureSubtitle": "Live transkribering"
+    },
+    "summary": {
+      "groupTitle": "Färdigt script",
+      "groupSubtitle": "Plan och uppgiftsfördelning",
+      "lectureTitle": "Studieanteckningar",
+      "lectureSubtitle": "AI-strukturerad sammanfattning",
+      "decisions": "Beslut",
+      "mainPoints": "Huvudpunkter",
+      "whoDoesWhat": "Vem gör vad",
+      "examTip": "Tentatips"
+    },
+    "status": {
+      "active": "Aktiv",
+      "generated": "Genererad"
+    },
+    "preview": {
+      "mainTopic": "Huvudämne",
+      "mainTopicContent": "Makroekonomi: Inflation, räntor och Phillips-kurvan.",
+      "keyPoints": "Nyckelpunkter",
+      "keyPointsItems": ["Phillips-kurvan: invers inflation/arbetslöshet", "Styrräntan som huvudverktyg", "Inflationsmål: 2%"],
+      "example": "Exempel",
+      "exampleContent": "Finanskrisen 2008: Expansiv penningpolitik, Fed vs ECB.",
+      "followUp": "Uppföljning",
+      "followUpContent": "Läs kapitel 12-14. Inlämning fredag. Studiegrupp tisdag kl 14."
+    }
+  },
+  "studentDemoPage": {
+    "back": "Tillbaka",
+    "studentDemo": "Student Demo",
+    "interactiveDemo": "Interaktiv Demo",
+    "demoDescription": "Se hur NordiScript automatiskt genererar studieanteckningar från föreläsningar och gruppmöten.",
+    "recording": "Inspelning",
+    "recording...": "Spelar in...",
+    "liveTranscription": "Live transkribering",
+    "notesReady": "Anteckningar klara!",
+    "summary": "Sammanfattning",
+    "keyPoints": "Huvudpunkter",
+    "actionItems": "Uppgifter",
+    "examTip": "Tentatips",
+    "share": "Dela",
+    "pdf": "PDF",
+    "pressToRecord": "Tryck för att starta inspelning",
+    "pressStartToBeginDemo": "Tryck Starta demo för att börja",
+    "listening": "Lyssnar...",
+    "myNotes": "Mina anteckningar",
+    "last30days": "Senaste 30 dagarna",
+    "notes": "Anteckningar",
+    "shareTab": "Dela",
+    "shareNotes": "Dela anteckningar",
+    "sendByEmail": "Skicka via e-post",
+    "shareWithGroup": "Dela med studiegrupp",
+    "downloadPdf": "Ladda ner som PDF",
+    "mobileView": "Mobilvy",
+    "studyNotes": "Studieanteckningar",
+    "type": "Typ",
+    "participants": "Deltagare",
+    "date": "Datum",
+    "startDemo": "Starta demo",
+    "reset": "Återställ",
+    "restart": "Starta om",
+    "aiGenerating": "AI genererar anteckningar...",
+    "outputTitle": "Genererade anteckningar",
+    "outputDescription": "AI-strukturerade studieanteckningar",
+    "generatedNotes": "Genererade anteckningar",
+    "aiGeneratedDocumentation": "AI-strukturerade studieanteckningar",
+    "notesGeneratedAutomatically": "Anteckningarna genereras automatiskt när du stoppar inspelningen",
+    "worksOnMobile": "Fungerar även på mobil",
+    "mobileDescription": "Spela in föreläsningar och generera anteckningar direkt från din mobil. Allt synkroniseras automatiskt till molnet.",
+    "offlineSupport": "Offline-stöd",
+    "cloudSync": "Molnsynkronisering",
+    "iosAndroid": "iOS och Android",
+    "copy": "Kopiera",
+    "notesCopied": "Anteckningar kopierade!",
+    "download": "Ladda ner PDF",
+    "sendEmail": "Skicka via e-post",
+    "sendNotesByEmail": "Skicka anteckningar via e-post",
+    "emailDescription": "Ange e-postadressen du vill skicka anteckningarna till.",
+    "emailAddress": "E-postadress",
+    "emailDialogTitle": "Skicka anteckningar via e-post",
+    "emailDialogDescription": "Ange e-postadressen du vill skicka anteckningarna till.",
+    "emailPlaceholder": "epost@exempel.se",
+    "cancel": "Avbryt",
+    "send": "Skicka",
+    "emailSent": "E-post skickad till",
+    "pdfDownloaded": "PDF nedladdad!",
+    "readyToTry": "Redo att prova själv?",
+    "startFree": "Starta gratis",
+    "scenarios": {
+      "groupProject": {
+        "name": "Grupprojekt",
+        "sessionType": "Gruppmöte",
+        "participants": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "speakers": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "conversation": {
+          "1": "OK, låt oss börja. Vi måste bestämma tema för projektet.",
+          "2": "Vad sägs om klimatförändringar? Det är aktuellt och relevant.",
+          "3": "Bra idé! Vi kan fokusera på förnybar energi.",
+          "4": "Jag kan ta research-delen om solenergi.",
+          "5": "Jonas, kan du titta på vindkraft?",
+          "6": "Absolut! Och jag kan skriva om vattenkraft.",
+          "7": "Perfekt. Mathias tar presentationen?",
+          "8": "Ja, jag gör PowerPoint. Deadline fredag?",
+          "9": "Fredag passar. Vi ses igen onsdag för genomgång."
+        },
+        "summary": "Gruppmöte för att planera projekt om förnybar energi. Valde klimatförändringar som övergripande tema med fokus på sol-, vind- och vattenkraft. Uppgifter fördelade mellan teammedlemmarna.",
+        "keyPoints": {
+          "1": "Tema: Klimatförändringar och förnybar energi",
+          "2": "Fokusområden: Solenergi, vindkraft, vattenkraft",
+          "3": "Presentation ska lämnas in fredag"
+        },
+        "decisions": {
+          "1": "Valt förnybar energi som huvudtema",
+          "2": "Deadline för projektinlämning: fredag"
+        },
+        "actions": {
+          "1": { "text": "Research om solenergi", "assignee": "Mathias", "deadline": "Onsdag" },
+          "2": { "text": "Research om vindkraft", "assignee": "Jonas", "deadline": "Onsdag" },
+          "3": { "text": "Research om vattenkraft", "assignee": "Sara", "deadline": "Onsdag" },
+          "4": { "text": "Göra presentation", "assignee": "Emma", "deadline": "Fredag" }
+        }
+      },
+      "lecture": {
+        "name": "Biologiföreläsning",
+        "sessionType": "Föreläsning",
+        "participants": {
+          "professor": "Professor Hansen"
+        },
+        "speakers": {
+          "professor": "Professor"
+        },
+        "conversation": {
+          "1": "Idag ska vi titta på cellandning – hur celler producerar energi.",
+          "2": "Cellandning är en katabolisk process som bryter ner glukos.",
+          "3": "Processen har tre huvudsteg: glykolys, citronsyracykel och elektrontransport.",
+          "4": "Glykolys sker i cytoplasman och ger 2 ATP.",
+          "5": "Citronsyracykeln pågår i mitokondrierna.",
+          "6": "Här bildas NADH och FADH2 som används i elektrontransportkedjan.",
+          "7": "Elektrontransportkedjan producerar det mesta av ATP – upp till 34 molekyler.",
+          "8": "Totalt ger cellandning 36-38 ATP per glukosmolekyl. Viktigt för tentan!"
+        },
+        "summary": "Föreläsning om cellandning och energiproduktion i celler. Täckte alla tre steg: glykolys (2 ATP), citronsyracykel och elektrontransportkedjan (34 ATP). Total ATP-produktion: 36-38 per glukos.",
+        "keyPoints": {
+          "1": "Cellandning = nedbrytning av glukos för energi",
+          "2": "Tre steg: glykolys → citronsyracykel → elektrontransport",
+          "3": "Glykolys: sker i cytoplasma, ger 2 ATP",
+          "4": "Citronsyracykel: i mitokondrier, producerar NADH/FADH2",
+          "5": "Elektrontransport: 34 ATP, det mesta av energiproduktionen"
+        },
+        "actions": {
+          "1": { "text": "Läs kapitel 7 i läroboken", "deadline": "Före nästa föreläsning" },
+          "2": { "text": "Gör uppgift 7.1-7.5", "deadline": "Torsdag" }
+        },
+        "examTip": "Kom ihåg total ATP-produktion: 36-38 per glukosmolekyl. Vanlig tentafråga!"
+      },
+      "studyGroup": {
+        "name": "Studiegrupp",
+        "sessionType": "Studiegrupp",
+        "participants": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "speakers": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "conversation": {
+          "1": "OK, låt oss gå igenom kursinnehållet till tentamen. Börjar med kapitel 3.",
+          "2": "Jag kämpar med marknadsjämvikt. Kan någon förklara?",
+          "3": "Det är där utbud möter efterfrågan. Titta på graferna.",
+          "4": "När priset är över jämvikt får du överskott av varor.",
+          "5": "Och under jämvikt får du brist. Logiskt egentligen!",
+          "6": "Hur är det med elasticitet? Det är förvirrande.",
+          "7": "Tänk på det som priskänslighet. Hög elasticitet = stor förändring i efterfrågan.",
+          "8": "Tack! Mycket klarare nu. Ska vi ta en paus?"
+        },
+        "summary": "Studiegruppmöte för tentaförberedelse i ekonomi. Gick igenom marknadsjämvikt, utbud/efterfrågan och elasticitet. Gruppen hjälpte varandra med svåra koncept.",
+        "keyPoints": {
+          "1": "Marknadsjämvikt: där utbud = efterfrågan",
+          "2": "Över jämviktspris → överskott, under → brist",
+          "3": "Elasticitet = priskänslighet",
+          "4": "Hög elasticitet betyder stor förändring i efterfrågan vid prisändring"
+        },
+        "actions": {
+          "1": { "text": "Öva mer på elasticitetsberäkningar", "deadline": "Före tentan" },
+          "2": { "text": "Göra sammanfattning av kapitel 3", "assignee": "Mia" },
+          "3": { "text": "Hitta tentauppgifter", "assignee": "Tobias" }
+        },
+        "examTip": "Elasticitet: Om E > 1 är varan elastisk, E < 1 är oelastisk. Beräkna med procent!"
+      },
+      "presentation": {
+        "name": "Presentationsövning",
+        "sessionType": "Övning",
+        "participants": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "speakers": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "conversation": {
+          "1": "Ska vi öva på presentationen? Jag tar inledningen först.",
+          "2": "Bra! Börja med att fånga uppmärksamheten med en fråga.",
+          "3": "OK: 'Visste du att 70% av plast i havet kommer från tio floder?'",
+          "4": "Perfekt hook! Sedan kan du introducera ämnet.",
+          "5": "Ämnet är plastförorening och åtgärder vi kan göra.",
+          "6": "Kom ihåg att tala långsamt och använda ögonkontakt.",
+          "7": "Jag övar på det. Kan du ta tid?",
+          "8": "Du använde 4 minuter. Målet är 5, så du har lite att fylla på."
+        },
+        "summary": "Övning på muntlig presentation om plastförorening. Lisa övade på inledning med hook-fråga. Henrik gav feedback på tempo och ögonkontakt. Presentationen är 4 minuter, målet är 5.",
+        "keyPoints": {
+          "1": "Hook-fråga fångar uppmärksamhet",
+          "2": "Ämne: Plastförorening och åtgärder",
+          "3": "Tala långsamt och använd ögonkontakt",
+          "4": "Nuvarande längd: 4 min, mål: 5 min"
+        },
+        "decisions": {
+          "1": "Behålla hook-frågan om plastfloder",
+          "2": "Lägga till mer innehåll för att nå 5 minuter"
+        },
+        "actions": {
+          "1": { "text": "Utöka huvuddelen med fler exempel", "assignee": "Lisa", "deadline": "Imorgon" },
+          "2": { "text": "Göra stödkort med nyckelpunkter", "assignee": "Henrik", "deadline": "Imorgon" },
+          "3": { "text": "Generalrepetition med hela gruppen", "deadline": "Torsdag" }
+        }
+      }
+    },
+    "previousNotes": {
+      "1": { "title": "Cellbiologi kap. 7", "course": "BIO101", "date": "Idag 10:15", "type": "Föreläsning" },
+      "2": { "title": "Projektmöte klimat", "course": "MIL200", "date": "Igår 14:00", "type": "Grupp" },
+      "3": { "title": "Ekonomi studiegrupp", "course": "EKO100", "date": "12 jan", "type": "Studiegrupp" },
+      "4": { "title": "Statistik formler", "course": "STA110", "date": "10 jan", "type": "Anteckningar" }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "faq": {
+    "title": "Ofte stilte spørsmål",
+    "description": "Finn svar på vanlige spørsmål om bruk av NordiScript.",
+    "searchPlaceholder": "Søk i FAQ...",
+    "noResultsFor": "Ingen resultater for",
+    "showingResults": "Viser {{count}} {{resultWord}} for",
+    "result": "resultat",
+    "results": "resultater",
+    "tryDifferent": "Prøv et annet søkeord, eller",
+    "showAllQuestions": "vis alle spørsmål",
+    "questions": "spørsmål",
+    "sections": {
+      "recording": {
+        "title": "Opptak og transkripsjon",
+        "questions": [
+          { "q": "Hvordan starter jeg et opptak?", "a": "Gå til «Ny konsultasjon» fra dashbordet. Velg ønsket språk for pasientoppsummering, og trykk på mikrofonikonet for å starte opptaket. Du kan pause og gjenoppta opptaket når som helst under konsultasjonen." },
+          { "q": "Kan jeg pause opptaket?", "a": "Ja, du kan pause opptaket ved å trykke på pause-knappen. Opptaket kan gjenopptas når du er klar til å fortsette. Skjermen forblir aktiv så lenge opptaket er aktivt eller pauset." },
+          { "q": "Hva skjer når jeg stopper opptaket?", "a": "Når du stopper opptaket, begynner systemet å prosessere lyden. Det tar vanligvis 10–15 sekunder før transkripsjonen er klar. Deretter kan du generere sammendrag og journalnotat." },
+          { "q": "Hvor nøyaktig er transkripsjonen?", "a": "Transkripsjonen bruker avansert AI-teknologi og er svært nøyaktig for norsk tale. Kvaliteten avhenger av lydforholdene – god mikrofon og lite bakgrunnsstøy gir best resultat." },
+          { "q": "Kan jeg redigere transkripsjonen?", "a": "Ja, etter at opptaket er stoppet kan du redigere den korrigerte dialogen manuelt. Trykk på redigeringsknappen i transkripsjonsfeltet for å gjøre endringer." }
+        ]
+      },
+      "journal": {
+        "title": "Journalnotat og oppsummering",
+        "questions": [
+          { "q": "Hvordan genererer jeg journalnotat?", "a": "Etter at opptaket er stoppet og transkripsjonen er klar, trykk på «Generer oppsummering»-knappen. AI-en vil analysere samtalen og lage et strukturert journalnotat med relevant medisinsk informasjon." },
+          { "q": "Kan jeg redigere journalnotatet?", "a": "Ja, journalnotatet kan redigeres både under konsultasjonen og senere i arkivet. Klikk på redigeringsknappen for å gjøre endringer, og lagre når du er ferdig." },
+          { "q": "Hvordan kopierer jeg journalnotatet til journalsystemet?", "a": "Bruk «Kopier»-knappen ved journalnotatet. Innholdet kopieres til utklippstavlen og kan limes inn i ditt journalsystem. Dette trinnet er påkrevd før du kan avslutte konsultasjonen." },
+          { "q": "Hva inneholder pasientoppsummeringen?", "a": "Pasientoppsummeringen er en forenklet versjon skrevet for pasienten. Den forklarer hva som ble diskutert, eventuelle diagnoser, og hva pasienten skal gjøre videre – på et lett forståelig språk." }
+        ]
+      },
+      "referral": {
+        "title": "Henvisning",
+        "questions": [
+          { "q": "Hvordan genererer jeg en henvisning?", "a": "Etter at journalnotatet er generert, kan du trykke på «Generer henvisning»-knappen. AI-en bruker journalnotatet som grunnlag for å lage en strukturert henvisning til spesialisthelsetjenesten." },
+          { "q": "Kan jeg redigere henvisningen?", "a": "Ja, henvisningen kan redigeres etter at den er generert. Du kan også redigere den senere hvis du åpner konsultasjonen fra arkivet." },
+          { "q": "Hvordan skriver jeg ut henvisningen?", "a": "Trykk på «Print»-knappen ved henvisningen. Dette åpner utskriftsdialogen der du kan velge skriver eller lagre som PDF." }
+        ]
+      },
+      "language": {
+        "title": "Språk og oversettelse",
+        "questions": [
+          { "q": "Hvilke språk støttes for pasientoppsummering?", "a": "NordiScript støtter 12 språk: Norsk, Svensk, Dansk, Engelsk, Fransk, Polsk, Ukrainsk, Arabisk, Somalisk, Tysk, Spansk og Nordsamisk. Velg språk før du starter opptaket." },
+          { "q": "Hvordan velger jeg språk for pasienten?", "a": "På «Ny konsultasjon»-siden finner du en språkvelger øverst. Velg pasientens foretrukne språk før du starter opptaket. Pasientoppsummeringen vil da genereres på både norsk og det valgte språket." },
+          { "q": "Må jeg snakke et annet språk under konsultasjonen?", "a": "Nei, konsultasjonen gjennomføres på norsk som vanlig. AI-en transkriberer og oppsummerer på norsk, og oversetter kun pasientoppsummeringen til det valgte språket." },
+          { "q": "Kan jeg endre språk etter at opptaket er startet?", "a": "Det anbefales å velge språk før opptaket starter. Hvis du trenger å endre språk, stopp opptaket, endre språket, og generer oppsummeringen på nytt." }
+        ]
+      },
+      "archive": {
+        "title": "Arkiv og lagring",
+        "questions": [
+          { "q": "Hvor lenge lagres konsultasjonene?", "a": "Konsultasjoner lagres i arkivet i 24 timer. Etter dette slettes alle data automatisk for å ivareta personvernet. Sørg for å kopiere journalnotatet til ditt journalsystem før dette." },
+          { "q": "Kan jeg lagre en konsultasjon og fortsette senere?", "a": "Ja, bruk «Lagre til senere»-knappen nederst på konsultasjonssiden. Konsultasjonen lagres i arkivet og kan åpnes igjen innen 24 timer." },
+          { "q": "Hvordan finner jeg tidligere konsultasjoner?", "a": "Gå til «Arkiv» i sidemenyen. Her ser du alle konsultasjoner fra de siste 24 timene, merket som «Fullført» eller «Lagret for senere»." },
+          { "q": "Kan jeg redigere en arkivert konsultasjon?", "a": "Ja, åpne konsultasjonen fra arkivet og bruk redigeringsknappene på de ulike seksjonene. Endringer lagres automatisk." }
+        ]
+      },
+      "printing": {
+        "title": "Utskrift og deling",
+        "questions": [
+          { "q": "Hvordan skriver jeg ut pasientoppsummeringen?", "a": "Trykk på «Print»-knappen ved pasientoppsummeringen. Du kan skrive ut på papir eller lagre som PDF. Oppsummeringen formateres automatisk for utskrift." },
+          { "q": "Kan pasienten takke nei til utskrift?", "a": "Ja, bruk «Pasienten takker nei»-knappen hvis pasienten ikke ønsker en utskrift. Dette registreres og lar deg fullføre konsultasjonen uten å skrive ut." },
+          { "q": "Skrives begge språkversjoner ut?", "a": "Du kan velge hvilken versjon du vil skrive ut – enten den norske eller den oversatte. Hver versjon har sin egen print-knapp." }
+        ]
+      },
+      "security": {
+        "title": "Sikkerhet og personvern",
+        "questions": [
+          { "q": "Er dataene mine sikre?", "a": "Ja, all data krypteres både under overføring og lagring. Vi følger strenge retningslinjer for personvern og behandling av helseopplysninger." },
+          { "q": "Hvem har tilgang til konsultasjonsdataene?", "a": "Kun du og eventuelle kolleger i din organisasjon med riktige tilganger kan se konsultasjonene. Dataene er tilgangsstyrt og loggføres." },
+          { "q": "Hvorfor slettes dataene etter 24 timer?", "a": "Automatisk sletting etter 24 timer er et viktig personverntiltak. Det sikrer at sensitive helsedata ikke lagres lenger enn nødvendig, samtidig som du får tid til å overføre informasjonen til journalsystemet." }
+        ]
+      },
+      "ai": {
+        "title": "Generering og AI",
+        "questions": [
+          { "q": "Hvor lang tid tar det å generere oppsummering?", "a": "Generering av journalnotat og pasientoppsummering tar vanligvis 30–90 sekunder, avhengig av lengden på konsultasjonen. En fremdriftsindikator viser status." },
+          { "q": "Hva gjør jeg hvis genereringen feiler?", "a": "Hvis genereringen feiler, kan du prøve på nytt ved å trykke på generer-knappen igjen. Sjekk at du har stabilt internett. Kontakt support hvis problemet vedvarer." },
+          { "q": "Kan jeg stole på AI-genereringen?", "a": "AI-en er et hjelpeverktøy som gir deg et solid utgangspunkt. Du bør alltid lese gjennom og verifisere innholdet før du bruker det i journalsystemet. Redigér ved behov." }
+        ]
+      },
+      "workflow": {
+        "title": "Arbeidsflyt og fullføring",
+        "questions": [
+          { "q": "Hvorfor kan jeg ikke avslutte konsultasjonen?", "a": "For å avslutte må du: 1) Kopiere journalnotatet til journalsystemet, og 2) Enten skrive ut pasientoppsummeringen eller registrere at pasienten takker nei. Dette sikrer at all nødvendig informasjon er håndtert." },
+          { "q": "Hva er forskjellen på «Avslutt» og «Lagre til senere»?", "a": "«Avslutt konsultasjon» markerer konsultasjonen som fullført. «Lagre til senere» lagrer den som påbegynt, slik at du kan fortsette arbeidet senere. Begge alternativer lagrer alle data." },
+          { "q": "Lagres endringene mine automatisk?", "a": "Ja, endringer lagres automatisk etter noen sekunders inaktivitet. Du trenger ikke å trykke på en lagre-knapp manuelt under konsultasjonen." }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "staff": {
+    "title": "Medarbetare",
+    "subtitle": "Hantera interna användare och deras behörigheter",
+    "addStaff": "Lägg till medarbetare",
+    "addNewStaff": "Lägg till ny medarbetare",
+    "addStaffDescription": "Bjud in en ny medarbetare till systemet och välj vilken roll de ska ha.",
+    "fullName": "Fullständigt namn",
+    "email": "E-postadress",
+    "role": "Roll",
+    "roles": {
+      "superAdmin": "Superadmin",
+      "superAdminDesc": "Full tillgång till alla funktioner och data i systemet",
+      "admin": "Administratör",
+      "adminDesc": "Kan hantera kunder och ärenden, men inte systeminställningar",
+      "user": "Användare",
+      "userDesc": "Grundläggande användarroll"
+    },
+    "adding": "Lägger till...",
+    "roleAddedForExisting": "Roll tillagd för befintlig användare",
+    "invitationCreated": "Inbjudan skapad",
+    "roleAssignedOnSignup": "Användaren tilldelas rollen när de registrerar sig",
+    "couldNotInvite": "Kunde inte bjuda in medarbetare",
+    "rolesUpdated": "Roller uppdaterade",
+    "couldNotUpdateRole": "Kunde inte uppdatera roll",
+    "removedFromTeam": "Medarbetare borttagen från team",
+    "couldNotRemove": "Kunde inte ta bort medarbetare",
+    "emailRequired": "E-post krävs",
+    "placeholders": {
+      "fullName": "Anna Svensson",
+      "email": "anna@exempel.se"
+    },
+    "allStaff": "Alla medarbetare",
+    "allStaffDesc": "Användare med administratörsåtkomst till systemet",
+    "added": "Tillagd",
+    "notSpecified": "Ej angivet",
+    "users": "användare",
+    "removeStaff": "Ta bort medarbetare?",
+    "removeStaffDesc": "Detta kommer att ta bort alla administratörsroller från {{name}}. Användaren kommer att förlora åtkomst till superadmin-panelen.",
+    "remove": "Ta bort",
+    "removeOwnRole": "Ta bort din egen superadmin-roll?",
+    "removeOwnRoleDesc": "Du håller på att ta bort din egen superadmin-åtkomst. Detta innebär att du förlorar åtkomst till denna sida och alla superadmin-funktioner.",
+    "removeOwnRoleWarning": "Du kommer inte att kunna ångra detta själv – en annan superadmin måste ge dig åtkomsten tillbaka.",
+    "confirmRemoveOwnRole": "Ja, ta bort min roll",
+    "superAdminCard": {
+      "title": "Superadmin",
+      "description": "Full tillgång till alla funktioner och data i systemet. Kan hantera andra användares roller."
+    },
+    "adminCard": {
+      "title": "Administratör",
+      "description": "Kan hantera kunder, ärenden och rapporter. Har inte tillgång till systeminställningar."
+    }
+  }
+}

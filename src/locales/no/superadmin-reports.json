@@ -1,0 +1,129 @@
+{
+  "reports": {
+    "title": "Rapporter",
+    "subtitle": "Analyser og eksportér data",
+    "fill_required_fields": "Vennligst fyll ut alle påkrevde felt",
+    "send_error": "Kunne ikke sende e-post",
+    "tabs": {
+      "revenue": "Inntekt",
+      "customers": "Kundestatus",
+      "activity": "Aktivitet",
+      "satisfaction": "Kundetilfredshet",
+      "followup": "Oppfølging",
+      "churn": "Churn-analyse",
+      "addons": "Tilleggstjenester"
+    },
+    "filter": {
+      "period": "Periode",
+      "all": "Alle",
+      "last7Days": "Siste 7 dager",
+      "last30Days": "Siste 30 dager",
+      "last90Days": "Siste 90 dager",
+      "selectPeriod": "Velg periode",
+      "showingDataFrom": "Viser data fra {{from}}{{to}}"
+    },
+    "kpi": {
+      "totalMrr": "Total MRR",
+      "activeCustomers": "Aktive kunder",
+      "churnRate": "Churn Rate",
+      "consultations": "Konsultasjoner",
+      "completed": "fullførte",
+      "currency": "kr",
+      "mrr": "MRR"
+    },
+    "actions": {
+      "exportExcel": "Eksporter til Excel"
+    },
+    "revenue": {
+      "mrrPerPlan": "MRR per abonnement",
+      "topCustomers": "Topp 5 kunder (MRR)",
+      "customerGrowth": "Kundevekst (siste 6 måneder)"
+    },
+    "customers": {
+      "statusDistribution": "Statusfordeling",
+      "planDistribution": "Abonnementsfordeling"
+    },
+    "activity": {
+      "consultationActivity": "Konsultasjonsaktivitet (siste 6 måneder)",
+      "total": "Totalt",
+      "completed": "Fullførte",
+      "registeredUsers": "Registrerte brukere",
+      "completionRate": "Fullføringsrate",
+      "avgPerUser": "Snitt pr. bruker"
+    },
+    "avgRating": "Snittrating",
+    "ratingsReceived": "Vurderinger mottatt",
+    "ratingDistribution": "Vurderingsfordeling",
+    "star": "stjerne",
+    "stars": "stjerner",
+    "ratingByStaff": "Rating per medarbeider",
+    "avgStars": "snitt",
+    "ratingTrend6m": "Ratingtrend (siste 6 måneder)",
+    "churnReasons": "Churn-årsaker",
+    "notSpecified": "Ikke oppgitt",
+    "languagePackageSubscriptions": "Språkpakke-abonnementer",
+    "activeSubscriptions": "aktive abonnementer",
+    "languagePackageMrr": "Språkpakke MRR",
+    "organization": "Organisasjon",
+    "activatedDate": "Aktivert",
+    "invoiceStatus": "Fakturastatus",
+    "pricePerMonth": "Pris/mnd",
+    "noSubscriptions": "Ingen abonnementer funnet",
+    "churn": {
+      "reasons": "Churn-årsaker",
+      "churnedCustomers": "Churned kunder",
+      "noChurn": "Ingen churned kunder",
+      "notProvided": "Ikke oppgitt"
+    },
+    "addons": {
+      "comingSoon": "Tilleggstjenester kommer snart...",
+      "invoiced": "Fakturert",
+      "pending": "Venter"
+    },
+    "charts": {
+      "unknown": "Ukjent",
+      "customers": "Kunder",
+      "noPlan": "Ingen plan"
+    },
+    "exports": {
+      "customerName": "Kundenavn",
+      "customerNumber": "Kundenummer",
+      "plan": "Plan",
+      "mrr": "MRR",
+      "status": "Status",
+      "created": "Opprettet",
+      "revenueReport": "inntektsrapport",
+      "customerReport": "kunderapport",
+      "activityReport": "aktivitetsrapport",
+      "churnReport": "churn-rapport",
+      "satisfactionReport": "kundetilfredshet-rapport",
+      "languagePackageReport": "sprakpakke-rapport",
+      "none": "Ingen",
+      "unknown": "Ukjent",
+      "orgNumber": "Organisasjonsnummer",
+      "contractStart": "Kontraktstart",
+      "contractEnd": "Kontraktslutt",
+      "website": "Nettside",
+      "invoiceEmail": "FakturaEpost",
+      "month": "Måned",
+      "totalConsultations": "TotaltKonsultasjoner",
+      "completed": "Fullførte",
+      "churnDate": "ChurnDato",
+      "churnReason": "ChurnÅrsak",
+      "previousPlan": "TidligerePlan",
+      "previousMrr": "TidligereMRR",
+      "ticketId": "TicketID",
+      "rating": "Rating",
+      "comment": "Kommentar",
+      "ratedDate": "VurdertDato",
+      "staff": "Medarbeider",
+      "notAssigned": "Ikke tildelt",
+      "organization": "Organisasjon",
+      "activatedDate": "AktivertDato",
+      "invoiceStatus": "Fakturastatus",
+      "pricePerMonth": "PrisPerMåned",
+      "specialPrice": "Spesialpris",
+      "notProvided": "Ikke oppgitt"
+    }
+  }
+}

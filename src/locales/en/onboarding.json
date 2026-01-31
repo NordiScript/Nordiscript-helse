@@ -1,0 +1,71 @@
+{
+  "onboarding": {
+    "welcome": "Welcome to NordiScript!",
+    "customizeExperience": "Let's customize your experience",
+    "yourName": "Your name",
+    "user": "User",
+    "microphoneTest": "Microphone Test",
+    "continue": "Continue",
+    "back": "Back",
+    "chooseCategory": "Choose your profession category",
+    "categoryDescription": "This customizes color theme and AI settings",
+    "whatsYourOccupation": "What's your occupation?",
+    "occupationDescription": "We'll customize the AI assistant based on your occupation",
+    "searchOccupation": "Search for occupation...",
+    "noOccupationsFound": "No occupations found",
+    "finalSettings": "Final Settings",
+    "finalSettingsDescription": "Choose language and add company information",
+    "systemLanguage": "System Language",
+    "companyInstitution": "Company / Institution",
+    "optional": "optional",
+    "companyPlaceholder": "E.g. Oslo University Hospital",
+    "summary": "Summary",
+    "category": "Category",
+    "occupation": "Occupation",
+    "language": "Language",
+    "completeSetup": "Complete Setup",
+    "welcomeToast": "Welcome!",
+    "profileSetup": "Your profile is set up.",
+    "error": "Error",
+    "saveError": "Could not save your profile. Please try again.",
+    "termsAcceptance": {
+      "label": "I have read and accept the",
+      "termsLink": "terms of service",
+      "and": "and",
+      "privacyLink": "privacy policy",
+      "required": "You must accept the terms to continue"
+    },
+    "personas": {
+      "helse": "Healthcare",
+      "student": "Student",
+      "field": "Field & Construction",
+      "business": "Business"
+    },
+    "personaDescriptions": {
+      "helse": "Doctors, nurses, psychologists and other healthcare workers",
+      "student": "Students and academics at all levels",
+      "field": "Construction workers, inspectors and field workers",
+      "business": "Real estate agents, consultants and advisors"
+    }
+  },
+  "microphone": {
+    "clickToTest": "Click to test microphone",
+    "requestingAccess": "Requesting access...",
+    "detected": "Microphone detected ✓",
+    "pleaseAllow": "Please allow microphone access",
+    "errorOccurred": "Microphone error occurred",
+    "tryAgain": "Try again",
+    "speakToTest": "Speak into the microphone to test audio levels"
+  },
+  "welcomeDialog": {
+    "welcomeUser": "Welcome, {{name}}! 🎉",
+    "introText": "You're all set to start with NordiScript. Here's a quick introduction.",
+    "getStarted": "Get started",
+    "feature1Title": "Record conversations",
+    "feature1Description": "Start recording with one click and let AI transcribe everything automatically.",
+    "feature2Title": "Automatic summaries",
+    "feature2Description": "Get structured summaries tailored to your profession.",
+    "feature3Title": "Save time",
+    "feature3Description": "Spend less time on documentation and more on what matters."
+  }
+}

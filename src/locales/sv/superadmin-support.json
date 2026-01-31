@@ -1,0 +1,131 @@
+{
+  "supportCenter": {
+    "title": "Supportcenter",
+    "subtitle": "Hantera ärenden och e-post från ett ställe",
+    "openTickets": "{{count}} öppna ärenden",
+    "inProgress": "{{count}} pågående",
+    "unhandledEmails": "{{count}} ohanterade e-postmeddelanden",
+    "searchPlaceholder": "Sök ärenden, e-post, ämne...",
+    "filterAll": "Alla",
+    "filterTickets": "Ärenden",
+    "filterEmails": "E-post",
+    "allStatuses": "Alla statusar",
+    "viewList": "Lista",
+    "viewSplit": "Delad",
+    "loading": "Laddar...",
+    "noItemsFound": "Inga ärenden hittade",
+    "selectItemToView": "Välj ett ärende för att se detaljer",
+    "noMessagesYet": "Inga meddelanden ännu",
+    "from": "Från",
+    "to": "Till",
+    "createdVia": "Skapad via {{channel}}",
+    "unknown": "Okänd",
+    "email": "E-post",
+    "notAssigned": "Inte tilldelad",
+    "internalNote": "Intern anteckning",
+    "writeInternalNote": "Skriv en intern anteckning...",
+    "writeReply": "Skriv ett svar ({{channel}})...",
+    "writeEmailReply": "Skriv ett svar...",
+    "sending": "Skickar...",
+    "addNote": "Lägg till anteckning",
+    "sendReply": "Skicka svar",
+    "support": "Support",
+    "keyboardNav": "navigera",
+    "keyboardOpen": "öppna",
+    "keyboardClose": "stäng",
+    "status": {
+      "open": "Öppen",
+      "in_progress": "Pågående",
+      "waiting_for_customer": "Väntar på kund",
+      "resolved": "Löst",
+      "closed": "Stängd"
+    },
+    "priority": {
+      "low": "Låg",
+      "normal": "Normal",
+      "high": "Hög",
+      "urgent": "Brådskande"
+    },
+    "channel": {
+      "email": "E-post",
+      "chat": "Chatt",
+      "phone": "Telefon",
+      "internal": "Intern"
+    },
+    "statusUpdated": "Status uppdaterad",
+    "priorityUpdated": "Prioritet uppdaterad",
+    "assignmentUpdated": "Tilldelning uppdaterad",
+    "internalNoteAdded": "Intern anteckning tillagd",
+    "replySent": "Svar skickat",
+    "couldNotSendReply": "Kunde inte skicka svar",
+    "couldNotSendEmail": "Kunde inte skicka e-post"
+  },
+  "tickets": {
+    "title": "Supportärenden",
+    "subtitle": "Hantera kundförfrågningar och supportärenden",
+    "open": "öppna",
+    "inProgress": "pågående",
+    "searchPlaceholder": "Sök efter ärendenummer, ämne, e-post...",
+    "filterByStatus": "Filtrera på status",
+    "allStatuses": "Alla statusar",
+    "table": {
+      "ticketNo": "Ärende #",
+      "subject": "Ämne",
+      "from": "Från",
+      "organization": "Organisation",
+      "status": "Status",
+      "priority": "Prioritet",
+      "rating": "Betyg",
+      "created": "Skapad",
+      "loading": "Laddar ärenden...",
+      "noTickets": "Inga ärenden hittades",
+      "unknown": "Okänd"
+    },
+    "status": {
+      "open": "Öppen",
+      "in_progress": "Pågående",
+      "waiting_for_customer": "Väntar på kund",
+      "resolved": "Löst",
+      "closed": "Stängd"
+    },
+    "priority": {
+      "low": "Låg",
+      "normal": "Normal",
+      "high": "Hög",
+      "urgent": "Brådskande"
+    },
+    "channel": {
+      "email": "E-post",
+      "chat": "Chatt",
+      "phone": "Telefon",
+      "internal": "Internt"
+    },
+    "dialog": {
+      "statusLabel": "Status",
+      "priorityLabel": "Prioritet",
+      "assignedTo": "Tilldelad till",
+      "unassigned": "Ej tilldelad",
+      "customerRating": "Kundbetyg",
+      "notRatedYet": "Inte betygsatt ännu",
+      "noMessages": "Inga meddelanden ännu",
+      "internalNote": "Internt notat",
+      "writeInternalNote": "Skriv ett internt notat...",
+      "writeReply": "Skriv ett svar ({{channel}})...",
+      "addNote": "Lägg till notat",
+      "sendEmail": "Skicka e-post",
+      "sendReply": "Skicka svar",
+      "sending": "Skickar..."
+    },
+    "toast": {
+      "statusUpdated": "Status uppdaterad",
+      "statusUpdateError": "Kunde inte uppdatera status",
+      "priorityUpdated": "Prioritet uppdaterad",
+      "priorityUpdateError": "Kunde inte uppdatera prioritet",
+      "assignmentUpdated": "Tilldelning uppdaterad",
+      "assignmentUpdateError": "Kunde inte uppdatera tilldelning",
+      "internalNoteAdded": "Internt notat tillagt",
+      "replySent": "Svar skickat via {{channel}}",
+      "replyError": "Kunde inte skicka svar"
+    }
+  }
+}

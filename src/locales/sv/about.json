@@ -1,0 +1,37 @@
+{
+  "aboutPage": {
+    "badge": "Om oss",
+    "title": "Nordiscript: Ett familjeföretag med en önskan om att förenkla vardagen.",
+    "heroOverlay": "Teknologi som förstärker mänsklig interaktion",
+    "story": {
+      "p1": "Historien om Nordiscript började som en idé runt middagsbordet. Med en gemensam önskan om att teknologi och innovation ska förenkla människors vardag, bestämde vi oss för att bygga något tillsammans.",
+      "p2": "Vårt mål är enkelt: att frigöra värdefull tid för människor i alla branscher och få fokuset över på innehållet i samtalen.",
+      "p3": "Nordiscript är mer än bara programvara; det är resultatet av ett gemensamt engagemang för att göra skillnad.",
+      "p4": "Vi tror på teknologi som förstärker, inte ersätter, mänsklig interaktion och insikt."
+    },
+    "timeline": {
+      "title": "Vår resa",
+      "events": [
+        { "year": "2023", "title": "Idén föddes", "description": "Ett samtal runt middagsbordet startade det hela." },
+        { "year": "2024", "title": "Nordiscript lanseras", "description": "Den första versionen blev tillgänglig för vårdpersonal i Norge." },
+        { "year": "2024", "title": "Utvidgning till nya branscher", "description": "Student-, business- och fältlösningar lanserades." },
+        { "year": "2025", "title": "Fortsatt tillväxt", "description": "Kontinuerlig förbättring och utvidgning för att nå ännu fler." }
+      ]
+    },
+    "values": {
+      "title": "Våra värderingar",
+      "innovation": { "title": "Innovation", "description": "Modern AI-teknologi och användarcentrerad design för att skapa lösningar som faktiskt fungerar." },
+      "simplicity": { "title": "Enkelhet", "description": "Komplex teknologi ska vara enkel att använda. Vi fokuserar på intuitiva lösningar." },
+      "trust": { "title": "Tillit", "description": "Dina data är trygga hos oss. Säkerhet och integritet är grundläggande värderingar." }
+    },
+    "contact": {
+      "title": "Ta kontakt",
+      "email": "E-post",
+      "emailAddress": "kontakt@nordiscript.no",
+      "phone": "Telefon",
+      "phoneNumber": "+47 XX XX XX XX",
+      "address": "Adress",
+      "addressText": "Oslo, Norge"
+    }
+  }
+}

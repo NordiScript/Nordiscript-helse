@@ -1,0 +1,27 @@
+{
+  "tutorial": {
+    "stepOf": "Step {{current}} of {{total}}",
+    "skip": "Skip",
+    "next": "Next",
+    "finish": "Finish",
+    "dashboard": {
+      "helse": "Welcome! This is your overview of today's patients.",
+      "student": "Welcome! Here you get an overview of all your subjects and lectures.",
+      "field": "Welcome! Here you see your active projects and inspections.",
+      "business": "Welcome! Here you see your latest client meetings and appointments."
+    },
+    "newSession": {
+      "helse": "This is where you start the conversation. When you press record, focus on the patient while we write.",
+      "student": "When the lecture starts, press here. You can pause the recording during breaks.",
+      "field": "Press here when you start the inspection. Describe what you see along the way.",
+      "business": "Start the meeting here. Everything agreed upon is documented in real-time."
+    },
+    "sessionView": {
+      "helse": "Here the Journal Note appears (SOAP format), and here you see the Patient Summary that the customer takes with them.",
+      "student": "Here the Lecture Notes are generated, and here comes a list of Key Terms from the class.",
+      "field": "Here comes your Inspection Report, and here you see HSE deviations that have been identified.",
+      "business": "Here you see the Meeting Minutes, and here comes a list of Action Items for the participants."
+    },
+    "archive": "Finally: Here in the archive everything is stored safely and searchable. You can always go back and translate the notes to other languages."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Find answers to common questions about using NordiScript.",
+    "searchPlaceholder": "Search FAQ...",
+    "noResultsFor": "No results for",
+    "showingResults": "Showing {{count}} {{resultWord}} for",
+    "result": "result",
+    "results": "results",
+    "tryDifferent": "Try a different keyword, or",
+    "showAllQuestions": "show all questions",
+    "questions": "questions",
+    "sections": {
+      "recording": {
+        "title": "Recording and transcription",
+        "questions": [
+          { "q": "How do I start a recording?", "a": "Go to 'New consultation' from the dashboard. Select the desired language for the patient summary, and press the microphone icon to start recording. You can pause and resume recording at any time during the consultation." },
+          { "q": "Can I pause the recording?", "a": "Yes, you can pause the recording by pressing the pause button. Recording can be resumed when you're ready to continue. The screen stays active as long as the recording is active or paused." },
+          { "q": "What happens when I stop the recording?", "a": "When you stop the recording, the system begins processing the audio. It usually takes 10-15 seconds before the transcription is ready. Then you can generate summary and journal note." },
+          { "q": "How accurate is the transcription?", "a": "The transcription uses advanced AI technology and is very accurate for Norwegian speech. Quality depends on audio conditions – good microphone and low background noise gives best results." },
+          { "q": "Can I edit the transcription?", "a": "Yes, after the recording is stopped you can manually edit the corrected dialogue. Press the edit button in the transcription field to make changes." }
+        ]
+      },
+      "journal": {
+        "title": "Journal note and summary",
+        "questions": [
+          { "q": "How do I generate a journal note?", "a": "After the recording is stopped and the transcription is ready, press the 'Generate summary' button. The AI will analyze the conversation and create a structured journal note with relevant medical information." },
+          { "q": "Can I edit the journal note?", "a": "Yes, the journal note can be edited both during the consultation and later in the archive. Click the edit button to make changes, and save when finished." },
+          { "q": "How do I copy the journal note to the journal system?", "a": "Use the 'Copy' button next to the journal note. The content is copied to the clipboard and can be pasted into your journal system. This step is required before you can end the consultation." },
+          { "q": "What does the patient summary contain?", "a": "The patient summary is a simplified version written for the patient. It explains what was discussed, any diagnoses, and what the patient should do next – in easily understandable language." }
+        ]
+      },
+      "referral": {
+        "title": "Referral",
+        "questions": [
+          { "q": "How do I generate a referral?", "a": "After the journal note is generated, you can press the 'Generate referral' button. The AI uses the journal note as a basis for creating a structured referral to specialist health services." },
+          { "q": "Can I edit the referral?", "a": "Yes, the referral can be edited after it's generated. You can also edit it later if you open the consultation from the archive." },
+          { "q": "How do I print the referral?", "a": "Press the 'Print' button next to the referral. This opens the print dialog where you can select a printer or save as PDF." }
+        ]
+      },
+      "language": {
+        "title": "Language and translation",
+        "questions": [
+          { "q": "Which languages are supported for patient summary?", "a": "NordiScript supports 12 languages: Norwegian, Swedish, Danish, English, French, Polish, Ukrainian, Arabic, Somali, German, Spanish and Northern Sami. Select language before starting the recording." },
+          { "q": "How do I select language for the patient?", "a": "On the 'New consultation' page you'll find a language selector at the top. Select the patient's preferred language before starting the recording. The patient summary will then be generated in both Norwegian and the selected language." },
+          { "q": "Do I need to speak another language during the consultation?", "a": "No, the consultation is conducted in Norwegian as usual. The AI transcribes and summarizes in Norwegian, and only translates the patient summary to the selected language." },
+          { "q": "Can I change language after the recording has started?", "a": "It's recommended to select language before the recording starts. If you need to change language, stop the recording, change the language, and generate the summary again." }
+        ]
+      },
+      "archive": {
+        "title": "Archive and storage",
+        "questions": [
+          { "q": "How long are consultations stored?", "a": "Consultations are stored in the archive for 24 hours. After this, all data is automatically deleted to protect privacy. Make sure to copy the journal note to your journal system before this." },
+          { "q": "Can I save a consultation and continue later?", "a": "Yes, use the 'Save for later' button at the bottom of the consultation page. The consultation is saved in the archive and can be reopened within 24 hours." },
+          { "q": "How do I find previous consultations?", "a": "Go to 'Archive' in the side menu. Here you'll see all consultations from the last 24 hours, marked as 'Completed' or 'Saved for later'." },
+          { "q": "Can I edit an archived consultation?", "a": "Yes, open the consultation from the archive and use the edit buttons on the various sections. Changes are saved automatically." }
+        ]
+      },
+      "printing": {
+        "title": "Printing and sharing",
+        "questions": [
+          { "q": "How do I print the patient summary?", "a": "Press the 'Print' button next to the patient summary. You can print on paper or save as PDF. The summary is automatically formatted for printing." },
+          { "q": "Can the patient decline a printout?", "a": "Yes, use the 'Patient declines' button if the patient doesn't want a printout. This is registered and allows you to complete the consultation without printing." },
+          { "q": "Are both language versions printed?", "a": "You can choose which version to print – either Norwegian or the translated version. Each version has its own print button." }
+        ]
+      },
+      "security": {
+        "title": "Security and privacy",
+        "questions": [
+          { "q": "Is my data secure?", "a": "Yes, all data is encrypted both during transfer and storage. We follow strict guidelines for privacy and handling of health information." },
+          { "q": "Who has access to consultation data?", "a": "Only you and any colleagues in your organization with proper access can see the consultations. Data is access-controlled and logged." },
+          { "q": "Why is data deleted after 24 hours?", "a": "Automatic deletion after 24 hours is an important privacy measure. It ensures that sensitive health data is not stored longer than necessary, while giving you time to transfer information to the journal system." }
+        ]
+      },
+      "ai": {
+        "title": "Generation and AI",
+        "questions": [
+          { "q": "How long does it take to generate a summary?", "a": "Generating journal notes and patient summaries usually takes 30-90 seconds, depending on the length of the consultation. A progress indicator shows status." },
+          { "q": "What do I do if generation fails?", "a": "If generation fails, you can try again by pressing the generate button. Check that you have a stable internet connection. Contact support if the problem persists." },
+          { "q": "Can I trust the AI generation?", "a": "The AI is a helpful tool that gives you a solid starting point. You should always read through and verify the content before using it in the journal system. Edit as needed." }
+        ]
+      },
+      "workflow": {
+        "title": "Workflow and completion",
+        "questions": [
+          { "q": "Why can't I end the consultation?", "a": "To end, you must: 1) Copy the journal note to the journal system, and 2) Either print the patient summary or register that the patient declines. This ensures all necessary information is handled." },
+          { "q": "What's the difference between 'End' and 'Save for later'?", "a": "'End consultation' marks the consultation as completed. 'Save for later' saves it as in progress, so you can continue working later. Both options save all data." },
+          { "q": "Are my changes saved automatically?", "a": "Yes, changes are saved automatically after a few seconds of inactivity. You don't need to press a save button manually during the consultation." }
+        ]
+      }
+    }
+  }
+}

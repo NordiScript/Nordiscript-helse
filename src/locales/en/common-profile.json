@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "title": "Profile",
+    "settings": "Settings",
+    "logout": "Log out",
+    "fullName": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "organization": "Organization",
+    "role": "Role",
+    "persona": "Persona",
+    "memberSince": "Member since",
+    "lastLogin": "Last login",
+    "saveChanges": "Save changes",
+    "saving": "Saving...",
+    "saved": "Profile saved",
+    "error": "Could not save profile",
+    "avatarUpdated": "Profile picture updated",
+    "avatarError": "Could not update profile picture",
+    "preferredLanguage": "Preferred language",
+    "occupation": "Occupation",
+    "selectOccupation": "Select occupation",
+    "languageUpdated": "Language updated",
+    "languagePackage": {
+      "title": "Language package",
+      "active": "Active",
+      "inactive": "Not active",
+      "activatedAt": "Activated",
+      "description": "Get AI-generated text in multiple languages"
+    },
+    "aiDisclaimer": {
+      "title": "AI Disclaimer",
+      "important": "Important information about AI usage",
+      "line1": "This service uses artificial intelligence to assist with transcription and text generation.",
+      "line2": "AI-generated content should always be reviewed and verified by a qualified professional before use.",
+      "line3": "The service is a support tool and does not replace professional judgment.",
+      "line4": "You are responsible for the final content and decisions based on AI-generated suggestions."
+    }
+  }
+}

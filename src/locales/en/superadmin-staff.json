@@ -1,0 +1,54 @@
+{
+  "staff": {
+    "title": "Staff",
+    "subtitle": "Manage internal users and their access",
+    "addStaff": "Add staff member",
+    "addNewStaff": "Add new staff member",
+    "addStaffDescription": "Invite a new staff member to the system and select their role.",
+    "fullName": "Full name",
+    "email": "Email address",
+    "role": "Role",
+    "roles": {
+      "superAdmin": "Super Admin",
+      "superAdminDesc": "Full access to all features and data in the system",
+      "admin": "Administrator",
+      "adminDesc": "Can manage customers and tickets, but not system settings",
+      "user": "User",
+      "userDesc": "Basic user role"
+    },
+    "adding": "Adding...",
+    "roleAddedForExisting": "Role added for existing user",
+    "invitationCreated": "Invitation created",
+    "roleAssignedOnSignup": "User will be assigned the role when they sign up",
+    "couldNotInvite": "Could not invite staff member",
+    "rolesUpdated": "Roles updated",
+    "couldNotUpdateRole": "Could not update role",
+    "removedFromTeam": "Staff member removed from team",
+    "couldNotRemove": "Could not remove staff member",
+    "emailRequired": "Email is required",
+    "placeholders": {
+      "fullName": "John Smith",
+      "email": "john@example.com"
+    },
+    "allStaff": "All staff members",
+    "allStaffDesc": "Users with administrator access to the system",
+    "added": "Added",
+    "notSpecified": "Not specified",
+    "users": "users",
+    "removeStaff": "Remove staff member?",
+    "removeStaffDesc": "This will remove all administrator roles from {{name}}. The user will lose access to the superadmin panel.",
+    "remove": "Remove",
+    "removeOwnRole": "Remove your own superadmin role?",
+    "removeOwnRoleDesc": "You are about to remove your own superadmin access. This means you will lose access to this page and all superadmin features.",
+    "removeOwnRoleWarning": "You will not be able to undo this yourself – another superadmin must restore your access.",
+    "confirmRemoveOwnRole": "Yes, remove my role",
+    "superAdminCard": {
+      "title": "Super Admin",
+      "description": "Full access to all features and data in the system. Can manage other users' roles."
+    },
+    "adminCard": {
+      "title": "Administrator",
+      "description": "Can manage customers, tickets and reports. Does not have access to system settings."
+    }
+  }
+}

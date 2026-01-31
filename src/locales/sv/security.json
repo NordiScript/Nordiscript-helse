@@ -1,0 +1,70 @@
+{
+  "securityPage": {
+    "badge": "Säkerhet",
+    "title": "Säkerhet",
+    "subtitle": "Oavsett om du är student, konsult eller läkare, behandlar vi dina data med högsta prioritet. Här är hur vi skyddar din integritet.",
+    "standardSecurity": {
+      "title": "Standard Säkerhet",
+      "description": "För din dagliga produktivitet. Vår standardlösning är optimerad för hastighet och trygghet."
+    },
+    "healthSecurity": {
+      "title": "Nordiscript Hälsa",
+      "tagline": "The Gold Standard",
+      "description": "Utökad säkerhet för känsliga data. För vårdpersonal har vi lagt till extra lager med säkerhet för att möta kraven i GDPR, Normen och nationella hälsokrav."
+    },
+    "azureCallout": {
+      "title": "Microsoft Azure AI",
+      "description": "All textanalys och AI-bearbetning görs i Microsoft Azure AI på dedikerade servrar i Irland (EU). Ingen data lämnar EES."
+    },
+    "generalFeatures": {
+      "authentication": { "title": "Autentisering", "description": "Säker inloggning med Vipps (Säkerhetsnivå 3)." },
+      "dataIsolation": { "title": "Dataisolering (RLS)", "description": "Vi använder Row Level Security (RLS) som säkerställer att dina data är logiskt separerade. Ingen annan kan se eller få åtkomst till ditt innehåll." },
+      "autoDelete": { "title": "Automatisk Radering", "description": "Principen om dataminimering gäller. När analysen är klar, och anteckningen är kopierad eller sparad av dig, raderas datan från våra tillfälliga servrar." },
+      "encryption": { "title": "Kryptering", "description": "All data är krypterad med TLS 1.2/1.3 under transport och med AES-256 vid lagring." }
+    },
+    "healthFeatures": {
+      "authentication": { "title": "Autentisering", "description": "Krav om BankID (Säkerhetsnivå 4) för att säkra behandlarens identitet." },
+      "processing": { "title": "Bearbetning", "description": "All textanalys och AI-bearbetning görs i Microsoft Azure AI på dedikerade servrar i Irland (EU). Ingen data lämnar EES." },
+      "compliance": { "title": "Efterlevnad", "description": "Full efterlevnad av GDPR och Normen. Systemet är bedömt som ett administrativt lågriskoverktyg." },
+      "noStorage": { "title": "Ingen permanent lagring", "description": "Vi fungerar som en 'genomströmningstjänst'. Vi behåller ingenting efter att du har stängt sessionen och kopierat ditt script." }
+    },
+    "comparison": {
+      "title": "Säkerhetsnivåer",
+      "feature": "Funktion",
+      "standard": "Standard",
+      "health": "Hälsa",
+      "login": "Inloggning",
+      "securityPolicy": "Säkerhetspolicy",
+      "storage": "Lagring",
+      "aiInfrastructure": "AI-Infrastruktur",
+      "vipps": "Vipps (Nivå 3)",
+      "bankid": "BankID (Nivå 4)",
+      "rls": "RLS (Row Level Security)",
+      "rlsNormen": "RLS + Normen-efterlevnad",
+      "tempStorage": "Tillfällig (Raderas efter användning)",
+      "noStorage": "Ingen lagring (Efemär)",
+      "enterpriseAI": "Enterprise-graderad AI-bearbetning (Zero Retention)",
+      "azureAI": "Microsoft Azure AI (Irland)"
+    },
+    "compliance": {
+      "title": "Efterlevnad och certifieringar",
+      "gdpr": { "title": "GDPR", "description": "Full efterlevnad av EU:s dataskyddsförordning" },
+      "normen": { "title": "Normen", "description": "Följer norsk standard för informationssäkerhet i hälsosektorn" },
+      "iso27001": { "title": "ISO 27001", "description": "Ledningssystem för informationssäkerhet" }
+    },
+    "faq": {
+      "title": "Vanliga frågor",
+      "items": [
+        { "question": "Vem har åtkomst till mina data?", "answer": "Endast du har åtkomst till dina egna data. Vi använder Row Level Security (RLS) som säkerställer att dina data är logiskt separerade från andra användare." },
+        { "question": "Var lagras mina data?", "answer": "All data lagras och bearbetas inom EES. För vårdpersonal använder vi Microsoft Azure AI på dedikerade servrar i Irland." },
+        { "question": "Används mina data för att träna AI-modeller?", "answer": "Nej, absolut inte. Genom att använda Microsoft Azure AI säkerställer vi att ingen data används för att träna öppna AI-modeller." },
+        { "question": "Vad händer med datan efter att jag är klar?", "answer": "Vi följer principen om dataminimering. När analysen är klar och anteckningen är kopierad eller sparad av dig, raderas datan från våra servrar." },
+        { "question": "Är Nordiscript i enlighet med GDPR?", "answer": "Ja, vi är fullt ut i enlighet med GDPR. För hälsolösningen följer vi också Normen." },
+        { "question": "Vilken kryptering används?", "answer": "All data är krypterad med TLS 1.2/1.3 under transport och med AES-256 vid lagring." },
+        { "question": "Vad är skillnaden mellan Vipps och BankID inloggning?", "answer": "Vipps ger Säkerhetsnivå 3. BankID ger Säkerhetsnivå 4, som krävs för vårdpersonal." },
+        { "question": "Kan jag få ett databehandlingsavtal (DPA)?", "answer": "Ja, vi erbjuder databehandlingsavtal för organisationer som behöver detta." }
+      ]
+    },
+    "cta": { "title": "Frågor om säkerhet?", "description": "Vårt team hjälper dig gärna att förstå hur vi skyddar dina data.", "button": "Kontakta oss" }
+  }
+}

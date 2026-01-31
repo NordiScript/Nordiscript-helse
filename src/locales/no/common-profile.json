@@ -1,0 +1,100 @@
+{
+  "profile": {
+    "profile": "Profil",
+    "subscription": "Abonnement",
+    "security": "Sikkerhet",
+    "notifications": "Varsler",
+    "appearance": "Utseende",
+    "messages": "Meldinger",
+    "noOrganization": "Ingen organisasjon",
+    "noOrganizationTitle": "Ingen organisasjon",
+    "noOrganizationDesc": "Du er ikke tilknyttet noen organisasjon ennå. Kontakt en administrator for å bli lagt til.",
+    "organization": "Organisasjon",
+    "organizationInfo": "Informasjon om din organisasjon.",
+    "yourWorkplace": "Din arbeidsplass",
+    "contactAdminToChange": "For å endre organisasjonsdetaljer, kontakt en administrator.",
+    "notAllowed": "Ikke tillatt",
+    "cannotRemoveSelf": "Du kan ikke fjerne deg selv.",
+    "confirmRemoveMember": "Er du sikker på at du vil fjerne {{name}} fra organisasjonen?",
+    "missingInfo": "Mangler informasjon",
+    "emailAndNameRequired": "E-post og navn er påkrevd.",
+    "logoutConfirmTitle": "Logg ut",
+    "logoutConfirmDesc": "Er du sikker på at du vil logge ut?",
+    "confirmLogout": "Ja, logg ut",
+    "fullName": "Fullt navn",
+    "email": "E-post",
+    "jobTitle": "Stillingstittel",
+    "teamMembers": "Teammedlemmer",
+    "manageEmployees": "Administrer ansatte i din organisasjon.",
+    "employeesInOrg": "Ansatte i din organisasjon.",
+    "members": "medlemmer",
+    "addMember": "Legg til medlem",
+    "licenses": "Lisenser",
+    "addonPackages": "Tilleggspakker",
+    "totalMonthly": "Totalt månedlig",
+    "you": "deg",
+    "consultationsThisMonth": "konsultasjoner denne måned",
+    "totalExVat": "Totalt eks. mva",
+    "noAddonPackages": "Ingen tilleggspakker tilgjengelig."
+  },
+  "aiDisclaimer": {
+    "summary": "Oppsummeringen er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "meeting": "Møtereferatet er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "journal": "Journalnotatet er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "referral": "Henvisningen er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige dokumentet.",
+    "field": "Inspeksjonsrapporten er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige dokumentet.",
+    "student": "Notatene er generert av AI med forbehold om feil. Du er ansvarlig for å verifisere innholdet før bruk.",
+    "field_report": "Inspeksjonsrapporten er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige dokumentet.",
+    "field_findings": "Funnene er generert av AI med forbehold om feil. Du er ansvarlig for å verifisere og godkjenne innholdet.",
+    "field_recommendations": "Anbefalingene er generert av AI med forbehold om feil. Du er ansvarlig for å vurdere og godkjenne forslagene.",
+    "field_actionItems": "Oppfølgingspunktene er generert av AI med forbehold om feil. Du er ansvarlig for å verifisere og prioritere tiltakene.",
+    "meeting_summary": "Møtereferatet er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "meeting_decisions": "Beslutningene er generert av AI med forbehold om feil. Du er ansvarlig for å verifisere og godkjenne innholdet.",
+    "meeting_actionItems": "Oppfølgingspunktene er generert av AI med forbehold om feil. Du er ansvarlig for å verifisere og prioritere tiltakene."
+  },
+  "persona": {
+    "helse": {
+      "displayName": "Helse",
+      "description": "For helsepersonell og klinikker"
+    },
+    "student": {
+      "displayName": "Student",
+      "description": "For studenter og akademikere"
+    },
+    "field": {
+      "displayName": "Felt & Bygg",
+      "description": "For feltarbeidere og byggebransjen"
+    },
+    "business": {
+      "displayName": "Business",
+      "description": "For bedrifter og møter"
+    }
+  },
+  "audit": {
+    "fields": {
+      "name": "Navn",
+      "planType": "Abonnementsplan",
+      "mrrValue": "MRR-verdi",
+      "contractStart": "Kontraktstart",
+      "contractEnd": "Kontraktslutt",
+      "billingAddress": "Faktureringsadresse",
+      "status": "Status",
+      "fullName": "Navn",
+      "email": "E-post",
+      "phone": "Telefon",
+      "jobTitle": "Stilling",
+      "organization": "Organisasjon",
+      "verified": "Verifisert",
+      "website": "Nettside",
+      "invoiceEmail": "Faktura-epost",
+      "primaryContact": "Hovedkontakt",
+      "department": "Avdeling",
+      "notes": "Notater"
+    },
+    "values": {
+      "empty": "(tom)",
+      "yes": "Ja",
+      "no": "Nei"
+    }
+  }
+}

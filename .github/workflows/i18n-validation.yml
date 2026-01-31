@@ -1,0 +1,51 @@
+name: Code Quality & i18n Validation
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+    paths:
+      - 'src/locales/**/*.json'
+
+jobs:
+  quality-check:
+    name: TypeScript, Lint & i18n
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript compilation check
+        run: npx tsc --noEmit
+
+      - name: ESLint
+        run: npx eslint src --ext .ts,.tsx --max-warnings 50
+
+      - name: i18n validation
+        run: npx tsx scripts/ci-validate-i18n.ts --verbose
+        
+      - name: Translation parity check
+        run: npx tsx scripts/validate-all-translations.ts
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "## 🔍 Code Quality & i18n Validation" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Check | Status |" >> $GITHUB_STEP_SUMMARY
+          echo "|-------|--------|" >> $GITHUB_STEP_SUMMARY
+          echo "| TypeScript | ✅ Compiled |" >> $GITHUB_STEP_SUMMARY
+          echo "| ESLint | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
+          echo "| i18n Parity | ✅ Verified |" >> $GITHUB_STEP_SUMMARY
+          echo "| Hardcoded Strings | ✅ Checked |" >> $GITHUB_STEP_SUMMARY

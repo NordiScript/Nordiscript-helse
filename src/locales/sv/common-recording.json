@@ -1,0 +1,166 @@
+{
+  "recording": {
+    "sessionError": "Sessionsfel",
+    "couldNotCreateSession": "Kunde inte skapa session",
+    "couldNotCreateMeetingSession": "Kunde inte skapa mötessession",
+    "transcriptionFailed": "Transkription misslyckades",
+    "transcriptionFailedDesc": "Kunde inte transkribera ljud. Försök igen.",
+    "noTranscription": "Ingen transkription",
+    "noTranscriptionDesc": "Ingen transkription tillgänglig för denna session.",
+    "recordingFailed": "Inspelning misslyckades",
+    "couldNotSendAudio": "Kunde inte skicka ljud",
+    "startError": "Startfel",
+    "couldNotStart": "Kunde inte starta inspelning",
+    "serverError": "Serverfel",
+    "serverErrorDesc": "Ett serverfel uppstod. Försök igen senare.",
+    "started": "Inspelning startad",
+    "listeningToConversation": "Lyssnar på samtalet...",
+    "listeningToMeeting": "Lyssnar på mötet...",
+    "paused": "Pausad",
+    "pressPlayToContinue": "Tryck på play för att fortsätta",
+    "resumed": "Återupptagen",
+    "listeningAgain": "Lyssnar igen...",
+    "stopped": "Inspelning stoppad",
+    "meetingRecordingStopped": "Mötesinspelning stoppad",
+    "canGenerateSummary": "Du kan nu generera en sammanfattning",
+    "noActiveSession": "Ingen aktiv session",
+    "noActiveSessionFound": "Ingen aktiv session hittades",
+    "startRecordingFirst": "Starta inspelning först",
+    "generatingSummary": "Genererar sammanfattning",
+    "aiAnalyzing": "AI analyserar samtalet...",
+    "summaryGenerated": "Sammanfattning genererad",
+    "summaryGeneratedDesc": "Sammanfattningen är klar",
+    "generationInProgress": "Generering pågår",
+    "summaryWillAppear": "Sammanfattningen visas automatiskt",
+    "progressCompleting": "Slutför...",
+    "generateSummaries": "Generera sammanfattningar",
+    "generateJournalFirst": "Generera journalanteckning först",
+    "generatingReferral": "Genererar remiss",
+    "aiGeneratingReferral": "AI genererar remiss...",
+    "referralGenerated": "Remiss genererad",
+    "referralReady": "Remissen är klar",
+    "referralWillAppear": "Remissen visas automatiskt",
+    "testDataAdded": "Testdata tillagd",
+    "testDataAddedDesc": "Testdata har lagts till i sessionen",
+    "processing": "Bearbetar",
+    "summaryBeingGenerated": "Sammanfattning genereras. Vänligen vänta...",
+    "summaryReady": "Mötessammanfattningen är klar.",
+    "couldNotFetchSummary": "Kunde inte hämta sammanfattning",
+    "summaryNotWritten": "Make.com svarade, men sammanfattningen skrevs inte till databasen. Kontrollera loggar och försök igen.",
+    "couldNotGenerateSummary": "Kunde inte generera sammanfattning",
+    "couldNotReadAudio": "Kunde inte läsa ljuddata",
+    "speedModeLabel": "Snabb förhandsvisning",
+    "speedModeTooltip": "När PÅ används webbläsarens API i 10 sekunder för textförhandsvisning. När AV används endast säker överföring till Deepgram – bäst för känsliga data."
+  },
+  "errors": {
+    "generic": "Något gick fel. Försök igen senare.",
+    "auth": {
+      "generic": "Ett autentiseringsfel uppstod",
+      "sessionExpired": "Din session har löpt ut. Logga in igen.",
+      "noPermission": "Du har inte åtkomst till denna åtgärd",
+      "wrongCredentials": "Fel e-post eller lösenord",
+      "userExists": "Denna e-postadress är redan registrerad"
+    },
+    "connection": {
+      "failed": "Kunde inte ansluta till servern. Kontrollera din internetanslutning."
+    },
+    "database": {
+      "operationFailed": "Databasoperationen misslyckades. Försök igen."
+    },
+    "validation": {
+      "invalidEmail": "Ogiltig e-postadress",
+      "requiredField": "Obligatoriskt fält saknas",
+      "duplicateEntry": "Denna post finns redan"
+    },
+    "rateLimit": "För många försök. Vänta en stund innan du försöker igen.",
+    "file": {
+      "tooLarge": "Filen är för stor",
+      "uploadFailed": "Kunde inte ladda upp filen"
+    },
+    "external": {
+      "fikenFailed": "Kunde inte kommunicera med Fiken",
+      "emailServiceFailed": "Kunde inte skicka e-post"
+    },
+    "subscription": {
+      "updateFailed": "Kunde inte uppdatera prenumeration"
+    },
+    "invoice": {
+      "operationFailed": "Fakturaoperationen misslyckades"
+    },
+    "organization": {
+      "updateFailed": "Kunde inte uppdatera organisationen"
+    },
+    "member": {
+      "operationFailed": "Medlemsoperationen misslyckades"
+    },
+    "email": {
+      "sendFailed": "Kunde inte skicka e-post"
+    },
+    "document": {
+      "operationFailed": "Dokumentoperationen misslyckades"
+    },
+    "pricing": {
+      "updateFailed": "Kunde inte uppdatera priset"
+    },
+    "addon": {
+      "operationFailed": "Tilläggsoperationen misslyckades"
+    },
+    "ticket": {
+      "operationFailed": "Supportärendet kunde inte behandlas"
+    },
+    "rating": {
+      "operationFailed": "Betygsoperationen misslyckades"
+    },
+    "settings": {
+      "saveFailed": "Kunde inte spara inställningarna"
+    },
+    "language": {
+      "operationFailed": "Språkoperationen misslyckades"
+    },
+    "audio": {
+      "processingFailed": "Kunde inte bearbeta ljudfilen"
+    },
+    "unknown_error": "Ett oväntat fel uppstod. Försök igen senare.",
+    "noSessionId": "Inget sessions-ID angivet"
+  },
+  "transcription": {
+    "paused": "Inspelningen är pausad",
+    "processingInBackground": "Transkription sker i bakgrunden. Du kan se resultatet när inspelningen är klar.",
+    "startupDisclaimer": "De första 10 sekunderna visas här så du ser att mikrofonen fungerar. Därefter sker transkription i bakgrunden.",
+    "previewLabel": "förhandsvisning",
+    "liveLabel": "live"
+  },
+  "dateFormats": {
+    "short": "d MMM",
+    "dateTime": "d MMM yyyy, HH:mm",
+    "dateTimeLong": "d MMMM yyyy, HH:mm"
+  },
+  "occupations": {
+    "doctor": "Läkare",
+    "nurse": "Sjuksköterska",
+    "physiotherapist": "Fysioterapeut",
+    "psychologist": "Psykolog",
+    "dentist": "Tandläkare",
+    "veterinarian": "Veterinär",
+    "other_health": "Annan vårdpersonal",
+    "university_student": "Universitetsstudent",
+    "college_student": "Högskolestudent",
+    "phd_researcher": "Doktorand",
+    "high_school": "Gymnasieelev",
+    "other_student": "Annan student",
+    "site_inspector": "Byggnadsinspektör",
+    "plumber": "Rörmokare",
+    "electrician": "Elektriker",
+    "carpenter": "Snickare",
+    "engineer": "Ingenjör",
+    "project_manager": "Projektledare",
+    "other_field": "Annat fältarbete",
+    "consultant": "Konsult",
+    "sales": "Försäljning",
+    "manager": "Chef",
+    "lawyer": "Advokat",
+    "accountant": "Revisor",
+    "hr": "HR",
+    "other_business": "Annan verksamhet"
+  }
+}

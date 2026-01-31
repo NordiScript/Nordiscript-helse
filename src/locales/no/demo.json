@@ -1,0 +1,9 @@
+{
+  "_info": "Demo-innhold er nå splittet til separate filer:",
+  "_files": [
+    "demo-healthcare.json - Helse-demo",
+    "demo-business.json - Bedrifts-demo", 
+    "demo-field.json - Felt-demo",
+    "demo-student.json - Student-demo"
+  ]
+}

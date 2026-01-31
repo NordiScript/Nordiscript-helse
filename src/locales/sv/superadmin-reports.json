@@ -1,0 +1,127 @@
+{
+  "reports": {
+    "title": "Rapporter",
+    "subtitle": "Analysera och exportera data",
+    "tabs": {
+      "revenue": "Intäkter",
+      "customers": "Kundstatus",
+      "activity": "Aktivitet",
+      "satisfaction": "Kundnöjdhet",
+      "followup": "Uppföljning",
+      "churn": "Churn-analys",
+      "addons": "Tilläggstjänster"
+    },
+    "filter": {
+      "period": "Period",
+      "all": "Alla",
+      "last7Days": "Senaste 7 dagarna",
+      "last30Days": "Senaste 30 dagarna",
+      "last90Days": "Senaste 90 dagarna",
+      "selectPeriod": "Välj period",
+      "showingDataFrom": "Visar data från {{from}}{{to}}"
+    },
+    "kpi": {
+      "totalMrr": "Total MRR",
+      "activeCustomers": "Aktiva kunder",
+      "churnRate": "Churn-frekvens",
+      "consultations": "Konsultationer",
+      "completed": "slutförda",
+      "currency": "kr",
+      "mrr": "MRR"
+    },
+    "actions": {
+      "exportExcel": "Exportera till Excel"
+    },
+    "revenue": {
+      "mrrPerPlan": "MRR per abonnemang",
+      "topCustomers": "Topp 5 kunder (MRR)",
+      "customerGrowth": "Kundtillväxt (senaste 6 månaderna)"
+    },
+    "customers": {
+      "statusDistribution": "Statusfördelning",
+      "planDistribution": "Abonnemangsfördelning"
+    },
+    "activity": {
+      "consultationActivity": "Konsultationsaktivitet (senaste 6 månaderna)",
+      "total": "Totalt",
+      "completed": "Slutförda",
+      "registeredUsers": "Registrerade användare",
+      "completionRate": "Slutförandegrad",
+      "avgPerUser": "Snitt per användare"
+    },
+    "avgRating": "Snittbetyg",
+    "ratingsReceived": "Betyg mottagna",
+    "ratingDistribution": "Betygsfördelning",
+    "star": "stjärna",
+    "stars": "stjärnor",
+    "ratingByStaff": "Betyg per medarbetare",
+    "avgStars": "snitt",
+    "ratingTrend6m": "Betygstrend (senaste 6 månader)",
+    "churnReasons": "Churn-orsaker",
+    "notSpecified": "Ej angivet",
+    "languagePackageSubscriptions": "Språkpaket-prenumerationer",
+    "activeSubscriptions": "aktiva prenumerationer",
+    "languagePackageMrr": "Språkpaket MRR",
+    "organization": "Organisation",
+    "activatedDate": "Aktiverad",
+    "invoiceStatus": "Fakturastatus",
+    "pricePerMonth": "Pris/mån",
+    "noSubscriptions": "Inga prenumerationer hittade",
+    "churn": {
+      "reasons": "Churn-orsaker",
+      "churnedCustomers": "Churnade kunder",
+      "noChurn": "Inga churnade kunder",
+      "notProvided": "Ej angiven"
+    },
+    "addons": {
+      "comingSoon": "Tilläggstjänster kommer snart...",
+      "invoiced": "Fakturerad",
+      "pending": "Väntar"
+    },
+    "charts": {
+      "unknown": "Okänd",
+      "customers": "Kunder",
+      "noPlan": "Ingen plan"
+    },
+    "exports": {
+      "customerName": "Kundnamn",
+      "customerNumber": "Kundnummer",
+      "plan": "Plan",
+      "mrr": "MRR",
+      "status": "Status",
+      "created": "Skapad",
+      "revenueReport": "intaktsrapport",
+      "customerReport": "kundrapport",
+      "activityReport": "aktivitetsrapport",
+      "churnReport": "churn-rapport",
+      "satisfactionReport": "nojdhetsrapport",
+      "languagePackageReport": "sprakpaket-rapport",
+      "none": "Ingen",
+      "unknown": "Okänd",
+      "orgNumber": "Organisationsnummer",
+      "contractStart": "Kontraktstart",
+      "contractEnd": "Kontraktslut",
+      "website": "Webbplats",
+      "invoiceEmail": "Fakturamail",
+      "month": "Månad",
+      "totalConsultations": "Totalt konsultationer",
+      "completed": "Slutförda",
+      "churnDate": "Churn-datum",
+      "churnReason": "Churn-orsak",
+      "previousPlan": "Tidigare plan",
+      "previousMrr": "Tidigare MRR",
+      "ticketId": "Ärende-ID",
+      "rating": "Betyg",
+      "comment": "Kommentar",
+      "ratedDate": "Betygsatt datum",
+      "staff": "Personal",
+      "notAssigned": "Ej tilldelad",
+      "organization": "Organisation",
+      "activatedDate": "Aktiveringsdatum",
+      "invoiceStatus": "Fakturastatus",
+      "pricePerMonth": "Pris per månad",
+      "specialPrice": "Specialpris",
+      "notProvided": "Ej angiven"
+    }
+  }
+}

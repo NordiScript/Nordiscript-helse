@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "title": "Profil",
+    "settings": "Inställningar",
+    "logout": "Logga ut",
+    "fullName": "Fullständigt namn",
+    "email": "E-post",
+    "phone": "Telefon",
+    "organization": "Organisation",
+    "role": "Roll",
+    "persona": "Persona",
+    "memberSince": "Medlem sedan",
+    "lastLogin": "Senaste inloggning",
+    "saveChanges": "Spara ändringar",
+    "saving": "Sparar...",
+    "saved": "Profil sparad",
+    "error": "Kunde inte spara profil",
+    "avatarUpdated": "Profilbild uppdaterad",
+    "avatarError": "Kunde inte uppdatera profilbild",
+    "preferredLanguage": "Föredraget språk",
+    "occupation": "Yrke",
+    "selectOccupation": "Välj yrke",
+    "languageUpdated": "Språk uppdaterat",
+    "languagePackage": {
+      "title": "Språkpaket",
+      "active": "Aktivt",
+      "inactive": "Inte aktivt",
+      "activatedAt": "Aktiverat",
+      "description": "Få AI-genererad text på flera språk"
+    },
+    "aiDisclaimer": {
+      "title": "AI-ansvarsfriskrivning",
+      "important": "Viktig information om AI-användning",
+      "line1": "Denna tjänst använder artificiell intelligens för att assistera med transkription och textgenerering.",
+      "line2": "AI-genererat innehåll bör alltid granskas och verifieras av en kvalificerad yrkesperson före användning.",
+      "line3": "Tjänsten är ett stödverktyg och ersätter inte professionellt omdöme.",
+      "line4": "Du är ansvarig för det slutliga innehållet och beslut baserade på AI-genererade förslag."
+    }
+  }
+}

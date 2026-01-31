@@ -1,0 +1,66 @@
+{
+  "privacyPage": {
+    "badge": "Privacy",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: January 31, 2026",
+    "intro": "This privacy policy explains how Nordiscript AS processes personal data when you use our service for lecture notes, group work, and similar purposes.",
+    "sections": {
+      "whoAreWe": {
+        "title": "1. Who are we?",
+        "content": "Nordiscript AS is responsible for processing personal data in the service.",
+        "contact": "Contact person for privacy questions",
+        "contactPerson": "Henriette Solvang, CEO"
+      },
+      "whatWeCollect": {
+        "title": "2. What do we collect?",
+        "intro": "We only collect what is necessary to provide the service:",
+        "items": [
+          "Login: Email + 2-factor authentication (Google or Vipps)",
+          "Contact info: Email address",
+          "Payment: Handled securely through Stripe",
+          "Audio and text: Audio files you upload, and the transcriptions generated"
+        ]
+      },
+      "howDataUsed": {
+        "title": "3. How is your data used and stored?",
+        "items": [
+          "Login: 2-factor authentication to ensure only you have access",
+          "Transcription: Audio files are processed on EU-based servers at Deepgram",
+          "AI analysis: Performed by Microsoft Azure OpenAI (Sweden/Northern Europe)",
+          "Storage: Transcriptions are stored encrypted in Supabase (Frankfurt)"
+        ],
+        "important": "Important: No vendors are allowed to use your data to train AI models."
+      },
+      "retention": {
+        "title": "4. How long is your data stored?",
+        "items": [
+          "Audio files: Automatically deleted within 48 hours",
+          "Transcriptions: Stored as long as you have an active account",
+          "Account information: Stored as long as you are a customer"
+        ]
+      },
+      "howWeProtect": {
+        "title": "5. How do we protect your data?",
+        "items": [
+          "2-factor authentication (Google or Vipps)",
+          "Encryption of data during transfer and storage",
+          "Strict access control — no other users can see your data"
+        ]
+      },
+      "yourRights": {
+        "title": "6. Your rights",
+        "intro": "You can at any time request:",
+        "items": [
+          "Access to which data is stored",
+          "Correction of errors",
+          "Deletion of your data"
+        ],
+        "complaint": "You can file a complaint with the Data Protection Authority if you believe something has not been handled correctly."
+      },
+      "changes": {
+        "title": "7. Changes to this policy",
+        "content": "For major changes, we will notify users directly."
+      }
+    }
+  }
+}

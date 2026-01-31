@@ -1,0 +1,117 @@
+{
+  "support": {
+    "title": "Kundestøtte",
+    "newTicket": "Ny henvendelse",
+    "newTicketDescription": "Beskriv problemet eller spørsmålet ditt, så svarer vi så raskt som mulig.",
+    "subject": "Emne",
+    "subjectPlaceholder": "Kort beskrivelse av henvendelsen...",
+    "category": "Kategori",
+    "message": "Melding",
+    "messagePlaceholder": "Beskriv henvendelsen din i detalj...",
+    "replyPlaceholder": "Skriv ditt svar her...",
+    "sendTicket": "Send henvendelse",
+    "sendReply": "Send svar",
+    "pressCtrlEnter": "Trykk Ctrl+Enter for å sende",
+    "noMessages": "Ingen meldinger i denne henvendelsen",
+    "you": "Du",
+    "customerSupport": "Kundestøtte",
+    "customer": "Kunde",
+    "created": "Opprettet",
+    "resolved": "Løst",
+    "ticketCreated": "Henvendelse opprettet",
+    "ticketCreatedDesc": "Vi svarer deg så raskt som mulig",
+    "replySent": "Svar sendt",
+    "couldNotSendReply": "Kunne ikke sende svar",
+    "couldNotCreateTicket": "Kunne ikke opprette henvendelse",
+    "tryAgainLater": "Prøv igjen senere",
+    "statusUpdated": "Saksstatus oppdatert",
+    "couldNotUpdateStatus": "Kunne ikke oppdatere status",
+    "ticketClosed": "Denne henvendelsen er",
+    "closedStatus": "lukket",
+    "resolvedStatus": "løst",
+    "categories": {
+      "general": "Generelt spørsmål",
+      "technical": "Teknisk problem",
+      "billing": "Faktura/betaling",
+      "feature": "Funksjonsønske",
+      "other": "Annet"
+    },
+    "statuses": {
+      "open": "Åpen",
+      "in_progress": "Under behandling",
+      "waiting_for_customer": "Venter på svar",
+      "resolved": "Løst",
+      "closed": "Lukket"
+    },
+    "priorities": {
+      "low": "Lav",
+      "normal": "Normal",
+      "high": "Høy",
+      "urgent": "Haster"
+    },
+    "rating": {
+      "title": "Hvordan var din opplevelse?",
+      "description": "Hjelp oss å bli bedre ved å vurdere support-opplevelsen din",
+      "submitRating": "Send vurdering",
+      "thankYou": "Takk for din vurdering!",
+      "thankYouFeedback": "Takk for tilbakemeldingen!",
+      "feedbackHelps": "Din vurdering hjelper oss å bli bedre",
+      "couldNotSubmit": "Kunne ikke sende vurdering",
+      "selectRating": "Velg en vurdering først",
+      "commentPlaceholder": "Legg igjen en valgfri kommentar om din opplevelse...",
+      "characters": "tegn",
+      "labels": {
+        "1": "Svært misfornøyd",
+        "2": "Misfornøyd",
+        "3": "Nøytral",
+        "4": "Fornøyd",
+        "5": "Svært fornøyd",
+        "default": "Velg en vurdering"
+      }
+    }
+  },
+  "supportChat": {
+    "title": "Hei! Hvordan kan vi hjelpe deg?",
+    "subtitle": "Spør oss om hva som helst. Våre AI-assistenter hjelper deg gjerne med enkle spørsmål, eller vi kan opprette en sak for deg.",
+    "inputPlaceholder": "Skriv din melding...",
+    "disclaimer": "AI kan gjøre feil. Sjekk viktig informasjon.",
+    "send": "Send",
+    "minimizeChat": "Minimer chat",
+    "typingIndicator": "Skriver...",
+    "errorSendingMessage": "Kunne ikke sende melding. Prøv igjen.",
+    "welcomeMessage": "Hei! Jeg er her for å hjelpe deg. Hvordan kan jeg bistå deg i dag?",
+    "createTicket": "Opprett sak",
+    "ticketSuggestion": "Ønsker du at jeg oppretter en sak for deg slik at en av våre rådgivere kan hjelpe deg videre?",
+    "createYes": "Ja, opprett sak",
+    "createNo": "Nei, takk",
+    "ticketCreated": "Sak opprettet!",
+    "ticketCreatedDesc": "Sak #{{number}} er opprettet. Vi svarer deg så raskt som mulig.",
+    "viewTicket": "Se saken",
+    "reopen": "Gjenåpne",
+    "seeAllTickets": "Se alle saker i innstillinger",
+    "status": {
+      "open": "Åpen",
+      "inProgress": "Under behandling",
+      "waitingForCustomer": "Venter på deg",
+      "resolved": "Løst",
+      "closed": "Lukket"
+    },
+    "createdFromChatbot": "Opprettet fra chatbot",
+    "systemPrompt": "Du er NordiScript sin AI-kundeassistent. Du hjelper brukere med spørsmål om NordiScript, en transkripsjon-app for helsepersonell og andre profesjoner.\n\nVIKTIG PRODUKTINFORMASJON:\n- NordiScript er en tale-til-tekst løsning som transkriberer konsultasjoner\n- Appen genererer journalnotater og pasientoppsummeringer automatisk\n- Støtter 12 språk for pasientoppsummeringer\n- Data lagres kun i 24 timer for personvern\n- All data er kryptert\n\nRETNINGSLINJER:\n- Svar alltid på norsk\n- Vær vennlig og profesjonell\n- Gi korte, konsise svar"
+  },
+  "aiDisclaimer": {
+    "title": "AI-generert innhold",
+    "description": "Dette innholdet er generert av AI og kan inneholde feil. Verifiser alltid viktig informasjon.",
+    "summary": "Oppsummeringen er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "meeting": "Møtereferatet er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "journal": "Journalnotatet er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige notatet.",
+    "referral": "Henvisningen er generert av AI med forbehold om feil. Du er ansvarlig for å redigere og godkjenne det ferdige dokumentet."
+  },
+  "status": {
+    "open": "Åpen",
+    "inProgress": "Under behandling",
+    "waitingForCustomer": "Venter på svar",
+    "resolved": "Løst",
+    "closed": "Lukket"
+  }
+}

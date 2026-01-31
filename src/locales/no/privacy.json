@@ -1,0 +1,66 @@
+{
+  "privacyPage": {
+    "badge": "Personvern",
+    "title": "Personvernerklæring",
+    "lastUpdated": "Sist oppdatert: 31. januar 2026",
+    "intro": "Denne korte personvernerklæringen forklarer hvordan Nordiscript AS behandler personopplysninger når du bruker tjenesten vår til forelesningsnotater, gruppearbeid og lignende.",
+    "sections": {
+      "whoAreWe": {
+        "title": "1. Hvem er vi?",
+        "content": "Nordiscript AS er ansvarlig for behandlingen av personopplysninger i tjenesten.",
+        "contact": "Kontaktperson ved spørsmål om personvern",
+        "contactPerson": "Henriette Solvang, Daglig leder"
+      },
+      "whatWeCollect": {
+        "title": "2. Hva samler vi inn?",
+        "intro": "Vi samler kun inn det som er nødvendig for å levere tjenesten:",
+        "items": [
+          "Innlogging: E-post + 2-faktor autentisering (Google eller Vipps)",
+          "Kontaktinfo: E-postadresse",
+          "Betaling: Håndteres sikkert gjennom Stripe",
+          "Lyd og tekst: Lydfiler du laster opp, og transkripsjonene som genereres"
+        ]
+      },
+      "howDataUsed": {
+        "title": "3. Hvordan brukes og lagres dataene dine?",
+        "items": [
+          "Innlogging: 2-faktor autentisering for å sikre at kun du får tilgang",
+          "Transkripsjon: Lydfiler behandles på EU-baserte servere hos Deepgram",
+          "AI-analyse: Utføres av Microsoft Azure OpenAI (Sverige/Nord-Europa)",
+          "Lagring: Transkripsjoner lagres kryptert i Supabase (Frankfurt)"
+        ],
+        "important": "Viktig: Ingen leverandører har lov til å bruke dataene dine for å trene AI-modeller."
+      },
+      "retention": {
+        "title": "4. Hvor lenge lagres dataene dine?",
+        "items": [
+          "Lydfiler: Slettet automatisk innen 48 timer",
+          "Transkripsjoner: Lagres så lenge du har aktiv konto",
+          "Kontoopplysninger: Lagres så lenge du er kunde"
+        ]
+      },
+      "howWeProtect": {
+        "title": "5. Hvordan beskytter vi dataene dine?",
+        "items": [
+          "2-faktor autentisering (Google eller Vipps)",
+          "Kryptering av data under overføring og lagring",
+          "Streng tilgangskontroll — ingen andre brukere kan se dine data"
+        ]
+      },
+      "yourRights": {
+        "title": "6. Dine rettigheter",
+        "intro": "Du kan når som helst be om:",
+        "items": [
+          "Innsyn i hvilke data som er lagret",
+          "Retting av feil",
+          "Sletting av dine data"
+        ],
+        "complaint": "Du kan klage til Datatilsynet hvis du mener noe ikke er håndtert riktig."
+      },
+      "changes": {
+        "title": "7. Endringer i denne erklæringen",
+        "content": "Ved større endringer varsler vi brukerne direkte."
+      }
+    }
+  }
+}

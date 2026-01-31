@@ -1,0 +1,624 @@
+{
+  "hero": {
+    "badge": "AI-powered transcription for professionals",
+    "title": "From conversation to",
+    "titleHighlight": "professional insight",
+    "description": "NordiScript automatically transcribes meetings and conversations, giving you structured summaries tailored to your profession.",
+    "noCreditCard": "No credit card required",
+    "gdprCompliant": "GDPR compliant",
+    "norwegianSupport": "Norwegian language support"
+  },
+  "howItWorks": {
+    "badge": "How it works",
+    "title": "From conversation to action",
+    "subtitle": "Four simple steps that transform your meetings",
+    "steps": {
+      "record": {
+        "title": "Record",
+        "description": "Start recording your meeting or conversation directly in the browser. Works on all devices."
+      },
+      "transcribe": {
+        "title": "Transcribe",
+        "description": "The AI automatically transcribes the conversation with high accuracy in Norwegian and other languages."
+      },
+      "summarize": {
+        "title": "Summarize",
+        "description": "Get a structured summary with key points, decisions, and action items."
+      },
+      "share": {
+        "title": "Share & export",
+        "description": "Share the summary with your team or export to your favorite systems."
+      }
+    }
+  },
+  "securitySection": {
+    "badge": "Security",
+    "title": "Your data is safe with us",
+    "description": "We take security and privacy seriously. NordiScript is built with the highest standards for data protection.",
+    "features": {
+      "gdpr": {
+        "title": "GDPR Compliant",
+        "description": "Full compliance with European privacy regulations."
+      },
+      "encryption": {
+        "title": "End-to-end Encryption",
+        "description": "All data is encrypted during transfer and storage."
+      },
+      "norwegianServers": {
+        "title": "Norwegian Servers",
+        "description": "Data is securely stored on servers in Norway and the EU."
+      },
+      "autoDelete": {
+        "title": "Automatic Deletion",
+        "description": "Configurable automatic deletion of sensitive data."
+      }
+    }
+  },
+  "navbar": {
+    "home": "Home",
+    "useCases": "Use Cases",
+    "security": "Security",
+    "subscriptions": "Pricing",
+    "aboutUs": "About Us",
+    "faq": "FAQ",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "about": "About Us"
+  },
+  "languageSplash": {
+    "title": "Choose language",
+    "subtitle": "Choose your language",
+    "description": "You can change this later in the menu",
+    "descriptionEn": "You can change this later in the menu",
+    "continueButton": "Continue"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "Sorry, we couldn't find the page you're looking for.",
+    "backHome": "Back to home"
+  },
+  "transcriptionDemo": {
+    "person1": "Person 1",
+    "person2": "Person 2",
+    "conversation": {
+      "line1": "Hi! Thanks for taking the time for this meeting today.",
+      "line2": "My pleasure! I'm excited to hear more about the project.",
+      "line3": "We're planning to launch the new platform by Q2. That requires us to finalize the design by March.",
+      "line4": "That sounds realistic. What about the budget?",
+      "line5": "We've set aside 500,000 for the development phase."
+    },
+    "summaryPoints": [
+      "Meeting about new platform launch",
+      "Planned launch: Q2",
+      "Design must be completed by March",
+      "Budget: 500,000 NOK for development",
+      "Next step: Clarify design milestones"
+    ],
+    "liveTranscription": "Live Transcription",
+    "autoRecording": "Automatic speech recording",
+    "active": "Active",
+    "summary": "Summary",
+    "aiOverview": "AI-generated overview",
+    "generated": "Generated",
+    "mainPoints": "Key Points",
+    "actionItems": "Action Items",
+    "actionItem1": "Schedule follow-up meeting for design review"
+  },
+  "personaSelector": {
+    "title": "AI-powered documentation for all industries",
+    "subtitle": "NordiScript transforms speech into structured documentation. Save time, increase quality, and focus on what really matters.",
+    "step1": "Record",
+    "step1Desc": "Start recording with one click - works on all devices",
+    "step2": "Transcribing",
+    "step2Desc": "Speech is converted to text in real-time with high accuracy",
+    "step3": "AI summary",
+    "step3Desc": "AI structures and summarizes the content automatically",
+    "step4": "Finished note",
+    "step4Desc": "Copy or export your finished, professional note",
+    "badge1": "GDPR compliant",
+    "badge2": "30+ languages",
+    "badge3": "Save 2+ hours daily",
+    "chooseIndustry": "Choose your industry",
+    "explore": "Explore",
+    "seeInAction": "See NordiScript in action",
+    "screenshotDescription": "Each profession gets customized templates and AI summaries. We are continuously developing specialized versions for different occupations.",
+    "occupationsInDevelopment": "Specializations in development:",
+    "faqSubtitle": "Find answers to the most common questions about NordiScript",
+    "copy": "Copy",
+    "personas": {
+      "helse": {
+        "displayName": "Healthcare",
+        "description": "For healthcare professionals and clinics"
+      },
+      "student": {
+        "displayName": "Student",
+        "description": "For students and academics"
+      },
+      "field": {
+        "displayName": "Field & Construction",
+        "description": "For field workers and construction industry"
+      },
+      "business": {
+        "displayName": "Business",
+        "description": "For businesses and meetings"
+      }
+    },
+    "summaries": {
+      "helse": {
+        "title": "Journal Note",
+        "subjective": "Subjective",
+        "objective": "Objective",
+        "assessment": "Assessment",
+        "plan": "Plan"
+      },
+      "student": {
+        "title": "Lecture Note",
+        "mainTopic": "Main Topic",
+        "keyPoints": "Key Points",
+        "example": "Example",
+        "followUp": "Follow-up"
+      },
+      "field": {
+        "title": "Inspection Report",
+        "object": "Object",
+        "observations": "Observations",
+        "risk": "Risk",
+        "actions": "Actions"
+      },
+      "business": {
+        "title": "Meeting Minutes",
+        "info": "Info",
+        "discussed": "Discussed",
+        "feedback": "Feedback",
+        "nextSteps": "Next Steps"
+      }
+    },
+    "occupations": {
+      "helse": ["Doctors", "Psychologists", "Chiropractors", "Physiotherapists", "Veterinarians", "Dentists"],
+      "student": ["Medicine", "Law", "Economics", "Psychology", "Engineering", "Social Sciences"],
+      "field": ["Site Managers", "Inspectors", "Technicians", "Plumbers", "Electricians", "HSE Officers"],
+      "business": ["Real Estate Agents", "Consultants", "Advisors", "Sales", "Project Managers", "Lawyers"]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "q1": "How does NordiScript work?",
+      "a1": "NordiScript uses advanced AI to transcribe speech in real-time and automatically format the content into structured documents tailored to your industry. You press the record button, speak naturally, and get a fully formatted note.",
+      "q2": "Is my data secure?",
+      "a2": "Absolutely. We are GDPR-compliant and use end-to-end encryption. All data is stored on secure servers in the EU, and we never share information with third parties. For healthcare professionals, we meet all requirements for patient record handling.",
+      "q3": "What languages are supported?",
+      "a3": "NordiScript supports over 30 languages, including Norwegian (Bokmål and Nynorsk), Swedish, Danish, English, German, French, Spanish, and many more. The AI is specially optimized for Scandinavian languages and dialects.",
+      "q4": "Can I edit the notes afterwards?",
+      "a4": "Yes, all notes can be freely edited after transcription. You can adjust text, add sections, and customize the formatting. Changes are saved automatically.",
+      "q5": "What does NordiScript cost?",
+      "a5": "We offer several subscription plans tailored to different needs. You can start with a free trial to test the service. See our pricing page for details on the various plans.",
+      "q6": "Does it work offline?",
+      "a6": "NordiScript requires an internet connection for transcription since AI processing happens in the cloud. This ensures the best possible quality and continuous improvement of the service.",
+      "q7": "How do I get started?",
+      "a7": "It's easy! Create an account, choose your industry, and you're ready to make your first recording. We also have a short onboarding that shows you the most important features.",
+      "q8": "Can I integrate with other systems?",
+      "a8": "Yes, NordiScript supports export to common formats like PDF and Word. For healthcare organizations, we are working on integrations with journal systems. Contact us for enterprise solutions."
+    }
+  },
+  "personas": {
+    "title": "Choose industry",
+    "health": "Healthcare",
+    "healthDesc": "For healthcare professionals and clinics",
+    "student": "Student",
+    "studentDesc": "For students and academics",
+    "field": "Field & Construction",
+    "fieldDesc": "For field workers and construction industry",
+    "business": "Business",
+    "businessDesc": "For businesses and meetings"
+  },
+  "personaOccupations": {
+    "helse": ["Doctors", "Psychologists", "Chiropractors", "Physiotherapists", "Veterinarians", "Dentists"],
+    "student": ["Medicine", "Law", "Economics", "Psychology", "Engineering", "Social Science"],
+    "field": ["Site Managers", "Inspectors", "Technicians", "Plumbers", "Electricians", "HSE Managers"],
+    "business": ["Real Estate Agents", "Consultants", "Advisors", "Sales Reps", "Project Managers", "Lawyers"]
+  },
+  "personaSummaries": {
+    "helse": {
+      "title": "Journal Note",
+      "subjective": "Subjective",
+      "subjectiveContent": "45-year-old male, lower back pain for 3 weeks. Radiates to left knee. VAS 6/10.",
+      "objective": "Objective",
+      "objectiveContent": "Normal gait function. Tenderness L4-L5 left. SLR positive 45°.",
+      "assessment": "Assessment",
+      "assessmentContent": "Lumbar radiculopathy left, probable L5 involvement. MRI recommended.",
+      "plan": "Plan",
+      "planContent": "MRI lumbar, Paracetamol 1g x 4, physiotherapy, follow-up 4 weeks."
+    },
+    "student": {
+      "title": "Lecture Notes",
+      "mainTopic": "Main Topic",
+      "mainTopicContent": "Macroeconomics: Inflation, interest rates and the Phillips curve.",
+      "keyPoints": "Key Points",
+      "keyPointsContent": "• Phillips curve: inverse inflation/unemployment\n• Policy rate as main tool\n• Inflation target: 2%",
+      "example": "Example",
+      "exampleContent": "2008 Financial Crisis: Expansionary monetary policy, Fed vs ECB.",
+      "followUp": "Follow-up",
+      "followUpContent": "Read ch. 12-14. Assignment Friday. Group Tuesday at 2 PM."
+    },
+    "field": {
+      "title": "Inspection Report",
+      "object": "Object",
+      "objectContent": "Industrial Road 45, Oslo. Commercial building 3 floors. Built 1985.",
+      "observations": "Observations",
+      "observationsContent": "• Roof: Moisture damage NE corner\n• Facade: Needs painting\n• Electrical panel: Outdated",
+      "risk": "Risk",
+      "riskContent": "MEDIUM: Roof must be repaired within 3 months. Electrical system not up to code.",
+      "actions": "Actions",
+      "actionsContent": "Roof 45,000 kr, electrical panel 85,000 kr, facade 120,000 kr."
+    },
+    "business": {
+      "title": "Meeting Minutes",
+      "info": "Info",
+      "infoContent": "Park Road 12A, 3-room 85m². Buyers: Nordmann. 01/13/2026.",
+      "discussed": "Discussed",
+      "discussedContent": "• Price: 5.2 mill, budget 5.0-5.3 mill\n• Takeover March 1st\n• Joint debt 180,000 kr",
+      "feedback": "Feedback",
+      "feedbackContent": "Positives: Location, light, bathroom. Concern: Older kitchen.",
+      "nextSteps": "Next Steps",
+      "nextStepsContent": "Send report tonight, follow up Wednesday, prepare bid."
+    }
+  },
+  "callout": {
+    "title": "Ready to save time?",
+    "description": "Start your free trial and discover how NordiScript can transform your workday.",
+    "button": "Get started for free"
+  },
+  "useCasesPage": {
+    "badge": "Use Cases",
+    "title": "See NordiScript",
+    "titleHighlight": "in action",
+    "description": "From the doctor's office to the construction site – experience how conversations become professional documents tailored to your industry.",
+    "liveTranscription": "Live transcription",
+    "recording": "Recording",
+    "aiGenerated": "AI-generated document",
+    "clinical": "Clinical",
+    "patientFriendly": "Patient-friendly",
+    "safeCopy": "Safe Copy",
+    "copied": "Copied!",
+    "resume": "Resume",
+    "print": "Print",
+    "sendAsPdf": "Send as PDF",
+    "ctaTitle": "Ready to transform your workday?",
+    "ctaDescription": "Join thousands of professionals already using NordiScript to save time and increase the quality of their documentation.",
+    "seePricing": "See pricing"
+  },
+  "studentLanding": {
+    "hero": {
+      "badge": "AI-powered documentation for students",
+      "title": "Stop taking notes –",
+      "titleHighlight": "get the lecture scripted.",
+      "description": "Nordiscript takes the writing job while you focus on learning. Whether it's lectures, study groups, or group work."
+    },
+    "collaboration": {
+      "badge": "Why NordiScript?",
+      "title": "Focus on learning, not on writing",
+      "description": "Let the AI handle the notes while you use your brainpower to actually understand the material.",
+      "card1": {
+        "title": "Stay engaged in lectures",
+        "description": "Stop stressing about writing everything down. Be present and engage with the material."
+      },
+      "card2": {
+        "title": "Share notes automatically",
+        "description": "Collaborate easily with classmates by sharing AI-generated notes from the same lecture."
+      },
+      "card3": {
+        "title": "Never miss important points",
+        "description": "The AI captures everything that's said, including what you didn't have time to write down."
+      }
+    },
+    "howItWorks": {
+      "badge": "How it works",
+      "title": "Three simple steps",
+      "steps": {
+        "record": { "title": "Record", "description": "Start recording the lecture or discussion." },
+        "summarize": { "title": "AI summarizes", "description": "AI structures the content into clear notes." },
+        "share": { "title": "Share and study", "description": "Share the notes with classmates and use them for revision." }
+      }
+    },
+    "valueProp": {
+      "focus": { "title": "Full focus", "description": "Stop taking notes – listen and understand." },
+      "structured": { "title": "Structured notes", "description": "The AI organizes the content automatically." },
+      "grades": { "title": "Better grades", "description": "Focus on understanding, not on writing fastest." },
+      "structuredNotes": {
+        "title": "Structured notes",
+        "description": "Get automatically organized notes with key terms, definitions, and summaries."
+      }
+    },
+    "callout": {
+      "text": "Because the best grades come from understanding, not from writing the fastest.",
+      "description": "Let Nordiscript take care of the notes, so you can focus on what really matters – understanding the material and contributing to the discussion."
+    },
+    "useCases": {
+      "badge": "Use cases",
+      "title": "Perfect for all study situations",
+      "lectures": { "title": "Lectures", "description": "Record the lecture and get structured notes with key terms automatically." },
+      "groupWork": { "title": "Group work", "description": "Script discussions into action items and first drafts." },
+      "studyGroups": { "title": "Study groups", "description": "Discuss freely – we capture everything and organize it for you." },
+      "examPrep": { "title": "Exam preparation", "description": "Go through the curriculum orally and get summaries you can revise from." }
+    }
+  },
+  "healthcareLanding": {
+    "hero": {
+      "badge": "AI-powered documentation for healthcare",
+      "title": "We script the journal and patient plan, so you can see",
+      "titleHighlight": "the person in front of you",
+      "description": "Nordiscript documents the conversation while you listen. We transform patient meetings into structured journal notes and understandable patient summaries in seconds."
+    },
+    "howItWorks": {
+      "badge": "How it works",
+      "title": "From conversation to documentation in seconds",
+      "description": "Nordiscript automatically separates medical terminology and patient-friendly information.",
+      "steps": {
+        "present": { "title": "Be present", "description": "Focus on the patient. We capture the details." },
+        "structure": { "title": "Dual structuring", "description": "The AI creates both journal and patient summary automatically." },
+        "ready": { "title": "Ready to use", "description": "The journal imports to EHR. The summary is shared with the patient." }
+      }
+    },
+    "security": {
+      "badge": "Security & Compliance",
+      "title": "Security in every word.",
+      "titleHighlight": "Trust in every note.",
+      "description": "In healthcare, privacy is not optional. Nordiscript is built from the ground up to meet the strictest requirements.",
+      "dataFlow": {
+        "title": "Data Flow – From Speech to Journal",
+        "description": "No permanent storage on our servers. Audio files and notes are processed in real-time and automatically deleted.",
+        "steps": {
+          "microphone": "Microphone",
+          "audioIn": "Audio in",
+          "encryption": "Encryption",
+          "aes256": "AES-256",
+          "azureIreland": "Azure Ireland",
+          "secureProcessing": "Secure processing",
+          "yourJournal": "Your journal",
+          "fullControl": "Full control",
+          "autoDelete": "Auto-delete",
+          "afterProcessing": "After processing"
+        }
+      },
+      "certifications": {
+        "title": "Certifications & Compliance",
+        "gdprCompliant": "GDPR Compliant",
+        "normenApproved": "Normen Approved",
+        "azureSecure": "Azure Secure Cloud",
+        "e2eEncryption": "End-to-End Encryption"
+      },
+      "learnMore": "Learn more about security"
+    },
+    "faq": {
+      "badge": "FAQ",
+      "title": "Questions from",
+      "titleHighlight": "healthcare professionals",
+      "description": "We've gathered answers to the most common questions about security, compliance, and using Nordiscript in clinical practice.",
+      "items": {
+        "ceMarking": {
+          "question": "Is Nordiscript CE-marked?",
+          "answer": "Yes, Nordiscript is CE-marked as a Class I medical device according to the MDR (Medical Device Regulation). This means we meet the EU's requirements for safety and performance for medical software."
+        },
+        "gdprHandling": {
+          "question": "How do you handle patient data (GDPR)?",
+          "answer": "All patient data is encrypted end-to-end and stored on servers within the EU (Azure Norway/Ireland). We are fully GDPR compliant and have signed data processing agreements with all sub-processors. Audio and transcriptions are automatically deleted after 24 hours."
+        },
+        "epjIntegration": {
+          "question": "Can I integrate Nordiscript with my EHR system?",
+          "answer": "Today you copy the finished journal note to your EHR system. We are actively working on integrations with common EHR systems (DIPS, Webmed, CGM, etc.). Contact us to be a pilot customer for your EHR system."
+        },
+        "normenCompliance": {
+          "question": "Do you meet the requirements in Normen?",
+          "answer": "Nordiscript is designed to meet the requirements in Normen (the Norwegian health norm). We have implemented security measures for access control, logging, encryption, and data minimization in accordance with Normen's guidelines."
+        },
+        "contentResponsibility": {
+          "question": "Who is responsible for the content in the journal note?",
+          "answer": "The healthcare professional always has full control and responsibility. The AI generates a draft that must be reviewed and approved before it is used. You can edit, add, or remove content as needed."
+        },
+        "patientSummary": {
+          "question": "How does the patient summary work?",
+          "answer": "Nordiscript automatically generates a simplified summary in easy-to-understand language based on the same conversation. It contains the main points, agreed plan, and next steps. Available in 12 languages to meet patients with different language backgrounds."
+        },
+        "transcriptionAccuracy": {
+          "question": "How accurate is the transcription?",
+          "answer": "Our AI is trained on Nordic languages and medical terminology and achieves over 95% accuracy. The transcription improves over time as the model learns from your specialty. You can easily correct any errors before finalizing."
+        },
+        "audioRecording": {
+          "question": "Is the audio recording stored?",
+          "answer": "Audio recordings are temporarily stored for transcription and then automatically deleted after 24 hours. Only the finished text (transcription, journal note, patient summary) is stored until you choose to delete it."
+        }
+      }
+    },
+    "useCases": {
+      "badge": "Who is it for?",
+      "title": "Built for healthcare professionals – and their patients",
+      "description": "NordiScript is tailored for professionals who need efficient clinical documentation and personalized patient summaries that strengthen the dialogue.",
+      "items": {
+        "generalPractitioners": { "title": "General Practitioners", "description": "Document consultations quickly and accurately with structured SOAP notes." },
+        "psychologists": { "title": "Psychologists", "description": "Document therapy sessions without losing focus on the patient." },
+        "chiropractors": { "title": "Chiropractors", "description": "From examination to treatment note in seconds." },
+        "physiotherapists": { "title": "Physiotherapists", "description": "Record observations and treatment plans efficiently." },
+        "pediatricians": { "title": "Pediatricians", "description": "Document consultations with parents and children precisely." },
+        "veterinarians": { "title": "Veterinarians", "description": "Journal animal consultations with detailed information." },
+        "dentists": { "title": "Dentists", "description": "Efficient documentation of examinations and treatments." },
+        "specialists": { "title": "Specialists", "description": "Customized notes for all types of specialist practices." }
+      }
+    }
+  },
+  "fieldLanding": {
+    "hero": {
+      "title": "Finish the job as you go –",
+      "titleHighlight": "get it scripted.",
+      "description": "NordiScript takes the writing job – you take the professional job. A simple AI for those who thrive best out in the field, not in front of the PC. Just tell us what you're doing as you go, and we'll script the report for you."
+    },
+    "howItWorks": {
+      "badge": "How it works",
+      "title": "Three simple steps",
+      "steps": {
+        "script": { "title": "Just script it", "description": "Let us take the keyboard. We understand your technical terms." },
+        "check": { "title": "Check it over", "description": "Job done and scripted. Check on your phone and approve." },
+        "enjoy": { "title": "Enjoy your free time", "description": "Finished scripted report is just a tap away." }
+      }
+    },
+    "valueProp": {
+      "title": "Why type when you can",
+      "titleHighlight": "script?"
+    },
+    "useCases": {
+      "badge": "Who can use this",
+      "title": "Made for field workers",
+      "description": "Regardless of industry – if you work out in the field, NordiScript is for you",
+      "items": {
+        "plumbers": "Plumbers", "plumbersDesc": "Document repairs and installations quickly and efficiently",
+        "construction": "Construction Workers", "constructionDesc": "Create building reports directly from the construction site",
+        "electricians": "Electricians", "electriciansDesc": "Document electrical work and inspections on the go",
+        "inspectors": "Inspectors", "inspectorsDesc": "Generate inspection reports while you walk through the site",
+        "hse": "HSE Officers", "hseDesc": "Record safety observations and deviations immediately",
+        "technicians": "Technicians", "techniciansDesc": "Service reports ready before you leave the customer"
+      }
+    },
+    "callout": {
+      "text": "Because the best documentation happens when",
+      "highlight": "no one is sitting and typing.",
+      "description": "Let Nordiscript handle the documentation, so you can focus on what really matters – getting the job done."
+    }
+  },
+  "businessLanding": {
+    "hero": {
+      "badge": "AI-powered documentation for business",
+      "title": "From meeting to",
+      "titleHighlight": "action.",
+      "description": "Nordiscript documents meetings in real-time and creates professional meeting minutes with action items. Focus on the conversation – we take the notes."
+    },
+    "howItWorks": {
+      "badge": "How it works",
+      "title": "Three simple steps",
+      "steps": {
+        "start": { "title": "Start meeting", "description": "Open NordiScript and press record. Works on all devices." },
+        "focus": { "title": "Focus on the meeting", "description": "Have the meeting as usual. AI documents everything in real-time." },
+        "share": { "title": "Share meeting minutes", "description": "Get a structured summary with decisions and action items ready to share." }
+      }
+    },
+    "valueProp": {
+      "title": "Meetings that lead to",
+      "titleHighlight": "action",
+      "description": "No more vague notes or forgotten decisions. NordiScript ensures that every meeting results in clear action items.",
+      "items": {
+        "actionItems": { "title": "Action items", "description": "Automatic identification of who should do what and when." },
+        "decisions": { "title": "Decisions", "description": "All decisions are captured and documented for reference." },
+        "structured": { "title": "Structured summary", "description": "Professional meeting minutes in a consistent format." },
+        "shareable": { "title": "Easy to share", "description": "Send to participants right after the meeting." }
+      }
+    },
+    "useCases": {
+      "badge": "Use cases",
+      "title": "Perfect for all meeting types",
+      "clientMeetings": { "title": "Client meetings", "description": "Document agreements and next steps automatically." },
+      "internalMeetings": { "title": "Internal meetings", "description": "Keep the team aligned with clear meeting minutes." },
+      "interviews": { "title": "Interviews", "description": "Focus on the candidate while we take notes." },
+      "boardMeetings": { "title": "Board meetings", "description": "Professional documentation for governance." }
+    },
+    "callout": {
+      "title": "Ready to make your meetings more productive?",
+      "description": "Start your free trial and experience how NordiScript transforms your meetings.",
+      "button": "Get started for free"
+    }
+  },
+  "getStarted": {
+    "studentOffer": "Student offer",
+    "studentTitle": "24-hour access for students",
+    "studentDescription": "Perfect for exam preparation, study groups, or writing assignments.",
+    "student24h": "Student 24h",
+    "unlimitedUse": "Unlimited use for 24 hours",
+    "unlimitedTranscription": "Unlimited transcription",
+    "aiSummary": "AI summary of lectures",
+    "exportNotes": "Export study notes",
+    "oneTimePurchase": "No subscription – one-time purchase",
+    "oneTimePayment": "one-time payment",
+    "buy24hAccess": "Buy 24-hour access",
+    "professionalPlans": "Professional plans",
+    "choosePlan": "Choose the plan that best fits your workflow.",
+    "seePricesAndPlans": "See prices and plans",
+    "allPricesExVat": "All prices exclude VAT. See",
+    "fullPriceList": "full price list",
+    "forDetails": "for details.",
+    "studentAccess": "Student access",
+    "paymentComingSoon": "Payment solution coming soon!",
+    "studentPrice": "NOK 49",
+    "currencyPrefix": "NOK ",
+    "plans": {
+      "free": {
+        "name": "Free trial",
+        "period": "7 days",
+        "description": "Try all features for free",
+        "features": ["Transcription of conversations", "Notes and summaries", "Full access for 7 days"],
+        "cta": "Start free"
+      },
+      "pro": {
+        "name": "Pro",
+        "period": "/month",
+        "description": "For students and professionals",
+        "features": ["Unlimited transcription", "All note types", "Flashcards and quizzes", "Priority support"],
+        "cta": "Choose Pro"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "period": "",
+        "description": "For businesses and organizations",
+        "features": ["Everything in Pro", "Admin module", "Custom templates", "Dedicated support"],
+        "cta": "Contact us"
+      }
+    }
+  },
+  "contactPage": {
+    "badge": "Contact",
+    "title": "Get in touch",
+    "subtitle": "Have questions or want a demo? We'd love to hear from you!",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phoneLabel": "Phone number",
+      "phonePlaceholder": "+47 000 00 000",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "success": "Thank you for your message! We'll get back to you soon.",
+      "successTitle": "Message sent",
+      "sendAnother": "Send another message",
+      "errorName": "Please enter a valid name (at least 2 characters)",
+      "errorEmail": "Please enter a valid email address",
+      "errorMessage": "Message must be at least 10 characters",
+      "errorSubmit": "Could not send message. Please try again later."
+    },
+    "info": {
+      "emailTitle": "Email",
+      "emailAddress": "admin@nordiscript.no",
+      "phoneTitle": "Phone",
+      "phoneNumber": "+47 000 00 000",
+      "addressTitle": "Address",
+      "addressText": "Oslo, Norway"
+    }
+  },
+  "cookiesPage": {
+    "badge": "Cookies",
+    "title": "We don't use cookies",
+    "subtitle": "We respect your privacy and have chosen a solution completely free of tracking mechanisms.",
+    "noCookiesTitle": "No tracking, no worries",
+    "noCookiesDescription": "NordiScript is built with privacy in mind. We don't use cookies, tracking pixels, or any other mechanisms that follow you online. You can use our service without being tracked.",
+    "benefits": {
+      "privacy": {
+        "title": "Complete privacy",
+        "description": "No third-party trackers get access to your data or activity with us."
+      },
+      "respect": {
+        "title": "Respect for users",
+        "description": "We believe in delivering value without compromising your privacy."
+      }
+    },
+    "technicalNote": "We only store necessary information locally in your browser to ensure the application works optimally, such as language preferences and login status."
+  }
+}

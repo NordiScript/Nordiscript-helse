@@ -1,0 +1,315 @@
+{
+  "termsPage": {
+    "badge": "Terms of Service",
+    "title": "Terms of Service for Nordiscript",
+    "lastUpdated": "Effective from: January 30, 2026",
+    "intro": "Nordiscript AS (org.no. 937000162), Oberst Rodes vei 117 B, 1165 Oslo, email: kundeservice@nordiscript.no (\"Nordiscript\", \"we\") provides a digital transcription service to consumers (\"you\"/\"the customer\").",
+    "acceptance": "By creating an account, ordering or using the service, you accept these terms.",
+    "sections": {
+      "scope": {
+        "title": "1. What the service is (scope and requirements)",
+        "subsections": {
+          "service": {
+            "title": "1.1 The Service",
+            "content": "Automatic transcription of audio/video to text, with the option for add-on packages (extra features)."
+          },
+          "purpose": {
+            "title": "1.2 Purpose and target audience",
+            "content": "The service is for private use (for example, students and private individuals)."
+          },
+          "requirements": {
+            "title": "1.3 System requirements",
+            "content": "Sufficient internet, modern browser and compatible file types."
+          },
+          "quality": {
+            "title": "1.4 Quality",
+            "content": "We use AI-based transcription. Results may contain errors, and you should verify important transcriptions."
+          }
+        }
+      },
+      "account": {
+        "title": "2. Account, age and security",
+        "subsections": {
+          "age": {
+            "title": "2.1 Age requirement",
+            "content": "You must be 18 years old, or have verified consent from a guardian."
+          },
+          "personal": {
+            "title": "2.2 Personal use",
+            "content": "The account is personal. Sharing login credentials is not permitted."
+          },
+          "security": {
+            "title": "2.3 Security",
+            "content": "You are obligated to secure account information. Contact us immediately if you suspect misuse."
+          }
+        }
+      },
+      "subscriptions": {
+        "title": "3. Subscription types, included hours and add-ons",
+        "table": {
+          "headers": ["Subscription", "Duration", "Included hours", "Renewal", "Add-ons"],
+          "rows": [
+            ["Weekly package", "7 days", "10 hours total", "One-time (non-renewable)", "Available"],
+            ["Monthly subscription", "30 days", "32 hours per month", "Optional auto-renewal", "Available"],
+            ["Semester", "6 months", "32 hours per month (192 total)", "Optional auto-renewal", "Available"]
+          ]
+        },
+        "subsections": {
+          "included": {
+            "title": "3.2 Included usage",
+            "content": "Unused hours are normally not transferred."
+          },
+          "extra": {
+            "title": "3.3 Extra hours",
+            "content": "Can be purchased according to the current price list."
+          },
+          "addons": {
+            "title": "3.4 Add-on packages",
+            "items": [
+              "Purchased in the first half of the month → full monthly price",
+              "Purchased in the last half → half monthly price",
+              "Add-on packages follow the subscription renewal and can be deactivated before a new period."
+            ]
+          },
+          "fairUse": {
+            "title": "3.5 Fair use",
+            "content": "In case of obvious misuse (e.g., automated mass uploading), we may limit or stop usage after written notice."
+          }
+        }
+      },
+      "payment": {
+        "title": "4. Ordering, payment and prices",
+        "subsections": {
+          "order": {
+            "title": "4.1 Ordering",
+            "content": "Takes place at nordiscript.no."
+          },
+          "payment": {
+            "title": "4.2 Payment",
+            "content": "Prepayment by card (Visa/Mastercard) or Vipps. For recurring subscriptions, payment is charged at the start of the period."
+          },
+          "missing": {
+            "title": "4.3 Missing payment",
+            "content": "Access is stopped. Actual usage may be invoiced. Access is restored when valid payment is registered."
+          },
+          "prices": {
+            "title": "4.4 Prices",
+            "content": "Stated in NOK including VAT. Prices are always displayed on the website."
+          },
+          "changes": {
+            "title": "4.5 Price changes",
+            "content": "Notified at least 30 days before changes that are disadvantageous to you. You can cancel before it takes effect."
+          }
+        }
+      },
+      "usage": {
+        "title": "5. Use of the service and legality",
+        "subsections": {
+          "lawful": {
+            "title": "5.1 Lawful use",
+            "content": "You are responsible for ensuring you are allowed to transcribe content (e.g., consent)."
+          },
+          "technical": {
+            "title": "5.2 Technical restrictions",
+            "content": "It is not allowed to bypass security, overload the system or disrupt operations."
+          },
+          "breach": {
+            "title": "5.3 Breach",
+            "content": "Material breach may lead to suspension or termination."
+          }
+        }
+      },
+      "duration": {
+        "title": "6. Duration, automatic renewal and cancellation",
+        "subsections": {
+          "oneTime": {
+            "title": "6.1 One-time subscription",
+            "content": "Weekly package ends automatically. Semester without renewal ends after 6 months."
+          },
+          "recurring": {
+            "title": "6.2 Recurring subscription",
+            "content": "Monthly and semester subscriptions can be set up with automatic renewal."
+          },
+          "customerCancel": {
+            "title": "6.3 Cancellation by customer",
+            "content": "You can cancel at any time. To avoid renewal: cancel at least 24 hours before a new period. You will receive confirmation by email."
+          },
+          "refund": {
+            "title": "6.4 Refund",
+            "content": "No refund for a started period unless required by law."
+          },
+          "addons": {
+            "title": "6.5 Add-on packages",
+            "content": "Follow the subscription renewal and can be deactivated before a new period."
+          },
+          "nordiscriptCancel": {
+            "title": "6.6 Cancellation by Nordiscript",
+            "items": [
+              "In case of material breach: immediate termination after notice",
+              "For legitimate reasons: 30 days notice. Unused prepaid time is refunded."
+            ]
+          }
+        }
+      },
+      "withdrawal": {
+        "title": "7. Right of withdrawal (distance selling)",
+        "subsections": {
+          "deadline": {
+            "title": "7.1 Deadline",
+            "content": "14 days right of withdrawal. No reason required."
+          },
+          "digital": {
+            "title": "7.2 Digital service started before deadline",
+            "content": "If you consent to start before the withdrawal period expires, and acknowledge that the right of withdrawal lapses, Section 22 of the Right of Withdrawal Act applies."
+          },
+          "notStarted": {
+            "title": "7.3 If you have not started use",
+            "content": "You can withdraw within the deadline. Refund occurs within 14 days."
+          },
+          "form": {
+            "title": "7.4 Withdrawal form",
+            "content": "Sent in the order confirmation."
+          }
+        }
+      },
+      "defects": {
+        "title": "8. Defects, updates and rights under the Digital Services Act",
+        "subsections": {
+          "assessment": {
+            "title": "8.1 Defect assessment",
+            "content": "The service must comply with the agreement and legal requirements."
+          },
+          "remedy": {
+            "title": "8.2 Right to remedy",
+            "content": "Errors are corrected at no cost and within reasonable time."
+          },
+          "reduction": {
+            "title": "8.3 Price reduction/termination",
+            "content": "If correction is not possible, you can claim a price reduction or termination."
+          },
+          "updates": {
+            "title": "8.4 Updates",
+            "content": "You must install/activate necessary updates."
+          },
+          "contact": {
+            "title": "8.5 Contact",
+            "content": "Report errors via customer service. We confirm receipt."
+          }
+        }
+      },
+      "liability": {
+        "title": "9. Liability and force majeure",
+        "subsections": {
+          "availability": {
+            "title": "9.1 Availability",
+            "content": "High uptime is aimed for. In case of significant downtime, refund may be given."
+          },
+          "indirect": {
+            "title": "9.2 Indirect loss",
+            "content": "We are not responsible for indirect loss to the extent permitted by law."
+          },
+          "limitation": {
+            "title": "9.3 Limitation of liability",
+            "content": "Maximum liability is limited to the amount paid for the period. Does not apply in cases of gross negligence, intent or personal injury."
+          },
+          "forceMajeure": {
+            "title": "9.4 Force majeure",
+            "content": "We are not responsible for events beyond our control."
+          }
+        }
+      },
+      "privacy": {
+        "title": "10. Privacy",
+        "subsections": {
+          "controller": {
+            "title": "10.1 Data controller",
+            "content": "Nordiscript AS. See the privacy policy on the website."
+          },
+          "minimization": {
+            "title": "10.2 Data minimization and storage",
+            "items": [
+              "Audio files are deleted within 48 hours",
+              "Transcriptions are stored encrypted",
+              "User content is deleted after 12 months unless you request otherwise"
+            ]
+          },
+          "obligations": {
+            "title": "10.3 Your obligations",
+            "content": "You are responsible for legal basis (consent etc.) when uploading recordings of other people."
+          },
+          "rights": {
+            "title": "10.4 Your rights",
+            "content": "Access, correction, deletion, restriction, data portability and objection."
+          }
+        }
+      },
+      "ip": {
+        "title": "11. Intellectual property rights and user content",
+        "subsections": {
+          "yourContent": {
+            "title": "11.1 Your content",
+            "content": "You retain all rights."
+          },
+          "ourContent": {
+            "title": "11.2 Our content",
+            "content": "Software and brand elements are owned by Nordiscript or licensors."
+          }
+        }
+      },
+      "changes": {
+        "title": "12. Changes to the service and terms",
+        "subsections": {
+          "serviceChanges": {
+            "title": "12.1 Service changes",
+            "content": "In case of significant changes, you will be notified and can cancel before they take effect."
+          },
+          "termsUpdates": {
+            "title": "12.2 Terms updates",
+            "content": "Notified normally at least 14 days before. Continued use implies acceptance."
+          }
+        }
+      },
+      "customerService": {
+        "title": "13. Customer service and contact",
+        "contact": [
+          "Website: nordiscript.no",
+          "Email: kundeservice@nordiscript.no",
+          "Response time: normally 1-2 business days",
+          "Company: Nordiscript AS, Oberst Rodes vei 117 B, 1165 Oslo",
+          "Org.no: 937000162",
+          "Language: Norwegian and English (written)"
+        ]
+      },
+      "marketing": {
+        "title": "14. Marketing and electronic communication",
+        "subsections": {
+          "consent": {
+            "title": "14.1 Consent",
+            "content": "Direct marketing requires consent."
+          },
+          "withdrawal": {
+            "title": "14.2 Opt-out",
+            "content": "You can withdraw consent at any time."
+          }
+        }
+      },
+      "disputes": {
+        "title": "15. Choice of law and dispute resolution",
+        "subsections": {
+          "law": {
+            "title": "15.1 Choice of law",
+            "content": "Norwegian law applies."
+          },
+          "resolution": {
+            "title": "15.2 Disputes",
+            "content": "Contact us for amicable resolution. You can use the Consumer Council or Consumer Disputes Commission."
+          },
+          "odr": {
+            "title": "15.3 ODR platform",
+            "content": "EU consumers can use the EU ODR platform."
+          }
+        }
+      }
+    }
+  }
+}

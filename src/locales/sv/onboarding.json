@@ -1,0 +1,71 @@
+{
+  "onboarding": {
+    "welcome": "Välkommen till NordiScript!",
+    "customizeExperience": "Låt oss anpassa din upplevelse",
+    "yourName": "Ditt namn",
+    "user": "Användare",
+    "microphoneTest": "Mikrofontest",
+    "continue": "Fortsätt",
+    "back": "Tillbaka",
+    "chooseCategory": "Välj din yrkeskategori",
+    "categoryDescription": "Detta anpassar färgtema och AI-inställningar",
+    "whatsYourOccupation": "Vad är ditt yrke?",
+    "occupationDescription": "Vi anpassar AI-assistent baserat på ditt yrke",
+    "searchOccupation": "Sök efter yrke...",
+    "noOccupationsFound": "Inga yrken hittades",
+    "finalSettings": "Sista inställningar",
+    "finalSettingsDescription": "Välj språk och lägg till företagsinformation",
+    "systemLanguage": "Systemspråk",
+    "companyInstitution": "Företag / Institution",
+    "optional": "valfritt",
+    "companyPlaceholder": "T.ex. Karolinska Universitetssjukhuset",
+    "summary": "Sammanfattning",
+    "category": "Kategori",
+    "occupation": "Yrke",
+    "language": "Språk",
+    "completeSetup": "Slutför inställning",
+    "welcomeToast": "Välkommen!",
+    "profileSetup": "Din profil är konfigurerad.",
+    "error": "Fel",
+    "saveError": "Kunde inte spara din profil. Försök igen.",
+    "termsAcceptance": {
+      "label": "Jag har läst och godkänner",
+      "termsLink": "användarvillkoren",
+      "and": "och",
+      "privacyLink": "integritetspolicyn",
+      "required": "Du måste godkänna villkoren för att fortsätta"
+    },
+    "personas": {
+      "helse": "Hälsa",
+      "student": "Student",
+      "field": "Fält & Bygg",
+      "business": "Business"
+    },
+    "personaDescriptions": {
+      "helse": "Läkare, sjuksköterskor, psykologer och andra vårdpersonal",
+      "student": "Studenter och akademiker på alla nivåer",
+      "field": "Byggledare, inspektörer och fältarbetare",
+      "business": "Fastighetsmäklare, konsulter och rådgivare"
+    }
+  },
+  "microphone": {
+    "clickToTest": "Klicka för att testa mikrofon",
+    "requestingAccess": "Begär åtkomst...",
+    "detected": "Mikrofon upptäckt ✓",
+    "pleaseAllow": "Vänligen tillåt mikrofonåtkomst",
+    "errorOccurred": "Mikrofonfel uppstod",
+    "tryAgain": "Försök igen",
+    "speakToTest": "Tala i mikrofonen för att testa ljudnivån"
+  },
+  "welcomeDialog": {
+    "welcomeUser": "Välkommen, {{name}}! 🎉",
+    "introText": "Du är redo att börja med NordiScript. Här är en snabb introduktion.",
+    "getStarted": "Kom igång",
+    "feature1Title": "Spela in samtal",
+    "feature1Description": "Starta inspelning med ett klick och låt AI:n transkribera allt automatiskt.",
+    "feature2Title": "Automatiska sammanfattningar",
+    "feature2Description": "Få strukturerade sammanfattningar anpassade till ditt yrke.",
+    "feature3Title": "Spara tid",
+    "feature3Description": "Använd mindre tid på dokumentation och mer på det som betyder något."
+  }
+}

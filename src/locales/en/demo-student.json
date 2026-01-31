@@ -1,0 +1,300 @@
+{
+  "studentDemo": {
+    "lectureNotes": "Lecture Notes",
+    "copy": "Copy",
+    "occupationsInDevelopment": "Fields of study in development:",
+    "occupations": ["Medicine", "Law", "Economics", "Psychology", "Engineering", "Social Sciences"],
+    "tabs": {
+      "group": "Group Discussion",
+      "lecture": "Lecture Notes"
+    },
+    "group": {
+      "speaker1": "Emma",
+      "speaker2": "Jonas",
+      "speaker3": "Sara",
+      "line1": "OK, let's brainstorm the project topic. I'm thinking sustainability?",
+      "line2": "Good idea! Maybe focus on microplastics in the ocean?",
+      "line3": "I like it. I can take the research part.",
+      "line4": "Perfect! Jonas, can you make the presentation?",
+      "line5": "Absolutely. Deadline Friday?",
+      "summary": {
+        "point1": "Topic chosen: Microplastics in the ocean",
+        "point2": "Focus on sustainability and environmental impact",
+        "point3": "Presentation with visual focus"
+      },
+      "actionItems": {
+        "item1": "Research and sources",
+        "item2": "Create presentation",
+        "item3": "Write introduction"
+      }
+    },
+    "lecture": {
+      "speaker": "Lecturer",
+      "line1": "Today we'll look at cellular respiration, how cells produce energy.",
+      "line2": "Glucose is broken down in three steps: glycolysis, citric acid cycle, and electron transport chain.",
+      "line3": "Glycolysis occurs in the cytoplasm and yields 2 ATP. The remaining steps occur in the mitochondria.",
+      "line4": "In total, the process yields 36-38 ATP per glucose molecule. Important for the exam!",
+      "summary": {
+        "point1": "Cellular respiration = energy production in cells",
+        "point2": "Three steps: glycolysis → citric acid cycle → electron transport",
+        "point3": "Glycolysis in cytoplasm (2 ATP)",
+        "point4": "The rest in mitochondria (34-36 ATP)",
+        "point5": "Total: 36-38 ATP per glucose"
+      },
+      "examTipText": "Remember total ATP yield: 36-38 per glucose molecule"
+    },
+    "transcription": {
+      "groupTitle": "Group Meeting",
+      "groupSubtitle": "Brainstorming and planning",
+      "lectureTitle": "Lecture",
+      "lectureSubtitle": "Live transcription"
+    },
+    "summary": {
+      "groupTitle": "Finished Script",
+      "groupSubtitle": "Plan and task distribution",
+      "lectureTitle": "Study Notes",
+      "lectureSubtitle": "AI-structured summary",
+      "decisions": "Decisions",
+      "mainPoints": "Main Points",
+      "whoDoesWhat": "Who Does What",
+      "examTip": "Exam Tip"
+    },
+    "status": {
+      "active": "Active",
+      "generated": "Generated"
+    },
+    "preview": {
+      "mainTopic": "Main Topic",
+      "mainTopicContent": "Macroeconomics: Inflation, interest rates and the Phillips curve.",
+      "keyPoints": "Key Points",
+      "keyPointsItems": ["Phillips curve: inverse inflation/unemployment", "Policy rate as main tool", "Inflation target: 2%"],
+      "example": "Example",
+      "exampleContent": "2008 Financial Crisis: Expansive monetary policy, Fed vs ECB.",
+      "followUp": "Follow-up",
+      "followUpContent": "Read chapters 12-14. Assignment due Friday. Study group Tuesday at 2pm."
+    }
+  },
+  "studentDemoPage": {
+    "back": "Back",
+    "studentDemo": "Student Demo",
+    "interactiveDemo": "Interactive Demo",
+    "demoDescription": "See how NordiScript automatically generates study notes from lectures and group meetings.",
+    "recording": "Recording",
+    "recording...": "Recording...",
+    "liveTranscription": "Live transcription",
+    "notesReady": "Notes ready!",
+    "summary": "Summary",
+    "keyPoints": "Key Points",
+    "actionItems": "Tasks",
+    "examTip": "Exam Tip",
+    "share": "Share",
+    "pdf": "PDF",
+    "pressToRecord": "Press to start recording",
+    "pressStartToBeginDemo": "Press Start demo to begin",
+    "listening": "Listening...",
+    "myNotes": "My Notes",
+    "last30days": "Last 30 days",
+    "notes": "Notes",
+    "shareTab": "Share",
+    "shareNotes": "Share notes",
+    "sendByEmail": "Send by email",
+    "shareWithGroup": "Share with study group",
+    "downloadPdf": "Download as PDF",
+    "mobileView": "Mobile View",
+    "studyNotes": "Study Notes",
+    "type": "Type",
+    "participants": "Participants",
+    "date": "Date",
+    "startDemo": "Start demo",
+    "reset": "Reset",
+    "restart": "Restart",
+    "aiGenerating": "AI generating notes...",
+    "outputTitle": "Generated notes",
+    "outputDescription": "AI-structured study notes",
+    "generatedNotes": "Generated notes",
+    "aiGeneratedDocumentation": "AI-structured study notes",
+    "notesGeneratedAutomatically": "Notes are generated automatically when you stop recording",
+    "worksOnMobile": "Works on mobile too",
+    "mobileDescription": "Record lectures and generate notes directly from your phone. Everything syncs automatically to the cloud.",
+    "offlineSupport": "Offline support",
+    "cloudSync": "Cloud sync",
+    "iosAndroid": "iOS and Android",
+    "copy": "Copy",
+    "notesCopied": "Notes copied!",
+    "download": "Download PDF",
+    "sendEmail": "Send by email",
+    "sendNotesByEmail": "Send notes by email",
+    "emailDescription": "Enter the email address you want to send the notes to.",
+    "emailAddress": "Email address",
+    "emailDialogTitle": "Send notes by email",
+    "emailDialogDescription": "Enter the email address you want to send the notes to.",
+    "emailPlaceholder": "email@example.com",
+    "cancel": "Cancel",
+    "send": "Send",
+    "emailSent": "Email sent to",
+    "pdfDownloaded": "PDF downloaded!",
+    "readyToTry": "Ready to try yourself?",
+    "startFree": "Start free",
+    "scenarios": {
+      "groupProject": {
+        "name": "Group Project",
+        "sessionType": "Group Meeting",
+        "participants": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "speakers": {
+          "emma": "Emma",
+          "jonas": "Jonas",
+          "sara": "Sara",
+          "mathias": "Mathias"
+        },
+        "conversation": {
+          "1": "OK, let's get started. We need to decide on the project topic.",
+          "2": "How about climate change? It's current and relevant.",
+          "3": "Good idea! We can focus on renewable energy.",
+          "4": "I can take the research part on solar energy.",
+          "5": "Jonas, can you look at wind power?",
+          "6": "Absolutely! And I can write about hydropower.",
+          "7": "Perfect. Mathias takes the presentation?",
+          "8": "Yes, I'll make the PowerPoint. Deadline Friday?",
+          "9": "Friday works. Meet again Wednesday for review."
+        },
+        "summary": "Group meeting to plan a project on renewable energy. Chose climate change as the main topic with focus on solar, wind, and hydropower. Tasks distributed among team members.",
+        "keyPoints": {
+          "1": "Topic: Climate change and renewable energy",
+          "2": "Focus areas: Solar energy, wind power, hydropower",
+          "3": "Presentation due Friday"
+        },
+        "decisions": {
+          "1": "Chose renewable energy as main topic",
+          "2": "Project deadline: Friday"
+        },
+        "actions": {
+          "1": { "text": "Research on solar energy", "assignee": "Mathias", "deadline": "Wednesday" },
+          "2": { "text": "Research on wind power", "assignee": "Jonas", "deadline": "Wednesday" },
+          "3": { "text": "Research on hydropower", "assignee": "Sara", "deadline": "Wednesday" },
+          "4": { "text": "Create presentation", "assignee": "Emma", "deadline": "Friday" }
+        }
+      },
+      "lecture": {
+        "name": "Biology Lecture",
+        "sessionType": "Lecture",
+        "participants": {
+          "professor": "Professor Hansen"
+        },
+        "speakers": {
+          "professor": "Professor"
+        },
+        "conversation": {
+          "1": "Today we'll look at cellular respiration – how cells produce energy.",
+          "2": "Cellular respiration is a catabolic process that breaks down glucose.",
+          "3": "The process has three main steps: glycolysis, citric acid cycle, and electron transport.",
+          "4": "Glycolysis occurs in the cytoplasm and yields 2 ATP.",
+          "5": "The citric acid cycle takes place in the mitochondria.",
+          "6": "Here NADH and FADH2 are formed, used in the electron transport chain.",
+          "7": "The electron transport chain produces most of the ATP – up to 34 molecules.",
+          "8": "In total, cellular respiration yields 36-38 ATP per glucose molecule. Important for the exam!"
+        },
+        "summary": "Lecture on cellular respiration and energy production in cells. Covered all three steps: glycolysis (2 ATP), citric acid cycle, and electron transport chain (34 ATP). Total ATP production: 36-38 per glucose.",
+        "keyPoints": {
+          "1": "Cellular respiration = breakdown of glucose for energy",
+          "2": "Three steps: glycolysis → citric acid cycle → electron transport",
+          "3": "Glycolysis: occurs in cytoplasm, yields 2 ATP",
+          "4": "Citric acid cycle: in mitochondria, produces NADH/FADH2",
+          "5": "Electron transport: 34 ATP, majority of energy production"
+        },
+        "actions": {
+          "1": { "text": "Read chapter 7 in the textbook", "deadline": "Before next lecture" },
+          "2": { "text": "Do exercises 7.1-7.5", "deadline": "Thursday" }
+        },
+        "examTip": "Remember total ATP production: 36-38 per glucose molecule. Common exam question!"
+      },
+      "studyGroup": {
+        "name": "Study Group",
+        "sessionType": "Study Session",
+        "participants": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "speakers": {
+          "kristine": "Kristine",
+          "anders": "Anders",
+          "mia": "Mia",
+          "tobias": "Tobias"
+        },
+        "conversation": {
+          "1": "OK, let's go through the syllabus for the exam. Starting with chapter 3.",
+          "2": "I'm struggling with market equilibrium. Can someone explain?",
+          "3": "It's where supply meets demand. Look at the graphs.",
+          "4": "When the price is above equilibrium, you get a surplus of goods.",
+          "5": "And below equilibrium you get shortage. Makes sense actually!",
+          "6": "What about elasticity? That's confusing.",
+          "7": "Think of it as price sensitivity. High elasticity = big change in demand.",
+          "8": "Thanks! Much clearer now. Shall we take a break?"
+        },
+        "summary": "Study group meeting for exam preparation in economics. Reviewed market equilibrium, supply/demand, and elasticity. The group helped each other with difficult concepts.",
+        "keyPoints": {
+          "1": "Market equilibrium: where supply = demand",
+          "2": "Above equilibrium price → surplus, below → shortage",
+          "3": "Elasticity = price sensitivity",
+          "4": "High elasticity means large change in demand with price changes"
+        },
+        "actions": {
+          "1": { "text": "Practice more elasticity calculations", "deadline": "Before exam" },
+          "2": { "text": "Create summary of chapter 3", "assignee": "Mia" },
+          "3": { "text": "Find past exam questions", "assignee": "Tobias" }
+        },
+        "examTip": "Elasticity: If E > 1 the good is elastic, E < 1 is inelastic. Calculate with percentages!"
+      },
+      "presentation": {
+        "name": "Presentation Practice",
+        "sessionType": "Practice",
+        "participants": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "speakers": {
+          "lisa": "Lisa",
+          "henrik": "Henrik"
+        },
+        "conversation": {
+          "1": "Shall we practice the presentation? I'll do the introduction first.",
+          "2": "Great! Start by capturing attention with a question.",
+          "3": "OK: 'Did you know that 70% of plastic in the ocean comes from ten rivers?'",
+          "4": "Perfect hook! Then you can introduce the topic.",
+          "5": "The topic is plastic pollution and actions we can take.",
+          "6": "Remember to speak slowly and use eye contact.",
+          "7": "I'll practice that. Can you time me?",
+          "8": "You used 4 minutes. The goal is 5, so you have a bit to fill."
+        },
+        "summary": "Practice session for oral presentation on plastic pollution. Lisa practiced the introduction with a hook question. Henrik gave feedback on pace and eye contact. Presentation is 4 minutes, goal is 5.",
+        "keyPoints": {
+          "1": "Hook questions capture attention",
+          "2": "Topic: Plastic pollution and actions",
+          "3": "Speak slowly and use eye contact",
+          "4": "Current length: 4 min, goal: 5 min"
+        },
+        "decisions": {
+          "1": "Keep the hook question about plastic rivers",
+          "2": "Add more content to reach 5 minutes"
+        },
+        "actions": {
+          "1": { "text": "Expand main section with more examples", "assignee": "Lisa", "deadline": "Tomorrow" },
+          "2": { "text": "Create cue cards with key points", "assignee": "Henrik", "deadline": "Tomorrow" },
+          "3": { "text": "Full rehearsal with the whole group", "deadline": "Thursday" }
+        }
+      }
+    },
+    "previousNotes": {
+      "1": { "title": "Cell Biology Ch. 7", "course": "BIO101", "date": "Today 10:15am", "type": "Lecture" },
+      "2": { "title": "Climate Project Meeting", "course": "ENV200", "date": "Yesterday 2:00pm", "type": "Group" },
+      "3": { "title": "Economics Study Group", "course": "ECO100", "date": "Jan 12", "type": "Study Session" },
+      "4": { "title": "Statistics Formulas", "course": "STA110", "date": "Jan 10", "type": "Notes" }
+    }
+  }
+}

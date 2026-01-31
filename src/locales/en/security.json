@@ -1,0 +1,70 @@
+{
+  "securityPage": {
+    "badge": "Security",
+    "title": "Security",
+    "subtitle": "Whether you're a student, consultant, or doctor, we treat your data with the highest priority. Here's how we protect your privacy.",
+    "standardSecurity": {
+      "title": "Standard Security",
+      "description": "For your daily productivity. Our standard solution is optimized for speed and security."
+    },
+    "healthSecurity": {
+      "title": "NordiScript Healthcare",
+      "tagline": "The Gold Standard",
+      "description": "Extended security for sensitive data. For healthcare professionals, we've added extra layers of security to meet GDPR, Normen, and national healthcare requirements."
+    },
+    "azureCallout": {
+      "title": "Microsoft Azure AI",
+      "description": "All text analysis and AI processing is done in Microsoft Azure AI on dedicated servers in Ireland (EU). No data leaves the EEA."
+    },
+    "generalFeatures": {
+      "authentication": { "title": "Authentication", "description": "Secure login with Vipps (Security Level 3)." },
+      "dataIsolation": { "title": "Data Isolation (RLS)", "description": "We use Row Level Security (RLS) to ensure your data is logically separated. No one else can see or access your content." },
+      "autoDelete": { "title": "Automatic Deletion", "description": "The principle of data minimization applies. When the analysis is complete and the note is copied or saved by you, the data is deleted from our temporary servers." },
+      "encryption": { "title": "Encryption", "description": "All data is encrypted with TLS 1.2/1.3 during transport and with AES-256 at rest." }
+    },
+    "healthFeatures": {
+      "authentication": { "title": "Authentication", "description": "BankID requirement (Security Level 4) to verify the identity of the practitioner." },
+      "processing": { "title": "Processing", "description": "All text analysis and AI processing is done in Microsoft Azure AI on dedicated servers in Ireland (EU). No data leaves the EEA." },
+      "compliance": { "title": "Compliance", "description": "Full compliance with GDPR and Normen. The system is assessed as a low-risk administrative tool." },
+      "noStorage": { "title": "No Permanent Storage", "description": "We function as a 'pass-through service'. We retain nothing after you close the session and copy your script." }
+    },
+    "comparison": {
+      "title": "Security Levels",
+      "feature": "Feature",
+      "standard": "Standard",
+      "health": "Healthcare",
+      "login": "Login",
+      "securityPolicy": "Security Policy",
+      "storage": "Storage",
+      "aiInfrastructure": "AI Infrastructure",
+      "vipps": "Vipps (Level 3)",
+      "bankid": "BankID (Level 4)",
+      "rls": "RLS (Row Level Security)",
+      "rlsNormen": "RLS + Normen compliance",
+      "tempStorage": "Temporary (Deleted after use)",
+      "noStorage": "No storage (Ephemeral)",
+      "enterpriseAI": "Enterprise-grade AI processing (Zero Retention)",
+      "azureAI": "Microsoft Azure AI (Ireland)"
+    },
+    "compliance": {
+      "title": "Compliance and Certifications",
+      "gdpr": { "title": "GDPR", "description": "Full compliance with the EU General Data Protection Regulation" },
+      "normen": { "title": "Normen", "description": "Follows the Norwegian standard for information security in healthcare" },
+      "iso27001": { "title": "ISO 27001", "description": "Information security management system" }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        { "question": "Who has access to my data?", "answer": "Only you have access to your own data. We use Row Level Security (RLS) which ensures that your data is logically separated from other users." },
+        { "question": "Where is my data stored?", "answer": "All data is stored and processed within the EEA. For healthcare professionals, we use Microsoft Azure AI on dedicated servers in Ireland." },
+        { "question": "Is my data used to train AI models?", "answer": "No, absolutely not. By using Microsoft Azure AI, we ensure that no data is used to train open AI models." },
+        { "question": "What happens to the data after I'm done?", "answer": "We follow the principle of data minimization. When the analysis is complete and the note is copied or saved by you, the data is deleted from our servers." },
+        { "question": "Is NordiScript GDPR compliant?", "answer": "Yes, we are fully GDPR compliant. For the healthcare solution, we also follow Normen." },
+        { "question": "What encryption is used?", "answer": "All data is encrypted with TLS 1.2/1.3 during transport and with AES-256 at rest." },
+        { "question": "What's the difference between Vipps and BankID login?", "answer": "Vipps provides Security Level 3. BankID provides Security Level 4, which is required for healthcare professionals." },
+        { "question": "Can I get a Data Processing Agreement (DPA)?", "answer": "Yes, we offer data processing agreements for organizations that need them." }
+      ]
+    },
+    "cta": { "title": "Questions about security?", "description": "Our team is happy to help you understand how we protect your data.", "button": "Contact us" }
+  }
+}
